@@ -1,25 +1,18 @@
 {
- "last_run_utc": "2026-12-05T11:24:30+00:00",
+ "last_run_utc": "2026-12-05T11:41:31+00:00",
  "failed": [
-  "macro/DGS10",
-  "macro/DGS2",
   "macro/T10Y2Y",
   "macro/DFF",
   "macro/VIXCLS",
   "macro/BAMLH0A0HYM2",
   "macro/DTWEXBGS",
-  "macro/CPIAUCSL",
   "macro/PCEPILFE",
-  "macro/UNRATE",
-  "macro/PAYEMS",
   "macro/INDPRO",
   "macro/M2SL",
   "macro/UMCSENT",
   "macro/GDPC1",
   "news/fed",
   "news/inflation",
-  "news/us_stocks",
-  "news/crypto",
   "news/korea",
   "news/geopolitics"
  ],
@@ -29,20 +22,29 @@
    "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
   },
   "macro/CPIAUCSL": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "source": "BLS",
+   "rows": 117,
+   "new_or_revised": 117,
+   "last": "2026-10-01"
   },
   "macro/DFF": {
    "ok": false,
    "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
   },
   "macro/DGS10": {
-   "ok": false,
-   "error": "TimeoutError('The read operation timed out')"
+   "ok": true,
+   "source": "Treasury",
+   "rows": 9236,
+   "new_or_revised": 9236,
+   "last": "2026-12-03"
   },
   "macro/DGS2": {
-   "ok": false,
-   "error": "TimeoutError('The read operation timed out')"
+   "ok": true,
+   "source": "Treasury",
+   "rows": 9236,
+   "new_or_revised": 9236,
+   "last": "2026-12-03"
   },
   "macro/DTWEXBGS": {
    "ok": false,
@@ -61,8 +63,11 @@
    "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
   },
   "macro/PAYEMS": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "source": "BLS",
+   "rows": 119,
+   "new_or_revised": 119,
+   "last": "2026-11-01"
   },
   "macro/PCEPILFE": {
    "ok": false,
@@ -77,16 +82,19 @@
    "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
   },
   "macro/UNRATE": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "source": "BLS",
+   "rows": 118,
+   "new_or_revised": 118,
+   "last": "2026-11-01"
   },
   "macro/VIXCLS": {
    "ok": false,
    "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
   },
   "news/crypto": {
-   "ok": false,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "articles": 120
   },
   "news/fed": {
    "ok": false,
@@ -94,54 +102,54 @@
   },
   "news/geopolitics": {
    "ok": false,
-   "error": "RuntimeError(\"Queries containing OR'd terms must be surrounded by ().\")"
+   "error": "<HTTPError 429: 'Too Many Requests'>"
   },
   "news/inflation": {
    "ok": false,
-   "error": "RuntimeError(\"Queries containing OR'd terms must be surrounded by ().\")"
+   "error": "<HTTPError 429: 'Too Many Requests'>"
   },
   "news/korea": {
    "ok": false,
    "error": "<HTTPError 429: 'Too Many Requests'>"
   },
   "news/us_stocks": {
-   "ok": false,
-   "error": "RuntimeError(\"Queries containing OR'd terms must be surrounded by ().\")"
+   "ok": true,
+   "articles": 120
   },
   "prices/crypto/BNBUSDT": {
    "ok": true,
    "rows": 3316,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/crypto/BTCUSDT": {
    "ok": true,
    "rows": 3397,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/crypto/DOGEUSDT": {
    "ok": true,
    "rows": 2710,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/crypto/ETHUSDT": {
    "ok": true,
    "rows": 3397,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/crypto/SOLUSDT": {
    "ok": true,
    "rows": 2307,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/crypto/XRPUSDT": {
    "ok": true,
    "rows": 3137,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/fx_commodity/CL=F": {
@@ -177,25 +185,25 @@
   "prices/fx_commodity/KRW=X": {
    "ok": true,
    "rows": 5970,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-05"
   },
   "prices/index/^DJI": {
    "ok": true,
    "rows": 8794,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/index/^GSPC": {
    "ok": true,
    "rows": 14354,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/index/^IXIC": {
    "ok": true,
    "rows": 14076,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/index/^KQ11": {
@@ -213,19 +221,19 @@
   "prices/index/^NDX": {
    "ok": true,
    "rows": 10375,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/index/^TNX": {
    "ok": true,
    "rows": 14252,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/index/^VIX": {
    "ok": true,
    "rows": 9303,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/kr/000660": {
@@ -279,67 +287,67 @@
   "prices/us/AAPL": {
    "ok": true,
    "rows": 11588,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/AMZN": {
    "ok": true,
    "rows": 7436,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/GLD": {
    "ok": true,
    "rows": 5546,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/GOOGL": {
    "ok": true,
    "rows": 5610,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/META": {
    "ok": true,
    "rows": 3658,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/MSFT": {
    "ok": true,
    "rows": 10262,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/NVDA": {
    "ok": true,
    "rows": 7011,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/QQQ": {
    "ok": true,
    "rows": 6979,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/SPY": {
    "ok": true,
    "rows": 8521,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/TLT": {
    "ok": true,
    "rows": 6128,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   },
   "prices/us/TSLA": {
    "ok": true,
    "rows": 4135,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-04"
   }
  }
