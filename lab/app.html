@@ -1,0 +1,529 @@
+<title>Backtest Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a quant's desk tool, dense and exact
+   IDEA a research notebook page: question (controls) on the left, evidence (charts, tables) on the right
+   PICTURE the live chart of whatever the tab studies, drawn large; equity curve vs buy-and-hold in backtest
+   COLOUR white / near-black ink, one blue accent for "the strategy", green-red for up-down only
+   TYPE Inter throughout, tabular figures in tables
+   LAYOUT laptop: 300px control column + chart area filling the screen; phone: tabs, controls, then chart stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1013);--panel:light-dark(#f6f7f9,#16191e);--ink:light-dark(#111418,#e8eaed);--mute:light-dark(#5d6570,#9aa1ab);--line:light-dark(#e3e6ea,#262b32);--acc:light-dark(#2457ff,#6d8cff);--up:light-dark(#0b8f65,#2fc28e);--dn:light-dark(#d33a2c,#ff6b5e);--warn:light-dark(#9a6200,#f0b44a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
+button,select,input{font:inherit;color:inherit}
+.app{display:grid;grid-template-rows:auto 1fr;height:100%}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px max(2vw,16px,env(safe-area-inset-right,0px)) 10px max(2vw,16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+.top h1{font-size:20px;font-weight:700;letter-spacing:-.02em;margin:0}
+.asof{color:var(--mute);font-size:13px}
+.tabs{display:flex;gap:4px;margin-left:auto}
+.tabs button{border:0;background:none;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:500;color:var(--mute);min-height:40px}
+.tabs button:hover{background:var(--panel)}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
+.body{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:0}
+aside{border-right:1px solid var(--line);overflow-y:auto;padding:16px max(16px,env(safe-area-inset-left,0px)) 24px 16px;display:flex;flex-direction:column;gap:14px}
+.view{display:flex;flex-direction:column;min-height:0;overflow-y:auto;padding:14px max(2vw,16px,env(safe-area-inset-right,0px)) 20px 18px;gap:12px}
+label.f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mute)}
+select,input[type=number],input[type=date],input[type=search]{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:15px;min-height:40px;width:100%}
+select:focus,input:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.row3{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:8px}
+.checks{display:flex;flex-wrap:wrap;gap:6px 14px}
+.checks label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.btn{border:0;background:var(--acc);color:#fff;font-weight:600;padding:10px 14px;border-radius:8px;cursor:pointer;min-height:42px}
+.btn:hover{filter:brightness(1.08)}
+.ghost{border:1px solid var(--line);background:var(--bg);padding:6px 10px;border-radius:8px;cursor:pointer}
+h2{font-size:15px;margin:0;font-weight:600}
+h3{font-size:13px;margin:0;color:var(--mute);font-weight:600}
+.note{font-size:13px;color:var(--mute);margin:0}
+.warn{color:var(--warn)}
+.chart{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.ch-main{flex:1 1 0;min-height:300px}
+.ch-low{flex:0 0 150px;min-height:150px}
+.ch-eq{flex:1 1 0;min-height:260px}
+.ch-px{flex:0 0 220px;min-height:220px}
+.legend{position:absolute;left:10px;top:8px;z-index:3;font-size:13px;pointer-events:none;display:flex;flex-wrap:wrap;gap:2px 12px;padding-right:70px}
+.legend b{font-weight:600}
+.find{font-size:20px;font-weight:650;letter-spacing:-.01em;line-height:1.3;margin:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:13px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--mute);font-weight:500}
+.pos{color:var(--up)}.neg{color:var(--dn)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:99px;padding:4px 6px 4px 10px;font-size:13px}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.chip button{border:0;background:none;cursor:pointer;color:var(--mute);font-size:16px;line-height:1;padding:2px 4px}
+.news{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.news li{padding:9px 0;border-bottom:1px solid var(--line)}
+.news a{color:var(--ink);text-decoration:none;font-weight:500}
+.news a:hover{color:var(--acc);text-decoration:underline}
+.news .m{font-size:12px;color:var(--mute);margin-top:2px}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:99px;background:var(--panel);color:var(--mute);margin-right:6px}
+.box{background:var(--panel);border-radius:10px;padding:12px}
+.cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:8px}
+.cell{background:var(--panel);border-radius:10px;padding:10px 12px}
+.cell .k{font-size:12px;color:var(--mute)}
+.cell .v{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cell .s{font-size:12px;color:var(--mute);white-space:nowrap}
+.corr td{text-align:center}
+@media(max-width:820px){
+.app{height:auto}
+html,body{height:auto}
+.body{grid-template-columns:1fr}
+aside{border-right:0;border-bottom:1px solid var(--line);padding:14px max(16px,env(safe-area-inset-left,0px));overflow:visible}
+.view{overflow:visible;padding:14px max(16px,env(safe-area-inset-right,0px)) 24px max(16px,env(safe-area-inset-left,0px))}
+.tabs{margin-left:0;width:100%;overflow-x:auto}
+.ch-main{flex:none;height:360px}.ch-eq{flex:none;height:300px}
+}
+</style>
+
+<div class="app">
+  <header class="top">
+    <h1>Backtest Lab</h1>
+    <span class="asof" id="asof">데이터 불러오는 중</span>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="chart" aria-selected="true">차트</button>
+      <button role="tab" data-tab="cmp" aria-selected="false">종목 비교</button>
+      <button role="tab" data-tab="bt" aria-selected="false">백테스트</button>
+      <button role="tab" data-tab="news" aria-selected="false">뉴스</button>
+    </nav>
+  </header>
+  <div class="body">
+    <aside>
+      <!-- 차트 -->
+      <section data-pane="chart" class="pane">
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <label class="f">종목<select id="cSym"></select></label>
+          <div><h3>지표</h3><div class="checks" style="margin-top:6px">
+            <label><input type="checkbox" id="iS20" checked>이평 20</label>
+            <label><input type="checkbox" id="iS60" checked>이평 60</label>
+            <label><input type="checkbox" id="iS200">이평 200</label>
+            <label><input type="checkbox" id="iBB">볼린저</label>
+            <label><input type="checkbox" id="iVol" checked>거래량</label>
+          </div></div>
+          <label class="f">아래 창<select id="cLow"></select></label>
+          <p class="note" id="lowNote"></p>
+          <div class="box"><h2 id="dayTitle">그날의 뉴스</h2><p class="note" id="dayHint" style="margin-top:4px">차트에서 날짜를 누르면 그날 수집된 뉴스가 여기에 나옵니다.</p><ul class="news" id="dayNews"></ul></div>
+        </div>
+      </section>
+      <!-- 비교 -->
+      <section data-pane="cmp" class="pane" hidden>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="row2" style="grid-template-columns:1fr auto;align-items:end">
+            <label class="f">종목 추가<select id="mAdd"></select></label>
+            <button class="ghost" id="mAddBtn" style="min-height:40px">추가</button>
+          </div>
+          <div class="chips" id="mChips"></div>
+          <label class="f">시작일<input type="date" id="mStart"></label>
+          <div class="checks"><button class="ghost" data-ago="1">1년</button><button class="ghost" data-ago="3">3년</button><button class="ghost" data-ago="5">5년</button><button class="ghost" data-ago="10">10년</button></div>
+          <p class="note">모든 종목을 시작일 기준 0%로 맞춰 수익률을 비교합니다. 미국 주식·지수는 배당을 반영한 수정주가입니다.</p>
+        </div>
+      </section>
+      <!-- 백테스트 -->
+      <section data-pane="bt" class="pane" hidden>
+        <form id="btForm" style="display:flex;flex-direction:column;gap:12px">
+          <label class="f">종목<select id="bSym"></select></label>
+          <label class="f">전략<select id="bStrat"></select></label>
+          <div id="bParams" class="row2"></div>
+          <p class="note" id="bDesc"></p>
+          <div><h3>거시 조건 (선택)</h3>
+            <div class="row3" style="margin-top:6px">
+              <select id="bMac" aria-label="거시 지표"></select>
+              <select id="bOp" aria-label="비교"><option value=">">&gt;</option><option value="<">&lt;</option></select>
+              <input type="number" id="bTh" step="any" value="0" aria-label="기준값">
+            </div>
+            <p class="note" id="bMacNote" style="margin-top:6px">조건이 맞는 날에만 매수 상태를 유지합니다. 각 날짜에 실제로 알 수 있었던 값만 씁니다.</p>
+          </div>
+          <div class="row2">
+            <label class="f">시작일<input type="date" id="bStart"></label>
+            <label class="f">검증 구간 시작<input type="date" id="bSplit"></label>
+          </div>
+          <label class="f">거래 비용 (편도, %)<input type="number" id="bCost" step="0.01" min="0" value="0.1"></label>
+          <button class="btn" type="submit">백테스트 실행</button>
+          <p class="note" id="bTrials"></p>
+        </form>
+      </section>
+      <!-- 뉴스 -->
+      <section data-pane="news" class="pane" hidden>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <label class="f">날짜<select id="nDay"></select></label>
+          <label class="f">주제<select id="nTopic"></select></label>
+          <label class="f">검색<input type="search" id="nQ" placeholder="예: rate, Samsung"></label>
+          <p class="note">출처: GDELT. 전 세계 언론의 기사 목록(제목·링크)이며, 본문은 원문 사이트에서 봅니다.</p>
+        </div>
+      </section>
+    </aside>
+
+    <main class="view">
+      <section data-pane="chart" class="pane" style="display:contents">
+        <div class="chart ch-main"><div class="legend" id="cLeg"></div><div id="cMain" style="position:absolute;inset:0"></div></div>
+        <div class="chart ch-low"><div class="legend" id="lLeg"></div><div id="cLowEl" style="position:absolute;inset:0"></div></div>
+      </section>
+      <section data-pane="cmp" class="pane" hidden style="display:contents">
+        <p class="find" id="mFind"></p>
+        <div class="chart ch-main"><div class="legend" id="mLeg"></div><div id="mChart" style="position:absolute;inset:0"></div></div>
+        <div class="scroll"><table id="mTable"></table></div>
+        <h2>일간 수익률 상관계수</h2>
+        <p class="note">1에 가까우면 같이 움직이고, 0이면 무관, 음수면 반대로 움직입니다. 분산 투자 효과를 가늠하는 데 씁니다.</p>
+        <div class="scroll"><table id="mCorr" class="corr"></table></div>
+      </section>
+      <section data-pane="bt" class="pane" hidden style="display:contents">
+        <p class="find" id="bFind">왼쪽에서 조건을 고르고 실행하세요.</p>
+        <div class="cells" id="bCells"></div>
+        <div class="chart ch-eq"><div class="legend" id="eLeg"></div><div id="bEq" style="position:absolute;inset:0"></div></div>
+        <div class="chart ch-px"><div class="legend" id="pLeg"></div><div id="bPx" style="position:absolute;inset:0"></div></div>
+        <h2>구간별 성과</h2>
+        <p class="note">학습 구간에서 고른 설정이 검증 구간에서도 통하는지가 핵심입니다. 검증 구간만 크게 나빠지면 과거에 끼워 맞춘(과최적화) 결과일 가능성이 큽니다.</p>
+        <div class="scroll"><table id="bTable"></table></div>
+        <details><summary style="cursor:pointer;font-weight:600">거래 내역</summary><div class="scroll"><table id="bTrades"></table></div></details>
+      </section>
+      <section data-pane="news" class="pane" hidden style="display:contents">
+        <p class="find" id="nFind"></p>
+        <ul class="news" id="nList"></ul>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!--LAB-DATA-->
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id);
+const L = window.LAB;
+const DAY = 864e5;
+const fmtD = d => new Date(d * DAY).toISOString().slice(0, 10);
+const pct = (x, d = 1) => (x == null || !isFinite(x)) ? '–' : (x >= 0 ? '+' : '') + (x * 100).toFixed(d) + '%';
+const cls = x => x > 0 ? 'pos' : x < 0 ? 'neg' : '';
+const PAL = ['#2457ff', '#e0663a', '#0b8f65', '#9b4dd6', '#c99a00', '#d1386c', '#2a9fbf', '#6b7280'];
+const mk = (tag, props = {}, kids = []) => { const e = document.createElement(tag); for (const k in props) { if (k === 'text') e.textContent = props[k]; else if (k === 'cls') e.className = props[k]; else e.setAttribute(k, props[k]); } for (const c of kids) e.append(c); return e; };
+
+if (!L || !L.symbols || !L.symbols.length) {
+  $('asof').textContent = '데이터 파일(lab-data.js)을 찾지 못했습니다. collector/build_lab.py를 실행하세요.';
+} else {
+
+/* ---------- 데이터 풀기 ---------- */
+const S = {};
+for (const s of L.symbols) {
+  let d = 0; s.d = s.t.map(x => (d += x)); s.time = s.d.map(x => x * 86400);
+  s.af = s.g === 'crypto' ? 365 : 252; S[s.s] = s;
+}
+const M = {}; for (const m of L.macro) M[m.id] = m;
+const lastDay = Math.max(...L.symbols.map(s => s.d[s.d.length - 1]));
+$('asof').textContent = `가격 ${fmtD(lastDay)}까지 · 종목 ${L.symbols.length} · 거시 ${L.macro.length} · 뉴스 ${L.news.length}건` + (L.failed && L.failed.length ? ` · 최근 수집 실패 ${L.failed.length}건` : '');
+const label = s => `${s.n} (${s.s})`;
+function fillSymSelect(sel, val) {
+  sel.replaceChildren();
+  for (const g in L.groups) {
+    const og = mk('optgroup', { label: L.groups[g] });
+    for (const s of L.symbols.filter(x => x.g === g)) og.append(mk('option', { value: s.s, text: label(s) }));
+    if (og.children.length) sel.append(og);
+  }
+  if (val && S[val]) sel.value = val;
+}
+
+/* ---------- 지표 ---------- */
+const sma = (a, n) => { const o = Array(a.length).fill(null); let s = 0; for (let i = 0; i < a.length; i++) { s += a[i]; if (i >= n) s -= a[i - n]; if (i >= n - 1) o[i] = s / n; } return o; };
+const ema = (a, n) => { const o = Array(a.length).fill(null), k = 2 / (n + 1); let e = null; for (let i = 0; i < a.length; i++) { e = e == null ? a[i] : a[i] * k + e * (1 - k); if (i >= n - 1) o[i] = e; } return o; };
+const sd = (a, n) => { const m = sma(a, n); return a.map((_, i) => { if (m[i] == null) return null; let v = 0; for (let j = i - n + 1; j <= i; j++) v += (a[j] - m[i]) ** 2; return Math.sqrt(v / n); }); };
+const rsi = (a, n = 14) => { const o = Array(a.length).fill(null); let g = 0, l = 0; for (let i = 1; i < a.length; i++) { const d = a[i] - a[i - 1], up = Math.max(d, 0), dn = Math.max(-d, 0); if (i <= n) { g += up / n; l += dn / n; if (i === n) o[i] = 100 - 100 / (1 + g / (l || 1e-12)); } else { g = (g * (n - 1) + up) / n; l = (l * (n - 1) + dn) / n; o[i] = 100 - 100 / (1 + g / (l || 1e-12)); } } return o; };
+const rollMax = (a, n) => a.map((_, i) => i < n ? null : Math.max(...a.slice(i - n, i)));
+const rollMin = (a, n) => a.map((_, i) => i < n ? null : Math.min(...a.slice(i - n, i)));
+
+/* ---------- 거시: 그날 알 수 있었던 값 ---------- */
+// 수집 시작 이후 값은 처음 관측된 날(seen_on)부터, 그 이전 과거분은 발표 지연을 보수적으로 가정해서 씀
+function macroLag(m) {
+  const d = m.d.slice(-30).map(x => Date.parse(x) / DAY); let gaps = []; for (let i = 1; i < d.length; i++) gaps.push(d[i] - d[i - 1]);
+  gaps.sort((a, b) => a - b); const g = gaps[gaps.length >> 1] || 1;
+  return g <= 5 ? 1 : g <= 40 ? 45 : 120;
+}
+function macroAsOf(m, days) {
+  const lag = macroLag(m); const ev = [];
+  if (m.vin && m.vin.length) for (const [d, v, seen] of m.vin) { const od = Date.parse(d) / DAY; ev.push([seen === 'initial' ? od + lag : Date.parse(seen) / DAY, od, v]); }
+  else for (let i = 0; i < m.d.length; i++) { const od = Date.parse(m.d[i]) / DAY; ev.push([od + lag, od, m.x[i]]); }
+  ev.sort((a, b) => a[0] - b[0]);
+  const out = Array(days.length).fill(null); let j = 0, bestObs = -Infinity, cur = null; const known = new Map();
+  for (let i = 0; i < days.length; i++) {
+    while (j < ev.length && ev[j][0] <= days[i]) { const [, od, v] = ev[j]; known.set(od, v); if (od >= bestObs) { bestObs = od; cur = v; } else if (od === bestObs) cur = v; j++; }
+    if (known.has(bestObs)) cur = known.get(bestObs);
+    out[i] = cur;
+  }
+  return { vals: out, lag };
+}
+
+/* ---------- 차트 공통 ---------- */
+const charts = [];
+function theme() { const cs = getComputedStyle(document.body); const v = n => cs.getPropertyValue(n).trim(); return { bg: v('--bg'), ink: v('--ink'), mute: v('--mute'), line: v('--line'), acc: v('--acc'), up: v('--up'), dn: v('--dn') }; }
+function resolve(c) { const p = document.createElement('i'); p.style.color = c; document.body.append(p); const r = getComputedStyle(p).color; p.remove(); return r; }
+function T() { const t = theme(); for (const k in t) t[k] = resolve(t[k]); return t; }
+function chartOpts() { const t = T(); return { autoSize: true, layout: { background: { type: 'solid', color: t.bg }, textColor: t.mute, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 12 }, grid: { vertLines: { color: 'transparent' }, horzLines: { color: t.line } }, rightPriceScale: { borderColor: t.line, minimumWidth: 84 }, timeScale: { borderColor: t.line, rightOffset: 4, minBarSpacing: 0.02 }, crosshair: { mode: 0 }, localization: { dateFormat: 'yyyy-MM-dd' } }; }
+function newChart(el, extra = {}) { const c = LightweightCharts.createChart(el, { ...chartOpts(), ...extra }); charts.push(c); return c; }
+function retheme() { for (const c of charts) c.applyOptions(chartOpts()); renderChart(); if (state.tab === 'cmp') renderCmp(); if (lastBT) drawBT(lastBT); }
+new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme);
+function sync(a, b) { let busy = false; const link = (x, y) => x.timeScale().subscribeVisibleLogicalRangeChange(r => { if (busy || !r) return; busy = true; y.timeScale().setVisibleLogicalRange(r); busy = false; }); link(a, b); link(b, a); }
+const pts = (time, arr) => time.map((t, i) => arr[i] == null ? { time: t } : { time: t, value: arr[i] });
+
+/* ---------- 상태 ---------- */
+let prefs = {}; try { prefs = JSON.parse(localStorage.getItem('lab.prefs') || '{}'); } catch (e) {}
+const state = { tab: 'chart', sym: prefs.sym && S[prefs.sym] ? prefs.sym : 'BTCUSDT', cmp: (prefs.cmp || ['^GSPC', '^NDX', 'BTCUSDT', '^KS11']).filter(x => S[x]) };
+if (!S[state.sym]) state.sym = L.symbols[0].s;
+const save = () => { try { localStorage.setItem('lab.prefs', JSON.stringify({ sym: state.sym, cmp: state.cmp })); } catch (e) {} };
+
+/* ---------- 탭 ---------- */
+const built = {};
+function showTab(tab) {
+  state.tab = tab;
+  document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tab));
+  document.querySelectorAll('.pane').forEach(p => p.hidden = p.dataset.pane !== tab);
+  if (!built[tab]) { built[tab] = true; ({ chart: initChart, cmp: initCmp, bt: initBT, news: initNews })[tab](); }
+  else if (tab === 'cmp') renderCmp();
+  if (location.hash.slice(1) !== tab) history.replaceState(null, '', '#' + tab);
+}
+document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
+
+/* ---------- 1. 차트 ---------- */
+let cM, cL, ser = {};
+function initChart() {
+  fillSymSelect($('cSym'), state.sym);
+  const low = $('cLow'); low.append(mk('option', { value: 'rsi', text: 'RSI (14)' }));
+  if (L.macro.length) { const og = mk('optgroup', { label: '거시 지표 (그날 알 수 있던 값)' }); for (const m of L.macro) og.append(mk('option', { value: m.id, text: m.n })); low.append(og); }
+  cM = newChart($('cMain')); cL = newChart($('cLowEl'), { timeScale: { visible: true } });
+  sync(cM, cL);
+  cM.subscribeClick(p => { if (p.time) showDayNews(p.time / 86400); });
+  cM.subscribeCrosshairMove(p => legend(p));
+  $('cSym').onchange = () => { state.sym = $('cSym').value; save(); renderChart(true); };
+  ['iS20', 'iS60', 'iS200', 'iBB', 'iVol'].forEach(id => $(id).onchange = () => renderChart());
+  low.onchange = () => renderChart();
+  renderChart(true);
+}
+function clearSeries(chart, keep) { for (const k in ser) if (ser[k].c === chart && !(keep || []).includes(k)) { chart.removeSeries(ser[k].s); delete ser[k]; } }
+function add(key, chart, kind, opts, data) { const s = chart['add' + kind + 'Series'](opts); s.setData(data); ser[key] = { s, c: chart }; return s; }
+function renderChart(fit) {
+  if (!cM) return; const s = S[state.sym], t = T();
+  clearSeries(cM); clearSeries(cL);
+  const candles = s.time.map((tm, i) => ({ time: tm, open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] }));
+  add('px', cM, 'Candlestick', { upColor: t.up, downColor: t.dn, borderVisible: false, wickUpColor: t.up, wickDownColor: t.dn, priceLineVisible: false }, candles);
+  if ($('iVol').checked && s.v.some(x => x > 0)) { add('vol', cM, 'Histogram', { priceScaleId: 'vol', priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false }, s.time.map((tm, i) => ({ time: tm, value: s.v[i], color: (s.c[i] >= s.o[i] ? t.up : t.dn).replace('rgb', 'rgba').replace(')', ',.25)') }))); cM.priceScale('vol').applyOptions({ scaleMargins: { top: .8, bottom: 0 } }); }
+  const line = (k, arr, color, w = 1.5) => add(k, cM, 'Line', { color, lineWidth: w, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false }, pts(s.time, arr));
+  if ($('iS20').checked) line('s20', sma(s.c, 20), '#e0a100');
+  if ($('iS60').checked) line('s60', sma(s.c, 60), t.acc);
+  if ($('iS200').checked) line('s200', sma(s.c, 200), '#9b4dd6');
+  if ($('iBB').checked) { const m = sma(s.c, 20), d = sd(s.c, 20); line('bu', m.map((x, i) => x == null ? null : x + 2 * d[i]), t.mute, 1); line('bl', m.map((x, i) => x == null ? null : x - 2 * d[i]), t.mute, 1); }
+  const lowK = $('cLow').value;
+  if (lowK === 'rsi') {
+    const r = add('low', cL, 'Line', { color: t.acc, lineWidth: 1.5, priceLineVisible: false }, pts(s.time, rsi(s.c)));
+    r.createPriceLine({ price: 70, color: t.dn, lineStyle: 2, lineWidth: 1, axisLabelVisible: false }); r.createPriceLine({ price: 30, color: t.up, lineStyle: 2, lineWidth: 1, axisLabelVisible: false });
+    $('lLeg').textContent = 'RSI 14 · 70 위 과열, 30 아래 침체'; $('lowNote').textContent = '';
+  } else {
+    const m = M[lowK], a = macroAsOf(m, s.d);
+    add('low', cL, 'Line', { color: '#e0663a', lineWidth: 1.5, priceLineVisible: false, lineType: 1 }, pts(s.time, a.vals));
+    $('lLeg').textContent = `${m.n} · ${m.id}`;
+    $('lowNote').textContent = `각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
+  }
+  if (fit) { const n = s.time.length; cM.timeScale().setVisibleLogicalRange({ from: n - 260, to: n + 4 }); }
+  legend({});
+}
+function legend(p) {
+  const s = S[state.sym]; let i = s.time.length - 1;
+  if (p && p.time) { const k = s.time.indexOf(p.time); if (k >= 0) i = k; }
+  const ch = i > 0 ? s.c[i] / s.c[i - 1] - 1 : 0;
+  const L1 = $('cLeg'); L1.replaceChildren(mk('b', { text: label(s) }), mk('span', { text: fmtD(s.d[i]) }),
+    mk('span', { text: `시 ${s.o[i]} 고 ${s.h[i]} 저 ${s.l[i]} 종 ${s.c[i]}` }), mk('span', { cls: cls(ch), text: pct(ch, 2) }));
+}
+function newsOn(day) { const key = fmtD(day).replaceAll('-', ''); return L.news.filter(n => n[0].startsWith(key)); }
+function newsItem(n) {
+  const li = mk('li'); li.append(mk('a', { href: n[3], target: '_blank', rel: 'noopener', text: n[2] }));
+  li.append(mk('div', { cls: 'm' }, [mk('span', { cls: 'tag', text: n[1] }), document.createTextNode(`${n[4]} · ${n[0].slice(9, 11)}:${n[0].slice(11, 13)} UTC`)]));
+  return li;
+}
+function showDayNews(day) {
+  const list = newsOn(day); $('dayTitle').textContent = `${fmtD(day)} 뉴스 ${list.length}건`;
+  const first = L.news.length ? L.news[0][0].slice(0, 8) : null;
+  $('dayHint').textContent = list.length ? '' : (L.news.length ? `이 날짜에는 수집된 뉴스가 없습니다. 뉴스는 ${first.slice(0, 4)}-${first.slice(4, 6)}-${first.slice(6)}부터 쌓이고 있습니다.` : '아직 수집된 뉴스가 없습니다. 매일 수집이 돌면 쌓입니다.');
+  $('dayNews').replaceChildren(...list.slice(0, 30).map(newsItem));
+}
+
+/* ---------- 2. 비교 ---------- */
+let mC;
+function initCmp() {
+  fillSymSelect($('mAdd'));
+  const st = new Date((lastDay - 365 * 3) * DAY); $('mStart').value = st.toISOString().slice(0, 10);
+  $('mAddBtn').onclick = () => { const v = $('mAdd').value; if (!state.cmp.includes(v) && state.cmp.length < 8) { state.cmp.push(v); save(); renderCmp(); } };
+  $('mStart').onchange = renderCmp;
+  document.querySelectorAll('[data-ago]').forEach(b => b.onclick = () => { $('mStart').value = new Date((lastDay - 365.25 * +b.dataset.ago) * DAY).toISOString().slice(0, 10); renderCmp(); });
+  mC = newChart($('mChart'), { rightPriceScale: { borderColor: T().line } });
+  renderCmp();
+}
+let mSer = [];
+function stats(rets, days, af) {
+  if (rets.length < 2) return null;
+  let eq = 1, peak = 1, mdd = 0, s = 0, s2 = 0; for (const r of rets) { eq *= 1 + r; peak = Math.max(peak, eq); mdd = Math.min(mdd, eq / peak - 1); s += r; s2 += r * r; }
+  const n = rets.length, mean = s / n, sdv = Math.sqrt(Math.max(s2 / n - mean * mean, 0)), yrs = Math.max((days[days.length - 1] - days[0]) / 365.25, 1 / 365);
+  return { total: eq - 1, cagr: eq > 0 ? eq ** (1 / yrs) - 1 : -1, vol: sdv * Math.sqrt(af), sharpe: sdv ? mean / sdv * Math.sqrt(af) : 0, mdd, yrs };
+}
+function renderCmp() {
+  if (!mC) return; const start = Date.parse($('mStart').value) / DAY || 0;
+  for (const s of mSer) mC.removeSeries(s); mSer = [];
+  const chips = $('mChips'); chips.replaceChildren();
+  const rows = [], legendKids = [];
+  state.cmp.forEach((sym, k) => {
+    const s = S[sym], col = PAL[k % PAL.length];
+    const rm = mk('button', { 'aria-label': `${s.n} 빼기`, text: '×' }); rm.onclick = () => { state.cmp = state.cmp.filter(x => x !== sym); save(); renderCmp(); };
+    chips.append(mk('span', { cls: 'chip' }, [mk('i', { style: `background:${col}` }), document.createTextNode(s.n), rm]));
+    const i0 = s.d.findIndex(d => d >= start); if (i0 < 0) return;
+    const base = s.c[i0], data = []; for (let i = i0; i < s.c.length; i++) data.push({ time: s.time[i], value: (s.c[i] / base - 1) * 100 });
+    const ls = mC.addLineSeries({ color: col, lineWidth: 2, priceLineVisible: false, priceFormat: { type: 'custom', formatter: v => v.toFixed(1) + '%' } }); ls.setData(data); mSer.push(ls);
+    const rets = [], days = [s.d[i0]]; for (let i = i0 + 1; i < s.c.length; i++) { rets.push(s.c[i] / s.c[i - 1] - 1); days.push(s.d[i]); }
+    const st = stats(rets, days, s.af); rows.push({ s, col, st, from: s.d[i0] });
+    legendKids.push(mk('span', { style: `color:${col}`, text: `${s.n} ${pct(st ? st.total : null, 0)}` }));
+  });
+  if (mSer[0]) mSer[0].createPriceLine({ price: 0, color: T().mute, lineStyle: 2, lineWidth: 1, axisLabelVisible: false });
+  mC.timeScale().fitContent(); $('mLeg').replaceChildren(...legendKids);
+  const best = rows.filter(r => r.st).sort((a, b) => b.st.total - a.st.total)[0];
+  $('mFind').textContent = best ? `${$('mStart').value} 이후 ${best.s.n}의 수익률이 ${pct(best.st.total, 0)}로 가장 높습니다` : '비교할 종목을 추가하세요';
+  const tb = $('mTable'); tb.replaceChildren(mk('tr', {}, ['종목', '수익률', '연환산', '변동성', '샤프', '최대 낙폭'].map(h => mk('th', { text: h }))));
+  for (const r of rows) { if (!r.st) continue; tb.append(mk('tr', {}, [mk('td', { text: r.s.n }), mk('td', { cls: cls(r.st.total), text: pct(r.st.total, 1) }), mk('td', { cls: cls(r.st.cagr), text: pct(r.st.cagr, 1) }), mk('td', { text: pct(r.st.vol, 1).replace('+', '') }), mk('td', { text: r.st.sharpe.toFixed(2) }), mk('td', { cls: 'neg', text: pct(r.st.mdd, 1) })])); }
+  // 상관계수: 모두 거래한 날짜만 맞춰서 계산
+  const maps = rows.map(r => { const m = new Map(); const s = r.s; for (let i = 1; i < s.d.length; i++) if (s.d[i] >= start) m.set(s.d[i], s.c[i] / s.c[i - 1] - 1); return m; });
+  const cr = $('mCorr'); cr.replaceChildren(mk('tr', {}, [mk('th', { text: '' }), ...rows.map(r => mk('th', { text: r.s.n }))]));
+  const t = T();
+  rows.forEach((ra, a) => { const tr = mk('tr', {}, [mk('td', { text: ra.s.n })]); rows.forEach((rb, b) => {
+    const xs = [], ys = []; for (const [d, v] of maps[a]) if (maps[b].has(d)) { xs.push(v); ys.push(maps[b].get(d)); }
+    const c = corr(xs, ys); const td = mk('td', { text: c == null ? '–' : (Math.abs(c) < .005 ? 0 : c).toFixed(2) });
+    if (c != null && a !== b) td.style.background = (c > 0 ? t.acc : t.dn).replace('rgb', 'rgba').replace(')', `,${Math.abs(c) * .35})`);
+    tr.append(td); }); cr.append(tr); });
+}
+function corr(x, y) { const n = x.length; if (n < 20) return null; let mx = 0, my = 0; for (let i = 0; i < n; i++) { mx += x[i]; my += y[i]; } mx /= n; my /= n; let sxy = 0, sxx = 0, syy = 0; for (let i = 0; i < n; i++) { const a = x[i] - mx, b = y[i] - my; sxy += a * b; sxx += a * a; syy += b * b; } return sxy / Math.sqrt(sxx * syy); }
+
+/* ---------- 3. 백테스트 ---------- */
+const STRATS = {
+  hold: { n: '매수 후 보유', p: [], d: '처음에 사서 끝까지 들고 있습니다. 다른 전략을 평가하는 기준선입니다.', sig: (s) => s.c.map(() => 1) },
+  sma: { n: '이동평균 교차', p: [['fast', '짧은 이평', 20], ['slow', '긴 이평', 60]], d: '짧은 이평이 긴 이평 위에 있으면 보유, 아래면 현금. 추세를 따라가는 전략입니다.',
+    sig: (s, p) => { const a = sma(s.c, p.fast), b = sma(s.c, p.slow); return s.c.map((_, i) => a[i] != null && b[i] != null && a[i] > b[i] ? 1 : 0); } },
+  mom: { n: '모멘텀', p: [['n', '비교 기간(일)', 120]], d: 'N일 전보다 가격이 높으면 보유. 오른 것이 계속 오른다는 시계열 모멘텀입니다.',
+    sig: (s, p) => s.c.map((c, i) => i >= p.n && c > s.c[i - p.n] ? 1 : 0) },
+  brk: { n: '돌파 (돈키언)', p: [['n', '진입: N일 최고가', 55], ['m', '청산: M일 최저가', 20]], d: '최근 N일 최고가를 넘으면 매수, 최근 M일 최저가를 깨면 매도. 고전적 추세 추종입니다.',
+    sig: (s, p) => { const hi = rollMax(s.h, p.n), lo = rollMin(s.l, p.m); let pos = 0; return s.c.map((c, i) => { if (!pos && hi[i] != null && c > hi[i]) pos = 1; else if (pos && lo[i] != null && c < lo[i]) pos = 0; return pos; }); } },
+  rsi: { n: 'RSI 역추세', p: [['lo', '매수: RSI 아래', 30], ['hi', '매도: RSI 위', 55]], d: 'RSI가 낮으면(과매도) 사고, 회복하면 팝니다. 단기 반등을 노리는 평균회귀 전략입니다.',
+    sig: (s, p) => { const r = rsi(s.c); let pos = 0; return s.c.map((_, i) => { if (r[i] == null) return 0; if (!pos && r[i] < p.lo) pos = 1; else if (pos && r[i] > p.hi) pos = 0; return pos; }); } },
+  bb: { n: '볼린저 밴드 회귀', p: [['n', '기간', 20], ['k', '폭(표준편차)', 2]], d: '하단 밴드 아래로 내려가면 사고 중심선으로 돌아오면 팝니다.',
+    sig: (s, p) => { const m = sma(s.c, p.n), d = sd(s.c, p.n); let pos = 0; return s.c.map((c, i) => { if (m[i] == null) return 0; if (!pos && c < m[i] - p.k * d[i]) pos = 1; else if (pos && c > m[i]) pos = 0; return pos; }); } },
+};
+const trials = new Set();
+let bE, bP, lastBT = null;
+function initBT() {
+  fillSymSelect($('bSym'), state.sym);
+  for (const k in STRATS) $('bStrat').append(mk('option', { value: k, text: STRATS[k].n }));
+  $('bStrat').value = 'sma';
+  $('bMac').append(mk('option', { value: '', text: '사용 안 함' })); for (const m of L.macro) $('bMac').append(mk('option', { value: m.id, text: m.n }));
+  if (!L.macro.length) $('bMacNote').textContent = '거시 데이터가 아직 없습니다. 매일 수집이 돌면 FRED 지표가 채워집니다.';
+  $('bStrat').onchange = params; params();
+  $('bSym').onchange = setDates; setDates();
+  $('bMac').onchange = () => { const m = M[$('bMac').value]; if (m) $('bTh').value = m.x[m.x.length - 1]; };
+  bE = newChart($('bEq')); bP = newChart($('bPx'));
+  sync(bE, bP);
+  $('btForm').onsubmit = e => { e.preventDefault(); runBT(); };
+  runBT();
+}
+function params() {
+  const st = STRATS[$('bStrat').value]; $('bDesc').textContent = st.d;
+  $('bParams').replaceChildren(...st.p.map(([k, lab, v]) => mk('label', { cls: 'f' }, [document.createTextNode(lab), mk('input', { type: 'number', id: 'p_' + k, value: v, step: 'any', min: '0' })])));
+}
+function setDates() {
+  const s = S[$('bSym').value]; const first = s.d[0], last = s.d[s.d.length - 1];
+  $('bStart').value = fmtD(first); $('bSplit').value = fmtD(Math.round(first + (last - first) * 0.7));
+}
+function runBT() {
+  const s = S[$('bSym').value], key = $('bStrat').value, st = STRATS[key];
+  const p = {}; for (const [k, , v] of st.p) p[k] = +($('p_' + k).value) || v;
+  const cost = Math.max(0, +$('bCost').value || 0) / 100;
+  const start = Date.parse($('bStart').value) / DAY || s.d[0], split = Date.parse($('bSplit').value) / DAY || Infinity;
+  const raw = st.sig(s, p);
+  const mid = $('bMac').value, op = $('bOp').value, th = +$('bTh').value;
+  let filt = null; if (mid) { const a = macroAsOf(M[mid], s.d).vals; filt = a.map(v => v == null ? 0 : (op === '>' ? v > th : v < th) ? 1 : 0); }
+  const sig = raw.map((x, i) => x && (!filt || filt[i]) ? 1 : 0);
+  trials.add(JSON.stringify([s.s, key, p, mid, op, th, cost]));
+  // 실행: 오늘 종가로 신호를 확인 → 다음 날 시가에 매매 (미래 정보 없이)
+  const i0 = Math.max(1, s.d.findIndex(d => d >= start));
+  const rets = [], bh = [], days = [s.d[i0 - 1]], idx = [], trades = [], markers = [];
+  let pos = 0, tr = null;
+  for (let i = i0; i < s.c.length; i++) {
+    const want = sig[i - 1]; let r = 0;
+    if (!pos && want) { r = s.c[i] / s.o[i] * (1 - cost) - 1; pos = 1; tr = { in: i, px: s.o[i] }; markers.push({ time: s.time[i], position: 'belowBar', color: '#0b8f65', shape: 'arrowUp' }); }
+    else if (pos && !want) { r = s.o[i] / s.c[i - 1] * (1 - cost) - 1; pos = 0; trades.push({ ...tr, out: i, px2: s.o[i], ret: s.o[i] / tr.px * (1 - cost) ** 2 - 1 }); tr = null; markers.push({ time: s.time[i], position: 'aboveBar', color: '#d33a2c', shape: 'arrowDown' }); }
+    else if (pos) r = s.c[i] / s.c[i - 1] - 1;
+    rets.push(r); bh.push(s.c[i] / s.c[i - 1] - 1); days.push(s.d[i]); idx.push(i);
+  }
+  if (tr) trades.push({ ...tr, out: null, px2: s.c[s.c.length - 1], ret: s.c[s.c.length - 1] / tr.px * (1 - cost) - 1 });
+  const exposure = rets.length ? idx.filter(i => sig[i - 1]).length / rets.length : 0;
+  const cut = days.findIndex(d => d >= split);
+  const part = (a, from, to) => ({ r: a.slice(from, to), d: days.slice(from, to + 1) });
+  const seg = (lo, hi) => { const A = part(rets, lo, hi), B = part(bh, lo, hi); return { s: stats(A.r, A.d, s.af), b: stats(B.r, B.d, s.af), from: A.d[0], to: A.d[A.d.length - 1] }; };
+  const n = rets.length;
+  const res = { s, st, p, rets, bh, days, idx, trades, markers, exposure, cost, mid, op, th,
+    all: seg(0, n), ins: cut > 0 ? seg(0, cut - 1) : null, oos: cut > 0 && cut < n ? seg(cut - 1, n) : null };
+  lastBT = res; drawBT(res);
+}
+function drawBT(R) {
+  const t = T(), s = R.s;
+  for (const c of [bE, bP]) { for (const k in ser) if (ser[k].c === c) { c.removeSeries(ser[k].s); delete ser[k]; } }
+  const curve = a => { let e = 1; return [{ time: R.days[0] * 86400, value: 1 }, ...a.map((r, i) => ({ time: R.days[i + 1] * 86400, value: (e *= 1 + r) }))]; };
+  bE.applyOptions({ rightPriceScale: { mode: 1 } }); bP.applyOptions({ rightPriceScale: { mode: 1 } });
+  add('eqB', bE, 'Line', { color: t.mute, lineWidth: 1.5, priceLineVisible: false, priceFormat: { type: 'custom', formatter: v => v.toFixed(2) + '배' } }, curve(R.bh));
+  const es = add('eqS', bE, 'Line', { color: t.acc, lineWidth: 2.5, priceLineVisible: false, priceFormat: { type: 'custom', formatter: v => v.toFixed(2) + '배' } }, curve(R.rets));
+  if (R.oos) es.setMarkers([{ time: R.oos.from * 86400, position: 'aboveBar', color: t.mute, shape: 'square', text: '검증 구간 시작' }]);
+  const i0 = R.idx[0] - 1;
+  add('pxL', bP, 'Line', { color: t.ink, lineWidth: 1, priceLineVisible: false }, R.s.time.slice(i0).map((tm, k) => ({ time: tm, value: s.c[i0 + k] }))).setMarkers(R.markers.length > 400 ? [] : R.markers);
+  requestAnimationFrame(() => { bE.timeScale().fitContent(); bP.timeScale().fitContent(); });
+  $('eLeg').replaceChildren(mk('b', { style: `color:${t.acc}`, text: `${R.st.n} ${pct(R.all.s.total, 0)}` }), mk('span', { text: `매수 후 보유 ${pct(R.all.b.total, 0)} · 로그 눈금` }));
+  $('pLeg').textContent = `${label(s)} · 초록 화살표 매수, 빨강 화살표 매도 · 로그 눈금` + (R.markers.length > 400 ? ' (거래가 많아 표시 생략)' : '');
+  const A = R.all, beat = A.s.cagr - A.b.cagr;
+  let find = `${s.n}에 ${R.st.n} 전략을 쓰면 연 ${pct(A.s.cagr)}, 그냥 보유하면 연 ${pct(A.b.cagr)}였습니다`;
+  if (R.oos && R.ins) { const gi = R.ins.s.sharpe - R.ins.b.sharpe, go = R.oos.s.sharpe - R.oos.b.sharpe; if (gi > 0.2 && go < 0) find += '. 다만 검증 구간에서는 보유보다 못해 과최적화가 의심됩니다'; }
+  $('bFind').textContent = find;
+  const cell = (k, v, sub, c) => mk('div', { cls: 'cell' }, [mk('div', { cls: 'k', text: k }), mk('div', { cls: 'v ' + (c || ''), text: v }), mk('div', { cls: 's', text: sub })]);
+  const wins = R.trades.filter(x => x.ret > 0).length;
+  $('bCells').replaceChildren(
+    cell('연환산 수익률', pct(A.s.cagr), `보유 ${pct(A.b.cagr)}`, cls(beat)),
+    cell('최대 낙폭', pct(A.s.mdd), `보유 ${pct(A.b.mdd)}`, 'neg'),
+    cell('샤프 지수', A.s.sharpe.toFixed(2), `보유 ${A.b.sharpe.toFixed(2)}`),
+    cell('거래 횟수', String(R.trades.length), R.trades.length ? `승률 ${(wins / R.trades.length * 100).toFixed(0)}%` : '–'),
+    cell('보유 비중', (R.exposure * 100).toFixed(0) + '%', `비용 편도 ${(R.cost * 100).toFixed(2)}%`));
+  const tb = $('bTable'); tb.replaceChildren(mk('tr', {}, ['구간', '기간', '전략 연수익', '보유 연수익', '전략 샤프', '보유 샤프', '전략 낙폭', '보유 낙폭'].map(h => mk('th', { text: h }))));
+  for (const [nm, g] of [['전체', R.all], ['학습', R.ins], ['검증', R.oos]]) { if (!g || !g.s) continue;
+    tb.append(mk('tr', {}, [mk('td', { text: nm }), mk('td', { text: `${fmtD(g.from)} ~ ${fmtD(g.to)}` }), mk('td', { cls: cls(g.s.cagr), text: pct(g.s.cagr) }), mk('td', { cls: cls(g.b.cagr), text: pct(g.b.cagr) }), mk('td', { text: g.s.sharpe.toFixed(2) }), mk('td', { text: g.b.sharpe.toFixed(2) }), mk('td', { cls: 'neg', text: pct(g.s.mdd) }), mk('td', { cls: 'neg', text: pct(g.b.mdd) })])); }
+  const tt = $('bTrades'); tt.replaceChildren(mk('tr', {}, ['매수일', '매수가', '매도일', '매도가', '수익률'].map(h => mk('th', { text: h }))));
+  for (const x of R.trades.slice(-200).reverse()) tt.append(mk('tr', {}, [mk('td', { text: fmtD(s.d[x.in]) }), mk('td', { text: String(x.px) }), mk('td', { text: x.out == null ? '보유 중' : fmtD(s.d[x.out]) }), mk('td', { text: String(x.px2) }), mk('td', { cls: cls(x.ret), text: pct(x.ret) })]));
+  const n = trials.size;
+  $('bTrials').textContent = n > 1 ? `이번에 서로 다른 설정 ${n}개를 시험했습니다. 많이 시도할수록 가장 좋은 결과가 우연일 가능성도 커집니다. 검증 구간 성과로 판단하세요.` : '';
+  $('bTrials').className = 'note' + (n >= 10 ? ' warn' : '');
+}
+
+/* ---------- 4. 뉴스 ---------- */
+function initNews() {
+  const days = [...new Set(L.news.map(n => n[0].slice(0, 8)))].sort().reverse();
+  $('nDay').append(mk('option', { value: '', text: `전체 (${days.length}일)` }), ...days.map(d => mk('option', { value: d, text: `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6)}` })));
+  $('nTopic').append(mk('option', { value: '', text: '전체' }), ...L.topics.map(t => mk('option', { value: t, text: t })));
+  for (const id of ['nDay', 'nTopic']) $(id).onchange = renderNews; $('nQ').oninput = renderNews;
+  renderNews();
+}
+function renderNews() {
+  const d = $('nDay').value, tp = $('nTopic').value, q = $('nQ').value.trim().toLowerCase();
+  const list = L.news.filter(n => (!d || n[0].startsWith(d)) && (!tp || n[1] === tp) && (!q || n[2].toLowerCase().includes(q))).sort((a, b) => b[0].localeCompare(a[0]));
+  $('nFind').textContent = L.news.length ? `기사 ${list.length}건` : '아직 수집된 뉴스가 없습니다. 매일 수집이 돌면 여기에 쌓입니다.';
+  $('nList').replaceChildren(...list.slice(0, 300).map(newsItem));
+}
+
+/* ---------- 시작 ---------- */
+const h = location.hash.slice(1);
+showTab(['chart', 'cmp', 'bt', 'news'].includes(h) ? h : 'chart');
+addEventListener('hashchange', () => { const k = location.hash.slice(1); if (['chart', 'cmp', 'bt', 'news'].includes(k) && k !== state.tab) showTab(k); });
+}
+}
+</script>

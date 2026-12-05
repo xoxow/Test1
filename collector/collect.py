@@ -257,7 +257,7 @@ def collect_news(cfg, status):
         key = f"news/{name}"
         try:
             q = urllib.parse.urlencode({"query": query, "mode": "artlist", "format": "json",
-                                        "maxrecords": 250, "timespan": "2d", "sort": "datedesc"})
+                                        "maxrecords": 120, "timespan": "2d", "sort": "datedesc"})
             raw = http_get(f"https://api.gdeltproject.org/api/v2/doc/doc?{q}", tries=3, timeout=90, backoff=20).decode("utf-8", "replace")
             try:
                 arts = json.loads(raw).get("articles", [])
