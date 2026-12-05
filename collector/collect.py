@@ -217,33 +217,104 @@ def collect_prices(cfg, status):
 
 
 # ---------------------------------------------------------------- 거시 (FRED)
+def fred_rows(sid):
+    """FRED 값. FRED_API_KEY(무료 발급)가 있으면 공식 API, 없으면 그래프용 CSV를 시도."""
+    key = os.environ.get("FRED_API_KEY")
+    if key:
+        q = urllib.parse.urlencode({"series_id": sid, "api_key": key, "file_type": "json"})
+        j = http_json(f"https://api.stlouisfed.org/fred/series/observations?{q}", tries=3, timeout=60)
+        return [{"date": o["date"], "value": o["value"]} for o in j["observations"] if o["value"] not in ("", ".")]
+    raw = http_get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}", tries=2, timeout=30).decode("utf-8")
+    rd = csv.reader(io.StringIO(raw))
+    next(rd)  # 헤더 (observation_date,<ID>)
+    return [{"date": r[0], "value": r[1]} for r in rd if len(r) >= 2 and r[1] not in ("", ".")]
+
+
+_TREASURY = {}
+
+
+def treasury_rows(col, full):
+    """미국 재무부 일별 국채금리 CSV (키 불필요). col 예: '10 Yr'."""
+    this = dt.date.today().year
+    years = range(1990 if full else this - 1, this + 1)
+    out = []
+    for y in years:
+        if y not in _TREASURY:
+            url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
+                   f"{y}/all?type=daily_treasury_yield_curve&field_tdr_date_value={y}&page&_format=csv")
+            _TREASURY[y] = list(csv.DictReader(io.StringIO(http_get(url, timeout=60).decode("utf-8-sig"))))
+            time.sleep(0.5)
+        for r in _TREASURY[y]:
+            v = (r.get(col) or "").strip()
+            if v:
+                m, d, yy = r["Date"].split("/")
+                out.append({"date": f"{yy}-{m}-{d}", "value": v})
+    return sorted(out, key=lambda r: r["date"])
+
+
+_BLS = {}
+
+
+def bls_rows(series_id, all_ids):
+    """미국 노동통계국(BLS) 공개 API v1 (키 불필요, 하루 25회·최근 10년). 한 번에 여러 계열을 받음."""
+    if series_id not in _BLS:
+        this = dt.date.today().year
+        body = json.dumps({"seriesid": all_ids, "startyear": str(this - 9), "endyear": str(this)}).encode()
+        req = urllib.request.Request("https://api.bls.gov/publicAPI/v1/timeseries/data/", data=body,
+                                     headers={"Content-Type": "application/json", "User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            j = json.loads(r.read())
+        if j.get("status") != "REQUEST_SUCCEEDED":
+            raise RuntimeError(f"BLS: {j.get('message')}")
+        for ser in j["Results"]["series"]:
+            rows = [{"date": f"{o['year']}-{o['period'][1:]}-01", "value": o["value"]}
+                    for o in ser["data"] if o["period"].startswith("M") and o["period"] != "M13" and o["value"] not in ("-", "")]
+            _BLS[ser["seriesID"]] = sorted(rows, key=lambda r: r["date"])
+    return _BLS[series_id]
+
+
+def record_vintages(sid, rows):
+    """빈티지: (날짜, 값) 조합이 처음 보인 날을 기록 → 나중에 '그날 알 수 있었던 값'만 쓰는 데 사용."""
+    vpath = os.path.join(DATA, "macro_vintages", sid + ".csv")
+    old = read_csv(vpath)
+    first_run = not old
+    latest = {r["date"]: r["value"] for r in old}
+    new = [{"date": r["date"], "value": r["value"], "seen_on": "initial" if first_run else TODAY}
+           for r in rows if latest.get(r["date"]) != r["value"]]
+    if new:
+        write_csv(vpath, old + new, ["date", "value", "seen_on"])
+    return len(new)
+
+
 def collect_macro(cfg, status):
+    fb = cfg["macro"].get("fallback", {})
+    bls_ids = [v[1] for v in fb.values() if v[0] == "bls"]
     for sid in cfg["macro"]["series"]:
         key = f"macro/{sid}"
+        path = os.path.join(DATA, "macro", sid + ".csv")
+        src = "FRED"
         try:
-            raw = http_get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}", tries=3, timeout=45).decode("utf-8")
-            rd = csv.reader(io.StringIO(raw))
-            next(rd)  # 헤더 (observation_date,<ID>)
-            rows = [{"date": r[0], "value": r[1]} for r in rd if len(r) >= 2 and r[1] not in ("", ".")]
-            if not rows:
-                raise RuntimeError("빈 응답")
-            write_csv(os.path.join(DATA, "macro", sid + ".csv"), rows, ["date", "value"])
-
-            # 빈티지: (날짜, 값) 조합이 처음 보인 날을 기록 → 나중에 '그날 알 수 있었던 값'만 쓰는 데 사용
-            vpath = os.path.join(DATA, "macro_vintages", sid + ".csv")
-            old = read_csv(vpath)
-            first_run = not old
-            latest = {}
-            for r in old:
-                latest[r["date"]] = r["value"]
-            new = []
-            for r in rows:
-                if latest.get(r["date"]) != r["value"]:
-                    new.append({"date": r["date"], "value": r["value"], "seen_on": "initial" if first_run else TODAY})
-            if new:
-                write_csv(vpath, old + new, ["date", "value", "seen_on"])
-            status[key] = {"ok": True, "rows": len(rows), "new_or_revised": len(new), "last": rows[-1]["date"]}
-            print(f"  ok   {key:32s} {len(rows):6d}행 신규/수정 {len(new)} 마지막 {rows[-1]['date']}")
+            try:
+                rows = fred_rows(sid)
+                if not rows:
+                    raise RuntimeError("빈 응답")
+                write_csv(path, rows, ["date", "value"])
+            except Exception as e:
+                if sid not in fb:
+                    raise
+                kind, arg = fb[sid]
+                print(f"  ..   {key:32s} FRED 실패({type(e).__name__}) → {kind} 대체 출처")
+                if kind == "treasury":
+                    rows, src = treasury_rows(arg, full=not os.path.exists(path)), "Treasury"
+                elif kind == "bls":
+                    rows, src = bls_rows(arg, bls_ids), "BLS"
+                else:
+                    raise
+                merge_by_date(path, rows, ["date", "value"])
+                rows = read_csv(path)
+            n_new = record_vintages(sid, rows)
+            status[key] = {"ok": True, "source": src, "rows": len(rows), "new_or_revised": n_new, "last": rows[-1]["date"]}
+            print(f"  ok   {key:32s} {len(rows):6d}행 신규/수정 {n_new} 마지막 {rows[-1]['date']} ({src})")
         except Exception as e:
             status[key] = {"ok": False, "error": repr(e)[:300]}
             print(f"  FAIL {key:32s} {e!r}"[:200])
@@ -258,7 +329,7 @@ def collect_news(cfg, status):
         try:
             q = urllib.parse.urlencode({"query": query, "mode": "artlist", "format": "json",
                                         "maxrecords": 120, "timespan": "2d", "sort": "datedesc"})
-            raw = http_get(f"https://api.gdeltproject.org/api/v2/doc/doc?{q}", tries=3, timeout=90, backoff=20).decode("utf-8", "replace")
+            raw = http_get(f"https://api.gdeltproject.org/api/v2/doc/doc?{q}", tries=3, timeout=90, backoff=30).decode("utf-8", "replace")
             try:
                 arts = json.loads(raw).get("articles", [])
             except json.JSONDecodeError:
@@ -277,7 +348,7 @@ def collect_news(cfg, status):
         except Exception as e:
             status[key] = {"ok": False, "error": repr(e)[:300]}
             print(f"  FAIL {key:32s} {e!r}"[:200])
-        time.sleep(10)  # GDELT 규칙: 5초에 1회 이하 (여유 있게 10초)
+        time.sleep(20)  # GDELT 규칙: 5초에 1회 이하. 공용 IP라 넉넉히 띄움
 
     for day, arts in by_day.items():
         path = os.path.join(DATA, "news", day[:4], day + ".jsonl")

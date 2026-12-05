@@ -27,6 +27,9 @@ jobs:
       - name: 수집
         id: run
         continue-on-error: true
+        env:
+          # 선택: fred.stlouisfed.org 에서 무료 발급한 키를 저장소 Secrets 에 FRED_API_KEY 로 넣으면 FRED 전체 지표 사용
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python -u collector/collect.py
 
       - name: 분석 화면 만들기 (lab.html)

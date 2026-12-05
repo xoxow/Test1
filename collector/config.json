@@ -2,23 +2,67 @@
   "prices": {
     "crypto": {
       "source": "binance",
-      "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT", "DOGEUSDT"]
+      "symbols": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "SOLUSDT",
+        "BNBUSDT",
+        "XRPUSDT",
+        "DOGEUSDT"
+      ]
     },
     "us": {
       "source": "yahoo",
-      "symbols": ["AAPL", "NVDA", "MSFT", "TSLA", "AMZN", "GOOGL", "META", "SPY", "QQQ", "TLT", "GLD"]
+      "symbols": [
+        "AAPL",
+        "NVDA",
+        "MSFT",
+        "TSLA",
+        "AMZN",
+        "GOOGL",
+        "META",
+        "SPY",
+        "QQQ",
+        "TLT",
+        "GLD"
+      ]
     },
     "index": {
       "source": "yahoo",
-      "symbols": ["^GSPC", "^IXIC", "^NDX", "^DJI", "^VIX", "^TNX", "^KS11", "^KQ11"]
+      "symbols": [
+        "^GSPC",
+        "^IXIC",
+        "^NDX",
+        "^DJI",
+        "^VIX",
+        "^TNX",
+        "^KS11",
+        "^KQ11"
+      ]
     },
     "fx_commodity": {
       "source": "yahoo",
-      "symbols": ["KRW=X", "EURUSD=X", "JPY=X", "DX-Y.NYB", "GC=F", "CL=F"]
+      "symbols": [
+        "KRW=X",
+        "EURUSD=X",
+        "JPY=X",
+        "DX-Y.NYB",
+        "GC=F",
+        "CL=F"
+      ]
     },
     "kr": {
       "source": "naver",
-      "symbols": ["005930", "000660", "035420", "005380", "035720", "373220", "068270", "105560"]
+      "symbols": [
+        "005930",
+        "000660",
+        "035420",
+        "005380",
+        "035720",
+        "373220",
+        "068270",
+        "105560"
+      ]
     }
   },
   "macro": {
@@ -39,17 +83,39 @@
       "M2SL": "M2 통화량 (월)",
       "UMCSENT": "미시간대 소비자심리 (월)",
       "GDPC1": "실질 GDP (분기)"
+    },
+    "fallback": {
+      "DGS10": [
+        "treasury",
+        "10 Yr"
+      ],
+      "DGS2": [
+        "treasury",
+        "2 Yr"
+      ],
+      "CPIAUCSL": [
+        "bls",
+        "CUSR0000SA0"
+      ],
+      "UNRATE": [
+        "bls",
+        "LNS14000000"
+      ],
+      "PAYEMS": [
+        "bls",
+        "CES0000000001"
+      ]
     }
   },
   "news": {
     "source": "gdelt",
     "queries": {
-      "fed": "\"federal reserve\" OR \"interest rate\" OR FOMC",
-      "inflation": "inflation OR CPI OR \"consumer prices\"",
-      "us_stocks": "\"stock market\" OR nasdaq OR \"S&P 500\"",
-      "crypto": "bitcoin OR ethereum OR cryptocurrency",
-      "korea": "\"Bank of Korea\" OR KOSPI OR Samsung OR \"SK Hynix\"",
-      "geopolitics": "tariff OR sanctions OR war OR \"oil prices\""
+      "fed": "(\"federal reserve\" OR \"interest rate\" OR FOMC)",
+      "inflation": "(inflation OR CPI OR \"consumer prices\")",
+      "us_stocks": "(\"stock market\" OR nasdaq OR \"S&P 500\")",
+      "crypto": "(bitcoin OR ethereum OR cryptocurrency)",
+      "korea": "(\"Bank of Korea\" OR KOSPI OR Samsung OR \"SK Hynix\")",
+      "geopolitics": "(tariff OR sanctions OR war OR \"oil prices\")"
     }
   }
 }
