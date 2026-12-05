@@ -446,7 +446,7 @@ function runBT() {
   const start = Date.parse($('bStart').value) / DAY || s.d[0], split = Date.parse($('bSplit').value) / DAY || Infinity;
   const raw = st.sig(s, p);
   const mid = $('bMac').value, op = $('bOp').value, th = +$('bTh').value;
-  let filt = null; if (mid) { const a = macroAsOf(M[mid], s.d).vals; filt = a.map(v => v == null ? 0 : (op === '>' ? v > th : v < th) ? 1 : 0); }
+  let filt = null, macFirst = null; if (mid) { const a = macroAsOf(M[mid], s.d).vals; macFirst = a.findIndex(v => v != null); filt = a.map(v => v == null ? 0 : (op === '>' ? v > th : v < th) ? 1 : 0); }
   const sig = raw.map((x, i) => x && (!filt || filt[i]) ? 1 : 0);
   trials.add(JSON.stringify([s.s, key, p, mid, op, th, cost]));
   // 실행: 오늘 종가로 신호를 확인 → 다음 날 시가에 매매 (미래 정보 없이)
@@ -466,7 +466,7 @@ function runBT() {
   const part = (a, from, to) => ({ r: a.slice(from, to), d: days.slice(from, to + 1) });
   const seg = (lo, hi) => { const A = part(rets, lo, hi), B = part(bh, lo, hi); return { s: stats(A.r, A.d, s.af), b: stats(B.r, B.d, s.af), from: A.d[0], to: A.d[A.d.length - 1] }; };
   const n = rets.length;
-  const res = { s, st, p, rets, bh, days, idx, trades, markers, exposure, cost, mid, op, th,
+  const res = { macFirst, s, st, p, rets, bh, days, idx, trades, markers, exposure, cost, mid, op, th,
     all: seg(0, n), ins: cut > 0 ? seg(0, cut - 1) : null, oos: cut > 0 && cut < n ? seg(cut - 1, n) : null };
   lastBT = res; drawBT(res);
 }
@@ -486,6 +486,7 @@ function drawBT(R) {
   const A = R.all, beat = A.s.cagr - A.b.cagr;
   let find = `${s.n}에 ${R.st.n} 전략을 쓰면 연 ${pct(A.s.cagr)}, 그냥 보유하면 연 ${pct(A.b.cagr)}였습니다`;
   if (R.oos && R.ins) { const gi = R.ins.s.sharpe - R.ins.b.sharpe, go = R.oos.s.sharpe - R.oos.b.sharpe; if (gi > 0.2 && go < 0) find += '. 다만 검증 구간에서는 보유보다 못해 과최적화가 의심됩니다'; }
+  if (R.mid && R.macFirst != null && (R.macFirst < 0 || R.macFirst > R.idx[0])) find += `. ${M[R.mid].n} 값은 ${R.macFirst < 0 ? '이 기간에 없어' : fmtD(s.d[R.macFirst]) + ' 전에는 없어'} 그 기간은 현금으로 계산했습니다`;
   $('bFind').textContent = find;
   const cell = (k, v, sub, c) => mk('div', { cls: 'cell' }, [mk('div', { cls: 'k', text: k }), mk('div', { cls: 'v ' + (c || ''), text: v }), mk('div', { cls: 's', text: sub })]);
   const wins = R.trades.filter(x => x.ret > 0).length;

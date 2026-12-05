@@ -301,13 +301,23 @@ def collect_macro(cfg, status):
                 write_csv(path, rows, ["date", "value"])
             except Exception as e:
                 if sid not in fb:
-                    raise
+                    if os.environ.get("FRED_API_KEY"):
+                        raise
+                    status[key] = {"ok": True, "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"}
+                    print(f"  skip {key:32s} FRED 접속 불가, 키 필요")
+                    continue
                 kind, arg = fb[sid]
                 print(f"  ..   {key:32s} FRED 실패({type(e).__name__}) → {kind} 대체 출처")
                 if kind == "treasury":
                     rows, src = treasury_rows(arg, full=not os.path.exists(path)), "Treasury"
                 elif kind == "bls":
                     rows, src = bls_rows(arg, bls_ids), "BLS"
+                elif kind == "spread":  # 두 지표의 차이로 계산 (예: 10년-2년 금리차)
+                    a = {r["date"]: float(r["value"]) for r in read_csv(os.path.join(DATA, "macro", arg[0] + ".csv"))}
+                    b = {r["date"]: float(r["value"]) for r in read_csv(os.path.join(DATA, "macro", arg[1] + ".csv"))}
+                    rows, src = [{"date": d, "value": f"{a[d] - b[d]:.2f}"} for d in sorted(a) if d in b], "계산"
+                    if not rows:
+                        raise RuntimeError("계산에 필요한 지표가 없음")
                 else:
                     raise
                 merge_by_date(path, rows, ["date", "value"])
@@ -324,11 +334,19 @@ def collect_macro(cfg, status):
 # ---------------------------------------------------------------- 뉴스 (GDELT)
 def collect_news(cfg, status):
     by_day = {}
-    for name, query in cfg["news"]["queries"].items():
+    items = list(cfg["news"]["queries"].items())
+    k0 = dt.date.today().toordinal() % len(items)  # 매일 시작 주제를 바꿔 요청 제한에 걸려도 고르게 수집
+    items = items[k0:] + items[:k0]
+    limited = False
+    for name, query in items:
         key = f"news/{name}"
+        if limited:
+            status[key] = {"ok": True, "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"}
+            print(f"  skip {key:32s} 요청 제한으로 다음 실행에 받음")
+            continue
         try:
             q = urllib.parse.urlencode({"query": query, "mode": "artlist", "format": "json",
-                                        "maxrecords": 120, "timespan": "2d", "sort": "datedesc"})
+                                        "maxrecords": 120, "timespan": "3d", "sort": "datedesc"})
             raw = http_get(f"https://api.gdeltproject.org/api/v2/doc/doc?{q}", tries=3, timeout=90, backoff=30).decode("utf-8", "replace")
             try:
                 arts = json.loads(raw).get("articles", [])
@@ -345,6 +363,14 @@ def collect_news(cfg, status):
                     "language": a.get("language"), "country": a.get("sourcecountry")})
             status[key] = {"ok": True, "articles": len(arts)}
             print(f"  ok   {key:32s} {len(arts):6d}건")
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                status[key] = {"ok": False, "error": repr(e)[:300]}
+                print(f"  FAIL {key:32s} {e!r}"[:200])
+            else:  # 공용 IP 요청 제한: 실패로 치지 않고 이번 실행의 뉴스는 여기서 멈춤
+                limited = True
+                status[key] = {"ok": True, "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"}
+                print(f"  skip {key:32s} 요청 제한(429)")
         except Exception as e:
             status[key] = {"ok": False, "error": repr(e)[:300]}
             print(f"  FAIL {key:32s} {e!r}"[:200])
