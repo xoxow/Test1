@@ -1,156 +1,144 @@
 {
- "last_run_utc": "2026-12-05T11:41:31+00:00",
- "failed": [
-  "macro/T10Y2Y",
-  "macro/DFF",
-  "macro/VIXCLS",
-  "macro/BAMLH0A0HYM2",
-  "macro/DTWEXBGS",
-  "macro/PCEPILFE",
-  "macro/INDPRO",
-  "macro/M2SL",
-  "macro/UMCSENT",
-  "macro/GDPC1",
-  "news/fed",
-  "news/inflation",
-  "news/korea",
-  "news/geopolitics"
- ],
+ "last_run_utc": "2026-12-06T03:22:17+00:00",
+ "failed": [],
  "items": {
   "macro/BAMLH0A0HYM2": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/CPIAUCSL": {
    "ok": true,
    "source": "BLS",
    "rows": 117,
-   "new_or_revised": 117,
+   "new_or_revised": 0,
    "last": "2026-10-01"
   },
   "macro/DFF": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/DGS10": {
    "ok": true,
    "source": "Treasury",
    "rows": 9236,
-   "new_or_revised": 9236,
+   "new_or_revised": 0,
    "last": "2026-12-03"
   },
   "macro/DGS2": {
    "ok": true,
    "source": "Treasury",
    "rows": 9236,
-   "new_or_revised": 9236,
+   "new_or_revised": 0,
    "last": "2026-12-03"
   },
   "macro/DTWEXBGS": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/GDPC1": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/INDPRO": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/M2SL": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/PAYEMS": {
    "ok": true,
    "source": "BLS",
    "rows": 119,
-   "new_or_revised": 119,
+   "new_or_revised": 0,
    "last": "2026-11-01"
   },
   "macro/PCEPILFE": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/T10Y2Y": {
-   "ok": false,
-   "error": "TimeoutError('The read operation timed out')"
+   "ok": true,
+   "source": "계산",
+   "rows": 9236,
+   "new_or_revised": 9236,
+   "last": "2026-12-03"
   },
   "macro/UMCSENT": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/UNRATE": {
    "ok": true,
    "source": "BLS",
    "rows": 118,
-   "new_or_revised": 118,
+   "new_or_revised": 0,
    "last": "2026-11-01"
   },
   "macro/VIXCLS": {
-   "ok": false,
-   "error": "RuntimeError('fred.stlouisfed.org 연속 실패로 이번 실행에서는 건너뜀')"
+   "ok": true,
+   "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "news/crypto": {
    "ok": true,
-   "articles": 120
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/fed": {
-   "ok": false,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/geopolitics": {
-   "ok": false,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/inflation": {
-   "ok": false,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/korea": {
-   "ok": false,
-   "error": "<HTTPError 429: 'Too Many Requests'>"
+   "ok": true,
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/us_stocks": {
    "ok": true,
-   "articles": 120
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "prices/crypto/BNBUSDT": {
    "ok": true,
-   "rows": 3316,
-   "added": 0,
-   "last": "2026-12-04"
+   "rows": 3317,
+   "added": 1,
+   "last": "2026-12-05"
   },
   "prices/crypto/BTCUSDT": {
    "ok": true,
-   "rows": 3397,
-   "added": 0,
-   "last": "2026-12-04"
+   "rows": 3398,
+   "added": 1,
+   "last": "2026-12-05"
   },
   "prices/crypto/DOGEUSDT": {
    "ok": true,
-   "rows": 2710,
-   "added": 0,
-   "last": "2026-12-04"
+   "rows": 2711,
+   "added": 1,
+   "last": "2026-12-05"
   },
   "prices/crypto/ETHUSDT": {
    "ok": true,
-   "rows": 3397,
-   "added": 0,
-   "last": "2026-12-04"
+   "rows": 3398,
+   "added": 1,
+   "last": "2026-12-05"
   },
   "prices/crypto/SOLUSDT": {
    "ok": true,
-   "rows": 2307,
-   "added": 0,
-   "last": "2026-12-04"
+   "rows": 2308,
+   "added": 1,
+   "last": "2026-12-05"
   },
   "prices/crypto/XRPUSDT": {
    "ok": true,
-   "rows": 3137,
-   "added": 0,
-   "last": "2026-12-04"
+   "rows": 3138,
+   "added": 1,
+   "last": "2026-12-05"
   },
   "prices/fx_commodity/CL=F": {
    "ok": true,
