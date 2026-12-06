@@ -48,6 +48,62 @@ def day_num(s):
     return (dt.date.fromisoformat(s) - dt.date(1970, 1, 1)).days
 
 
+def _f(x, nd=2):
+    return None if x in ("", None) else round(float(x), nd)
+
+
+def build_events(lab_syms):
+    """중요도 엔진 결과(data/events) → 화면용 묶음.
+    pairs[종목] = [일(1970 기준), 이벤트 번호, 사전 점수 p_init, 학습 점수(시험 구간만), z5m, z1h, z1d, 1일 동시 이벤트 수, 표시 플래그]
+    표시 플래그: 1=1일 반응이 일봉 근사(P0가 이벤트 전 종가), 2=휴장 중 이벤트(다음 개장 기준)."""
+    edir = os.path.join(DATA, "events")
+    pp, mp = os.path.join(edir, "pairs.csv"), os.path.join(edir, "events_meta.json")
+    if not (os.path.exists(pp) and os.path.exists(mp)):
+        return {}
+    meta = json.load(open(mp, encoding="utf-8"))
+    rep = json.load(open(os.path.join(edir, "report.json"), encoding="utf-8")) if os.path.exists(os.path.join(edir, "report.json")) else {}
+    oos = {(r["event_id"], r["asset"]): float(r["lrn"]) for r in read_csv(os.path.join(edir, "scores_oos.csv"))} \
+        if os.path.exists(os.path.join(edir, "scores_oos.csv")) else {}
+    rows = [r for r in read_csv(pp) if r["asset"] in lab_syms and r["tau"] and dt.datetime.fromtimestamp(int(r["tau"]), dt.timezone.utc).date().isoformat() >= START]
+    # 위키 항목은 많으므로 자산·날짜마다 사전 점수 상위 3개만 화면에 넣는다
+    wiki = {}
+    for r in rows:
+        if r["kind"] == "wiki":
+            wiki.setdefault((r["asset"], r["tau"]), []).append(r)
+    keep_wiki = set()
+    for g in wiki.values():
+        for r in sorted(g, key=lambda r: -float(r["p_init"] or 0))[:3]:
+            keep_wiki.add((r["event_id"], r["asset"]))
+    idx, evs, pairs = {}, [], {}
+    for r in rows:
+        if r["kind"] == "wiki" and (r["event_id"], r["asset"]) not in keep_wiki:
+            continue
+        eid = r["event_id"]
+        if eid not in idx:
+            m = meta.get(eid, {})
+            idx[eid] = len(evs)
+            ex = m.get("extra") or {}
+            evs.append([m.get("kind"), m.get("type"), (m.get("title") or "")[:200], m.get("tau"), m.get("precision"),
+                        m.get("quality"), m.get("url") or "", (ex.get("story") or "")[:80] if isinstance(ex, dict) else ""])
+        day = int(r["tau"]) // 86400
+        flag = (1 if r.get("1d_approx") == "1" else 0) | (2 if r.get("1d_mode") == "gap" else 0)
+        lr = oos.get((eid, r["asset"]))
+        pairs.setdefault(r["asset"], []).append([day, idx[eid], _f(r["p_init"]), None if lr is None else round(lr, 3),
+                                                  _f(r["5m_z"]), _f(r["1h_z"]), _f(r["1d_z"]), int(r["1d_conc"] or 0) or None, flag])
+    for v in pairs.values():
+        v.sort()
+    summ = {}
+    if rep:
+        solo = rep.get("solo", {})
+        summ = {"built": rep.get("built"), "counts": rep.get("counts"), "null": rep.get("null_rate"), "trials": rep.get("trials"),
+                "pooled": solo.get("pooled"), "adopt": solo.get("adopt"), "cond": solo.get("adopt_conditions"),
+                "won": solo.get("folds_won"), "ci": solo.get("bootstrap_LRN_minus_B1"), "n_test": solo.get("n_test"),
+                "calib": solo.get("calibration"), "final": solo.get("final_model"), "seal": solo.get("seal_from"),
+                "folds": [{k: f.get(k) for k in ("quarter", "train", "train_pos", "test", "status")} |
+                          {"l": (f.get("LRN") or {}).get("spearman"), "b": (f.get("B1") or {}).get("spearman")} for f in solo.get("folds", [])]}
+    return {"ev": evs, "pairs": pairs, "report": summ}
+
+
 def build():
     cfg = json.load(open(os.path.join(ROOT, "collector", "config.json"), encoding="utf-8"))
     symbols = []
@@ -137,6 +193,8 @@ def build():
                 news.append([a["seendate"], a["topic"], a["title"][:200], a["url"], a.get("domain") or "",
                              a.get("language") or ""])
 
+    ev = build_events({x["s"] for x in symbols})
+
     status = {}
     sp = os.path.join(DATA, "status.json")
     if os.path.exists(sp):
@@ -147,6 +205,7 @@ def build():
            "symbols": symbols, "macro": macro, "news": news}
     js = "window.LAB=" + json.dumps(lab, ensure_ascii=False, separators=(",", ":")) + ";\n"
     pjs = "window.LAB_PIT=" + json.dumps(pit, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    ejs = "window.LAB_EV=" + json.dumps(ev, ensure_ascii=False, separators=(",", ":")) + ";\n"
 
     os.makedirs(os.path.join(ROOT, "lab"), exist_ok=True)
     with open(os.path.join(ROOT, "lab", "lab-data.js"), "w", encoding="utf-8") as f:
@@ -156,15 +215,18 @@ def build():
     assert marker in tpl
     with open(os.path.join(ROOT, "lab", "lab-pit.js"), "w", encoding="utf-8") as f:
         f.write(pjs)
+    with open(os.path.join(ROOT, "lab", "lab-ev.js"), "w", encoding="utf-8") as f:
+        f.write(ejs)
     with open(os.path.join(ROOT, "lab", "artifact.html"), "w", encoding="utf-8") as f:
-        f.write(tpl.replace(marker, '<script src="lab-data.js"></script><script src="lab-pit.js"></script>'))
-    inline = tpl.replace(marker, "<script>" + js.replace("</", "<\\/") + "</script><script>" + pjs.replace("</", "<\\/") + "</script>")
+        f.write(tpl.replace(marker, '<script src="lab-data.js"></script><script src="lab-pit.js"></script><script src="lab-ev.js"></script>'))
+    inline = tpl.replace(marker, "".join("<script>" + x.replace("</", "<\\/") + "</script>" for x in (js, pjs, ejs)))
     with open(os.path.join(ROOT, "lab.html"), "w", encoding="utf-8") as f:
         f.write('<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="UTF-8">\n'
                 '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                 '<style>html,body{margin:0}[hidden]{display:none!important}</style>\n</head>\n<body>\n'
                 + inline + "\n</body>\n</html>\n")
-    print(f"lab.html {len(inline) / 1e6:.1f}MB · 종목 {len(symbols)} · 거시 {len(macro)} · 뉴스 {len(news)} · 당시 기준 뉴스 {len(pit)}")
+    print(f"lab.html {len(inline) / 1e6:.1f}MB · 종목 {len(symbols)} · 거시 {len(macro)} · 뉴스 {len(news)} · 당시 기준 뉴스 {len(pit)}"
+          f" · 이벤트 쌍 {sum(len(v) for v in ev.get('pairs', {}).values())}")
 
 
 if __name__ == "__main__":

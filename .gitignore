@@ -3,3 +3,8 @@ lab/lab-data.js
 lab/artifact.html
 __pycache__/
 lab/lab-pit.js
+.cache/
+lab/lab-ev.js
+data/events/pairs.csv
+data/events/events_meta.json
+data/events/scores_oos.csv

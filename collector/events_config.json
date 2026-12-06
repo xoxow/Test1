@@ -1,0 +1,76 @@
+{
+  "_doc": "뉴스·지표 중요도 엔진 설정. 설계: docs/news-filter-design.md",
+  "assets": {
+    "BTCUSDT": {"daily": "crypto/BTCUSDT", "intraday": [["binance", "BTCUSDT", "5m"]], "session": "24x7", "class": "crypto",
+                "keywords": ["Bitcoin", "bitcoin"]},
+    "ETHUSDT": {"daily": "crypto/ETHUSDT", "intraday": [["binance", "ETHUSDT", "5m"]], "session": "24x7", "class": "crypto",
+                "keywords": ["Ethereum", "Ether "]},
+    "SPY": {"daily": "us/SPY", "intraday": [["yahoo", "SPY", "5m"], ["yahoo", "SPY", "1h"]], "session": "us_equity", "class": "us_index",
+            "keywords": ["S&P 500", "Wall Street", "Dow Jones", "stock market"]},
+    "QQQ": {"daily": "us/QQQ", "intraday": [["yahoo", "QQQ", "5m"], ["yahoo", "QQQ", "1h"]], "session": "us_equity", "class": "us_index",
+            "keywords": ["Nasdaq", "NASDAQ"]},
+    "TLT": {"daily": "us/TLT", "intraday": [["yahoo", "TLT", "5m"], ["yahoo", "TLT", "1h"]], "session": "us_equity", "class": "us_rates",
+            "keywords": ["Treasury yield", "bond market", "Treasury bond"]},
+    "GLD": {"daily": "us/GLD", "intraday": [["yahoo", "GLD", "5m"], ["yahoo", "GLD", "1h"]], "session": "us_equity", "class": "gold",
+            "keywords": ["price of gold", "gold price", "gold prices"]},
+    "AAPL": {"daily": "us/AAPL", "intraday": [["yahoo", "AAPL", "5m"], ["yahoo", "AAPL", "1h"]], "session": "us_equity", "class": "us_stock",
+             "keywords": ["Apple Inc", "Apple's", "iPhone", "Tim Cook"]},
+    "NVDA": {"daily": "us/NVDA", "intraday": [["yahoo", "NVDA", "5m"], ["yahoo", "NVDA", "1h"]], "session": "us_equity", "class": "us_stock",
+             "keywords": ["Nvidia", "NVIDIA"]},
+    "TSLA": {"daily": "us/TSLA", "intraday": [["yahoo", "TSLA", "5m"], ["yahoo", "TSLA", "1h"]], "session": "us_equity", "class": "us_stock",
+             "keywords": ["Tesla", "Elon Musk"]},
+    "ES=F": {"daily": "fx_commodity/ES=F", "intraday": [["yahoo", "ES=F", "5m"], ["yahoo", "ES=F", "1h"]], "session": "futures", "class": "us_index",
+             "keywords": ["S&P 500 futures"]},
+    "GC=F": {"daily": "fx_commodity/GC=F", "intraday": [["yahoo", "GC=F", "5m"], ["yahoo", "GC=F", "1h"]], "session": "futures", "class": "gold",
+             "keywords": ["price of gold", "gold price", "gold prices"]},
+    "CL=F": {"daily": "fx_commodity/CL=F", "intraday": [["yahoo", "CL=F", "5m"], ["yahoo", "CL=F", "1h"]], "session": "futures", "class": "oil",
+             "keywords": ["OPEC", "crude oil", "oil price", "oil prices", "Brent"]},
+    "KRW=X": {"daily": "fx_commodity/KRW=X", "intraday": [["yahoo", "KRW=X", "5m"], ["yahoo", "KRW=X", "1h"]], "session": "fx", "class": "fx",
+              "keywords": ["South Korean won", "Korean won"]},
+    "005930": {"daily": "kr/005930", "intraday": [["yahoo", "005930.KS", "5m"], ["yahoo", "005930.KS", "1h"]], "session": "kr_equity", "class": "kr_stock",
+               "keywords": ["Samsung"]},
+    "^KS11": {"daily": "index/^KS11", "intraday": [["yahoo", "^KS11", "5m"], ["yahoo", "^KS11", "1h"]], "session": "kr_equity", "class": "kr_index",
+              "keywords": ["KOSPI", "Korea Exchange", "South Korean stock"]}
+  },
+  "sessions": {
+    "24x7": {"type": "24x7"},
+    "us_equity": {"tz": "America/New_York", "open": "09:30", "close": "16:00"},
+    "kr_equity": {"tz": "Asia/Seoul", "open": "09:00", "close": "15:30"},
+    "futures": {"tz": "America/New_York", "open": "18:00", "close": "17:00"},
+    "fx": {"tz": "America/New_York", "open": "17:00", "close": "17:00"}
+  },
+  "relevance": {
+    "_doc": "S5 자산 관련성. 가족(family)별 자산군 계수. 사전에 고정한 표이며 가격 반응을 보고 고치지 않는다.",
+    "us_macro": {"us_index": 1.0, "us_rates": 1.0, "us_stock": 0.7, "gold": 0.7, "fx": 0.7, "crypto": 0.5, "oil": 0.3, "kr_index": 0.3, "kr_stock": 0.3},
+    "macro_keyword_factor": 0.5,
+    "macro_keywords": ["Federal Reserve", "interest rate", "inflation", "unemployment rate", "recession", "central bank", "tariff", "Treasury Department"]
+  },
+  "scheduled": {
+    "_doc": "S1 일정 중요도 등급표. tiers_valid_from 이전 날짜에는 적용하지 않는다(누출 점검 L-S1).",
+    "tiers_valid_from": "2000-01-01",
+    "tier_value": {"1": 1.0, "2": 0.5, "3": 0.2, "0": 0.0},
+    "types": {
+      "FOMC": {"tier": 1, "name": "FOMC 금리 결정", "family": "us_macro"},
+      "NFP": {"tier": 1, "name": "미국 고용보고서", "family": "us_macro", "time": "08:30", "tz": "America/New_York", "vintage": "PAYEMS"},
+      "CPI": {"tier": 1, "name": "미국 CPI", "family": "us_macro", "time": "08:30", "tz": "America/New_York", "vintage": "CPIAUCSL"},
+      "CLAIMS": {"tier": 2, "name": "미국 신규 실업수당 청구", "family": "us_macro", "time": "08:30", "tz": "America/New_York"},
+      "FOMC_UNSCHED": {"tier": 0, "name": "FOMC 비정례 결정", "family": "us_macro"}
+    }
+  },
+  "credibility": {
+    "_doc": "S3 출처 신뢰도 등급표(고정).",
+    "official": ["federalreserve.gov", "bls.gov", "sec.gov", "treasury.gov", ".gov", "europa.eu", "bok.or.kr", "dart.fss.or.kr"],
+    "wire": ["reuters.com", "apnews.com", "bloomberg.com", "afp.com", "yna.co.kr", "kyodonews"],
+    "major": ["wsj.com", "ft.com", "nytimes.com", "washingtonpost.com", "bbc.co.uk", "bbc.com", "cnbc.com", "theguardian.com", "economist.com",
+              "marketwatch.com", "nikkei.com", "aljazeera.com", "cnn.com", "npr.org", "latimes.com", "politico.com", "axios.com", "coindesk.com"],
+    "value": {"official": 1.0, "wire": 0.8, "major": 0.65, "other": 0.5, "social": 0.2},
+    "social": ["twitter.com", "x.com", "reddit.com", "t.me", "facebook.com"]
+  },
+  "weights_initial": {"_doc": "설계 4.3의 손 설정 가중치. 없는 신호는 빼고 나머지로 다시 정규화한다.",
+                      "f1": 0.35, "f2": 0.35, "f3": 0.15, "f4": 0.15, "f6": 0.20, "f7": 0.30},
+  "post": {"windows": {"5m": 300, "1h": 3600, "1d": "session"}, "sigma_days": 60, "sigma_min": 20, "sigma_scan_days": 130,
+           "big": 2.0, "label_window": "1d"},
+  "cluster": {"open_hours": 48, "j_ent": 0.5, "j_title": 0.3, "diffusion_minutes": 30, "lag_minutes": {"gdelt": 15}},
+  "learn": {"fold": "quarter", "min_train": 200, "min_pos": 20, "lambdas": [0.01, 0.1, 1.0, 10.0], "k": 3, "topk_period": "month",
+            "bootstrap": 300, "seal_days": 365, "seed": 7}
+}

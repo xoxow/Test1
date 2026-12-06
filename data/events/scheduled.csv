@@ -1,0 +1,1231 @@
+event_id,type,name,tier,family,scheduled_at,precision,time_quality,ref_period,first_value,source
+CLAIMS:2010-01-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-01-07T13:30:00Z,minute,rule,2010-01-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-01-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-01-14T13:30:00Z,minute,rule,2010-01-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-01-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-01-21T13:30:00Z,minute,rule,2010-01-21,,규칙: 매주 목요일 08:30 ET
+FOMC:2010-01-27,FOMC,FOMC 금리 결정,1,us_macro,2010-01-27T19:15:00Z,minute,practice,2010-01-27,,federalreserve.gov
+CLAIMS:2010-01-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-01-28T13:30:00Z,minute,rule,2010-01-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-02-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-02-04T13:30:00Z,minute,rule,2010-02-04,,규칙: 매주 목요일 08:30 ET
+NFP:2010-02-05,NFP,미국 고용보고서,1,us_macro,2010-02-05T13:30:00Z,minute,rule,2010-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-02-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-02-11T13:30:00Z,minute,rule,2010-02-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-02-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-02-18T13:30:00Z,minute,rule,2010-02-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-02-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-02-25T13:30:00Z,minute,rule,2010-02-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-03-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-03-04T13:30:00Z,minute,rule,2010-03-04,,규칙: 매주 목요일 08:30 ET
+NFP:2010-03-05,NFP,미국 고용보고서,1,us_macro,2010-03-05T13:30:00Z,minute,rule,2010-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-03-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-03-11T13:30:00Z,minute,rule,2010-03-11,,규칙: 매주 목요일 08:30 ET
+FOMC:2010-03-16,FOMC,FOMC 금리 결정,1,us_macro,2010-03-16T18:15:00Z,minute,practice,2010-03-16,,federalreserve.gov
+CLAIMS:2010-03-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-03-18T12:30:00Z,minute,rule,2010-03-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-03-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-03-25T12:30:00Z,minute,rule,2010-03-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-04-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-04-01T12:30:00Z,minute,rule,2010-04-01,,규칙: 매주 목요일 08:30 ET
+NFP:2010-04-02,NFP,미국 고용보고서,1,us_macro,2010-04-02T12:30:00Z,minute,rule,2010-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-04-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-04-08T12:30:00Z,minute,rule,2010-04-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-04-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-04-15T12:30:00Z,minute,rule,2010-04-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-04-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-04-22T12:30:00Z,minute,rule,2010-04-22,,규칙: 매주 목요일 08:30 ET
+FOMC:2010-04-28,FOMC,FOMC 금리 결정,1,us_macro,2010-04-28T18:15:00Z,minute,practice,2010-04-28,,federalreserve.gov
+CLAIMS:2010-04-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-04-29T12:30:00Z,minute,rule,2010-04-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-05-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-05-06T12:30:00Z,minute,rule,2010-05-06,,규칙: 매주 목요일 08:30 ET
+NFP:2010-05-07,NFP,미국 고용보고서,1,us_macro,2010-05-07T12:30:00Z,minute,rule,2010-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-05-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-05-13T12:30:00Z,minute,rule,2010-05-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-05-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-05-20T12:30:00Z,minute,rule,2010-05-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-05-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-05-27T12:30:00Z,minute,rule,2010-05-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-06-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-06-03T12:30:00Z,minute,rule,2010-06-03,,규칙: 매주 목요일 08:30 ET
+NFP:2010-06-04,NFP,미국 고용보고서,1,us_macro,2010-06-04T12:30:00Z,minute,rule,2010-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-06-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-06-10T12:30:00Z,minute,rule,2010-06-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-06-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-06-17T12:30:00Z,minute,rule,2010-06-17,,규칙: 매주 목요일 08:30 ET
+FOMC:2010-06-23,FOMC,FOMC 금리 결정,1,us_macro,2010-06-23T18:15:00Z,minute,practice,2010-06-23,,federalreserve.gov
+CLAIMS:2010-06-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-06-24T12:30:00Z,minute,rule,2010-06-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-07-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-07-01T12:30:00Z,minute,rule,2010-07-01,,규칙: 매주 목요일 08:30 ET
+NFP:2010-07-02,NFP,미국 고용보고서,1,us_macro,2010-07-02T12:30:00Z,minute,rule,2010-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-07-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-07-08T12:30:00Z,minute,rule,2010-07-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-07-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-07-15T12:30:00Z,minute,rule,2010-07-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-07-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-07-22T12:30:00Z,minute,rule,2010-07-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-07-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-07-29T12:30:00Z,minute,rule,2010-07-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-08-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-08-05T12:30:00Z,minute,rule,2010-08-05,,규칙: 매주 목요일 08:30 ET
+NFP:2010-08-06,NFP,미국 고용보고서,1,us_macro,2010-08-06T12:30:00Z,minute,rule,2010-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2010-08-10,FOMC,FOMC 금리 결정,1,us_macro,2010-08-10T18:15:00Z,minute,practice,2010-08-10,,federalreserve.gov
+CLAIMS:2010-08-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-08-12T12:30:00Z,minute,rule,2010-08-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-08-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-08-19T12:30:00Z,minute,rule,2010-08-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-08-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-08-26T12:30:00Z,minute,rule,2010-08-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-09-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-09-02T12:30:00Z,minute,rule,2010-09-02,,규칙: 매주 목요일 08:30 ET
+NFP:2010-09-03,NFP,미국 고용보고서,1,us_macro,2010-09-03T12:30:00Z,minute,rule,2010-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-09-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-09-09T12:30:00Z,minute,rule,2010-09-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-09-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-09-16T12:30:00Z,minute,rule,2010-09-16,,규칙: 매주 목요일 08:30 ET
+FOMC:2010-09-21,FOMC,FOMC 금리 결정,1,us_macro,2010-09-21T18:15:00Z,minute,practice,2010-09-21,,federalreserve.gov
+CLAIMS:2010-09-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-09-23T12:30:00Z,minute,rule,2010-09-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-09-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-09-30T12:30:00Z,minute,rule,2010-09-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-10-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-10-07T12:30:00Z,minute,rule,2010-10-07,,규칙: 매주 목요일 08:30 ET
+NFP:2010-10-08,NFP,미국 고용보고서,1,us_macro,2010-10-08T12:30:00Z,minute,rule,2010-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-10-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-10-14T12:30:00Z,minute,rule,2010-10-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-10-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-10-21T12:30:00Z,minute,rule,2010-10-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-10-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-10-28T12:30:00Z,minute,rule,2010-10-28,,규칙: 매주 목요일 08:30 ET
+FOMC:2010-11-03,FOMC,FOMC 금리 결정,1,us_macro,2010-11-03T18:15:00Z,minute,practice,2010-11-03,,federalreserve.gov
+CLAIMS:2010-11-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-11-04T12:30:00Z,minute,rule,2010-11-04,,규칙: 매주 목요일 08:30 ET
+NFP:2010-11-05,NFP,미국 고용보고서,1,us_macro,2010-11-05T12:30:00Z,minute,rule,2010-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-11-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-11-11T13:30:00Z,minute,rule,2010-11-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-11-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-11-18T13:30:00Z,minute,rule,2010-11-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-11-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-11-24T13:30:00Z,minute,rule,2010-11-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-12-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-12-02T13:30:00Z,minute,rule,2010-12-02,,규칙: 매주 목요일 08:30 ET
+NFP:2010-12-03,NFP,미국 고용보고서,1,us_macro,2010-12-03T13:30:00Z,minute,rule,2010-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2010-12-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-12-09T13:30:00Z,minute,rule,2010-12-09,,규칙: 매주 목요일 08:30 ET
+FOMC:2010-12-14,FOMC,FOMC 금리 결정,1,us_macro,2010-12-14T19:15:00Z,minute,practice,2010-12-14,,federalreserve.gov
+CLAIMS:2010-12-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-12-16T13:30:00Z,minute,rule,2010-12-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-12-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-12-23T13:30:00Z,minute,rule,2010-12-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2010-12-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2010-12-30T13:30:00Z,minute,rule,2010-12-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-01-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-01-06T13:30:00Z,minute,rule,2011-01-06,,규칙: 매주 목요일 08:30 ET
+NFP:2011-01-07,NFP,미국 고용보고서,1,us_macro,2011-01-07T13:30:00Z,minute,rule,2010-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-01-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-01-13T13:30:00Z,minute,rule,2011-01-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-01-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-01-20T13:30:00Z,minute,rule,2011-01-20,,규칙: 매주 목요일 08:30 ET
+FOMC:2011-01-26,FOMC,FOMC 금리 결정,1,us_macro,2011-01-26T19:15:00Z,minute,practice,2011-01-26,,federalreserve.gov
+CLAIMS:2011-01-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-01-27T13:30:00Z,minute,rule,2011-01-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-02-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-02-03T13:30:00Z,minute,rule,2011-02-03,,규칙: 매주 목요일 08:30 ET
+NFP:2011-02-04,NFP,미국 고용보고서,1,us_macro,2011-02-04T13:30:00Z,minute,rule,2011-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-02-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-02-10T13:30:00Z,minute,rule,2011-02-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-02-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-02-17T13:30:00Z,minute,rule,2011-02-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-02-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-02-24T13:30:00Z,minute,rule,2011-02-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-03-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-03-03T13:30:00Z,minute,rule,2011-03-03,,규칙: 매주 목요일 08:30 ET
+NFP:2011-03-04,NFP,미국 고용보고서,1,us_macro,2011-03-04T13:30:00Z,minute,rule,2011-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-03-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-03-10T13:30:00Z,minute,rule,2011-03-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2011-03-15,FOMC,FOMC 금리 결정,1,us_macro,2011-03-15T18:15:00Z,minute,practice,2011-03-15,,federalreserve.gov
+CLAIMS:2011-03-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-03-17T12:30:00Z,minute,rule,2011-03-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-03-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-03-24T12:30:00Z,minute,rule,2011-03-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-03-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-03-31T12:30:00Z,minute,rule,2011-03-31,,규칙: 매주 목요일 08:30 ET
+NFP:2011-04-01,NFP,미국 고용보고서,1,us_macro,2011-04-01T12:30:00Z,minute,rule,2011-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-04-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-04-07T12:30:00Z,minute,rule,2011-04-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-04-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-04-14T12:30:00Z,minute,rule,2011-04-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-04-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-04-21T12:30:00Z,minute,rule,2011-04-21,,규칙: 매주 목요일 08:30 ET
+FOMC:2011-04-27,FOMC,FOMC 금리 결정,1,us_macro,2011-04-27T16:30:00Z,minute,practice,2011-04-27,,federalreserve.gov
+CLAIMS:2011-04-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-04-28T12:30:00Z,minute,rule,2011-04-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-05-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-05-05T12:30:00Z,minute,rule,2011-05-05,,규칙: 매주 목요일 08:30 ET
+NFP:2011-05-06,NFP,미국 고용보고서,1,us_macro,2011-05-06T12:30:00Z,minute,rule,2011-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-05-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-05-12T12:30:00Z,minute,rule,2011-05-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-05-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-05-19T12:30:00Z,minute,rule,2011-05-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-05-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-05-26T12:30:00Z,minute,rule,2011-05-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-06-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-06-02T12:30:00Z,minute,rule,2011-06-02,,규칙: 매주 목요일 08:30 ET
+NFP:2011-06-03,NFP,미국 고용보고서,1,us_macro,2011-06-03T12:30:00Z,minute,rule,2011-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-06-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-06-09T12:30:00Z,minute,rule,2011-06-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-06-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-06-16T12:30:00Z,minute,rule,2011-06-16,,규칙: 매주 목요일 08:30 ET
+FOMC:2011-06-22,FOMC,FOMC 금리 결정,1,us_macro,2011-06-22T16:30:00Z,minute,practice,2011-06-22,,federalreserve.gov
+CLAIMS:2011-06-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-06-23T12:30:00Z,minute,rule,2011-06-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-06-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-06-30T12:30:00Z,minute,rule,2011-06-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-07-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-07-07T12:30:00Z,minute,rule,2011-07-07,,규칙: 매주 목요일 08:30 ET
+NFP:2011-07-08,NFP,미국 고용보고서,1,us_macro,2011-07-08T12:30:00Z,minute,rule,2011-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-07-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-07-14T12:30:00Z,minute,rule,2011-07-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-07-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-07-21T12:30:00Z,minute,rule,2011-07-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-07-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-07-28T12:30:00Z,minute,rule,2011-07-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-08-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-08-04T12:30:00Z,minute,rule,2011-08-04,,규칙: 매주 목요일 08:30 ET
+NFP:2011-08-05,NFP,미국 고용보고서,1,us_macro,2011-08-05T12:30:00Z,minute,rule,2011-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2011-08-09,FOMC,FOMC 금리 결정,1,us_macro,2011-08-09T18:15:00Z,minute,practice,2011-08-09,,federalreserve.gov
+CLAIMS:2011-08-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-08-11T12:30:00Z,minute,rule,2011-08-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-08-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-08-18T12:30:00Z,minute,rule,2011-08-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-08-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-08-25T12:30:00Z,minute,rule,2011-08-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-09-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-09-01T12:30:00Z,minute,rule,2011-09-01,,규칙: 매주 목요일 08:30 ET
+NFP:2011-09-02,NFP,미국 고용보고서,1,us_macro,2011-09-02T12:30:00Z,minute,rule,2011-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-09-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-09-08T12:30:00Z,minute,rule,2011-09-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-09-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-09-15T12:30:00Z,minute,rule,2011-09-15,,규칙: 매주 목요일 08:30 ET
+FOMC:2011-09-21,FOMC,FOMC 금리 결정,1,us_macro,2011-09-21T18:15:00Z,minute,practice,2011-09-21,,federalreserve.gov
+CLAIMS:2011-09-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-09-22T12:30:00Z,minute,rule,2011-09-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-09-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-09-29T12:30:00Z,minute,rule,2011-09-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-10-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-10-06T12:30:00Z,minute,rule,2011-10-06,,규칙: 매주 목요일 08:30 ET
+NFP:2011-10-07,NFP,미국 고용보고서,1,us_macro,2011-10-07T12:30:00Z,minute,rule,2011-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-10-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-10-13T12:30:00Z,minute,rule,2011-10-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-10-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-10-20T12:30:00Z,minute,rule,2011-10-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-10-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-10-27T12:30:00Z,minute,rule,2011-10-27,,규칙: 매주 목요일 08:30 ET
+FOMC:2011-11-02,FOMC,FOMC 금리 결정,1,us_macro,2011-11-02T16:30:00Z,minute,practice,2011-11-02,,federalreserve.gov
+CLAIMS:2011-11-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-11-03T12:30:00Z,minute,rule,2011-11-03,,규칙: 매주 목요일 08:30 ET
+NFP:2011-11-04,NFP,미국 고용보고서,1,us_macro,2011-11-04T12:30:00Z,minute,rule,2011-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-11-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-11-10T13:30:00Z,minute,rule,2011-11-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-11-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-11-17T13:30:00Z,minute,rule,2011-11-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-11-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-11-23T13:30:00Z,minute,rule,2011-11-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-12-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-12-01T13:30:00Z,minute,rule,2011-12-01,,규칙: 매주 목요일 08:30 ET
+NFP:2011-12-02,NFP,미국 고용보고서,1,us_macro,2011-12-02T13:30:00Z,minute,rule,2011-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2011-12-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-12-08T13:30:00Z,minute,rule,2011-12-08,,규칙: 매주 목요일 08:30 ET
+FOMC:2011-12-13,FOMC,FOMC 금리 결정,1,us_macro,2011-12-13T19:15:00Z,minute,practice,2011-12-13,,federalreserve.gov
+CLAIMS:2011-12-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-12-15T13:30:00Z,minute,rule,2011-12-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-12-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-12-22T13:30:00Z,minute,rule,2011-12-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2011-12-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2011-12-29T13:30:00Z,minute,rule,2011-12-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-01-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-01-05T13:30:00Z,minute,rule,2012-01-05,,규칙: 매주 목요일 08:30 ET
+NFP:2012-01-06,NFP,미국 고용보고서,1,us_macro,2012-01-06T13:30:00Z,minute,rule,2011-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-01-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-01-12T13:30:00Z,minute,rule,2012-01-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-01-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-01-19T13:30:00Z,minute,rule,2012-01-19,,규칙: 매주 목요일 08:30 ET
+FOMC:2012-01-25,FOMC,FOMC 금리 결정,1,us_macro,2012-01-25T17:30:00Z,minute,practice,2012-01-25,,federalreserve.gov
+CLAIMS:2012-01-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-01-26T13:30:00Z,minute,rule,2012-01-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-02-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-02-02T13:30:00Z,minute,rule,2012-02-02,,규칙: 매주 목요일 08:30 ET
+NFP:2012-02-03,NFP,미국 고용보고서,1,us_macro,2012-02-03T13:30:00Z,minute,rule,2012-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-02-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-02-09T13:30:00Z,minute,rule,2012-02-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-02-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-02-16T13:30:00Z,minute,rule,2012-02-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-02-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-02-23T13:30:00Z,minute,rule,2012-02-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-03-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-03-01T13:30:00Z,minute,rule,2012-03-01,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-03-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-03-08T13:30:00Z,minute,rule,2012-03-08,,규칙: 매주 목요일 08:30 ET
+NFP:2012-03-09,NFP,미국 고용보고서,1,us_macro,2012-03-09T13:30:00Z,minute,rule,2012-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2012-03-13,FOMC,FOMC 금리 결정,1,us_macro,2012-03-13T18:15:00Z,minute,practice,2012-03-13,,federalreserve.gov
+CLAIMS:2012-03-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-03-15T12:30:00Z,minute,rule,2012-03-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-03-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-03-22T12:30:00Z,minute,rule,2012-03-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-03-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-03-29T12:30:00Z,minute,rule,2012-03-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-04-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-04-05T12:30:00Z,minute,rule,2012-04-05,,규칙: 매주 목요일 08:30 ET
+NFP:2012-04-06,NFP,미국 고용보고서,1,us_macro,2012-04-06T12:30:00Z,minute,rule,2012-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-04-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-04-12T12:30:00Z,minute,rule,2012-04-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-04-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-04-19T12:30:00Z,minute,rule,2012-04-19,,규칙: 매주 목요일 08:30 ET
+FOMC:2012-04-25,FOMC,FOMC 금리 결정,1,us_macro,2012-04-25T16:30:00Z,minute,practice,2012-04-25,,federalreserve.gov
+CLAIMS:2012-04-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-04-26T12:30:00Z,minute,rule,2012-04-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-05-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-05-03T12:30:00Z,minute,rule,2012-05-03,,규칙: 매주 목요일 08:30 ET
+NFP:2012-05-04,NFP,미국 고용보고서,1,us_macro,2012-05-04T12:30:00Z,minute,rule,2012-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-05-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-05-10T12:30:00Z,minute,rule,2012-05-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-05-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-05-17T12:30:00Z,minute,rule,2012-05-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-05-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-05-24T12:30:00Z,minute,rule,2012-05-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-05-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-05-31T12:30:00Z,minute,rule,2012-05-31,,규칙: 매주 목요일 08:30 ET
+NFP:2012-06-01,NFP,미국 고용보고서,1,us_macro,2012-06-01T12:30:00Z,minute,rule,2012-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-06-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-06-07T12:30:00Z,minute,rule,2012-06-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-06-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-06-14T12:30:00Z,minute,rule,2012-06-14,,규칙: 매주 목요일 08:30 ET
+FOMC:2012-06-20,FOMC,FOMC 금리 결정,1,us_macro,2012-06-20T16:30:00Z,minute,practice,2012-06-20,,federalreserve.gov
+CLAIMS:2012-06-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-06-21T12:30:00Z,minute,rule,2012-06-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-06-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-06-28T12:30:00Z,minute,rule,2012-06-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-07-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-07-05T12:30:00Z,minute,rule,2012-07-05,,규칙: 매주 목요일 08:30 ET
+NFP:2012-07-06,NFP,미국 고용보고서,1,us_macro,2012-07-06T12:30:00Z,minute,rule,2012-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-07-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-07-12T12:30:00Z,minute,rule,2012-07-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-07-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-07-19T12:30:00Z,minute,rule,2012-07-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-07-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-07-26T12:30:00Z,minute,rule,2012-07-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-08-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-08-02T12:30:00Z,minute,rule,2012-08-02,,규칙: 매주 목요일 08:30 ET
+NFP:2012-08-03,NFP,미국 고용보고서,1,us_macro,2012-08-03T12:30:00Z,minute,rule,2012-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-08-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-08-09T12:30:00Z,minute,rule,2012-08-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-08-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-08-16T12:30:00Z,minute,rule,2012-08-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-08-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-08-23T12:30:00Z,minute,rule,2012-08-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-08-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-08-30T12:30:00Z,minute,rule,2012-08-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-09-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-09-06T12:30:00Z,minute,rule,2012-09-06,,규칙: 매주 목요일 08:30 ET
+NFP:2012-09-07,NFP,미국 고용보고서,1,us_macro,2012-09-07T12:30:00Z,minute,rule,2012-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-09-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-09-13T12:30:00Z,minute,rule,2012-09-13,,규칙: 매주 목요일 08:30 ET
+FOMC:2012-09-13,FOMC,FOMC 금리 결정,1,us_macro,2012-09-13T16:30:00Z,minute,practice,2012-09-13,,federalreserve.gov
+CLAIMS:2012-09-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-09-20T12:30:00Z,minute,rule,2012-09-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-09-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-09-27T12:30:00Z,minute,rule,2012-09-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-10-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-10-04T12:30:00Z,minute,rule,2012-10-04,,규칙: 매주 목요일 08:30 ET
+NFP:2012-10-05,NFP,미국 고용보고서,1,us_macro,2012-10-05T12:30:00Z,minute,rule,2012-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-10-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-10-11T12:30:00Z,minute,rule,2012-10-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-10-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-10-18T12:30:00Z,minute,rule,2012-10-18,,규칙: 매주 목요일 08:30 ET
+FOMC:2012-10-24,FOMC,FOMC 금리 결정,1,us_macro,2012-10-24T18:15:00Z,minute,practice,2012-10-24,,federalreserve.gov
+CLAIMS:2012-10-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-10-25T12:30:00Z,minute,rule,2012-10-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-11-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-11-01T12:30:00Z,minute,rule,2012-11-01,,규칙: 매주 목요일 08:30 ET
+NFP:2012-11-02,NFP,미국 고용보고서,1,us_macro,2012-11-02T12:30:00Z,minute,rule,2012-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2012-11-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-11-08T13:30:00Z,minute,rule,2012-11-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-11-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-11-15T13:30:00Z,minute,rule,2012-11-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-11-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-11-21T13:30:00Z,minute,rule,2012-11-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-11-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-11-29T13:30:00Z,minute,rule,2012-11-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-12-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-12-06T13:30:00Z,minute,rule,2012-12-06,,규칙: 매주 목요일 08:30 ET
+NFP:2012-12-07,NFP,미국 고용보고서,1,us_macro,2012-12-07T13:30:00Z,minute,rule,2012-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2012-12-12,FOMC,FOMC 금리 결정,1,us_macro,2012-12-12T17:30:00Z,minute,practice,2012-12-12,,federalreserve.gov
+CLAIMS:2012-12-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-12-13T13:30:00Z,minute,rule,2012-12-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-12-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-12-20T13:30:00Z,minute,rule,2012-12-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2012-12-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2012-12-27T13:30:00Z,minute,rule,2012-12-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-01-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-01-03T13:30:00Z,minute,rule,2013-01-03,,규칙: 매주 목요일 08:30 ET
+NFP:2013-01-04,NFP,미국 고용보고서,1,us_macro,2013-01-04T13:30:00Z,minute,rule,2012-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-01-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-01-10T13:30:00Z,minute,rule,2013-01-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-01-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-01-17T13:30:00Z,minute,rule,2013-01-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-01-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-01-24T13:30:00Z,minute,rule,2013-01-24,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-01-30,FOMC,FOMC 금리 결정,1,us_macro,2013-01-30T19:00:00Z,minute,official,2013-01-30,,federalreserve.gov
+CLAIMS:2013-01-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-01-31T13:30:00Z,minute,rule,2013-01-31,,규칙: 매주 목요일 08:30 ET
+NFP:2013-02-01,NFP,미국 고용보고서,1,us_macro,2013-02-01T13:30:00Z,minute,rule,2013-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-02-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-02-07T13:30:00Z,minute,rule,2013-02-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-02-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-02-14T13:30:00Z,minute,rule,2013-02-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-02-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-02-21T13:30:00Z,minute,rule,2013-02-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-02-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-02-28T13:30:00Z,minute,rule,2013-02-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-03-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-03-07T13:30:00Z,minute,rule,2013-03-07,,규칙: 매주 목요일 08:30 ET
+NFP:2013-03-08,NFP,미국 고용보고서,1,us_macro,2013-03-08T13:30:00Z,minute,rule,2013-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-03-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-03-14T12:30:00Z,minute,rule,2013-03-14,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-03-20,FOMC,FOMC 금리 결정,1,us_macro,2013-03-20T18:00:00Z,minute,official,2013-03-20,,federalreserve.gov
+CLAIMS:2013-03-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-03-21T12:30:00Z,minute,rule,2013-03-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-03-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-03-28T12:30:00Z,minute,rule,2013-03-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-04-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-04-04T12:30:00Z,minute,rule,2013-04-04,,규칙: 매주 목요일 08:30 ET
+NFP:2013-04-05,NFP,미국 고용보고서,1,us_macro,2013-04-05T12:30:00Z,minute,rule,2013-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-04-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-04-11T12:30:00Z,minute,rule,2013-04-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-04-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-04-18T12:30:00Z,minute,rule,2013-04-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-04-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-04-25T12:30:00Z,minute,rule,2013-04-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-05-01,FOMC,FOMC 금리 결정,1,us_macro,2013-05-01T18:00:00Z,minute,official,2013-05-01,,federalreserve.gov
+CLAIMS:2013-05-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-05-02T12:30:00Z,minute,rule,2013-05-02,,규칙: 매주 목요일 08:30 ET
+NFP:2013-05-03,NFP,미국 고용보고서,1,us_macro,2013-05-03T12:30:00Z,minute,rule,2013-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-05-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-05-09T12:30:00Z,minute,rule,2013-05-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-05-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-05-16T12:30:00Z,minute,rule,2013-05-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-05-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-05-23T12:30:00Z,minute,rule,2013-05-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-05-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-05-30T12:30:00Z,minute,rule,2013-05-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-06-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-06-06T12:30:00Z,minute,rule,2013-06-06,,규칙: 매주 목요일 08:30 ET
+NFP:2013-06-07,NFP,미국 고용보고서,1,us_macro,2013-06-07T12:30:00Z,minute,rule,2013-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-06-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-06-13T12:30:00Z,minute,rule,2013-06-13,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-06-19,FOMC,FOMC 금리 결정,1,us_macro,2013-06-19T18:00:00Z,minute,official,2013-06-19,,federalreserve.gov
+CLAIMS:2013-06-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-06-20T12:30:00Z,minute,rule,2013-06-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-06-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-06-27T12:30:00Z,minute,rule,2013-06-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-07-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-07-03T12:30:00Z,minute,rule,2013-07-04,,규칙: 매주 목요일 08:30 ET
+NFP:2013-07-05,NFP,미국 고용보고서,1,us_macro,2013-07-05T12:30:00Z,minute,rule,2013-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-07-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-07-11T12:30:00Z,minute,rule,2013-07-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-07-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-07-18T12:30:00Z,minute,rule,2013-07-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-07-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-07-25T12:30:00Z,minute,rule,2013-07-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-07-31,FOMC,FOMC 금리 결정,1,us_macro,2013-07-31T18:00:00Z,minute,official,2013-07-31,,federalreserve.gov
+CLAIMS:2013-08-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-08-01T12:30:00Z,minute,rule,2013-08-01,,규칙: 매주 목요일 08:30 ET
+NFP:2013-08-02,NFP,미국 고용보고서,1,us_macro,2013-08-02T12:30:00Z,minute,rule,2013-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-08-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-08-08T12:30:00Z,minute,rule,2013-08-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-08-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-08-15T12:30:00Z,minute,rule,2013-08-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-08-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-08-22T12:30:00Z,minute,rule,2013-08-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-08-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-08-29T12:30:00Z,minute,rule,2013-08-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-09-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-09-05T12:30:00Z,minute,rule,2013-09-05,,규칙: 매주 목요일 08:30 ET
+NFP:2013-09-06,NFP,미국 고용보고서,1,us_macro,2013-09-06T12:30:00Z,minute,rule,2013-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-09-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-09-12T12:30:00Z,minute,rule,2013-09-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-09-18,FOMC,FOMC 금리 결정,1,us_macro,2013-09-18T18:00:00Z,minute,official,2013-09-18,,federalreserve.gov
+CLAIMS:2013-09-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-09-19T12:30:00Z,minute,rule,2013-09-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-09-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-09-26T12:30:00Z,minute,rule,2013-09-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-10-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-10-03T12:30:00Z,minute,rule,2013-10-03,,규칙: 매주 목요일 08:30 ET
+NFP:2013-10-04,NFP,미국 고용보고서,1,us_macro,2013-10-04T12:30:00Z,minute,rule,2013-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-10-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-10-10T12:30:00Z,minute,rule,2013-10-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-10-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-10-17T12:30:00Z,minute,rule,2013-10-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-10-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-10-24T12:30:00Z,minute,rule,2013-10-24,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-10-30,FOMC,FOMC 금리 결정,1,us_macro,2013-10-30T18:00:00Z,minute,official,2013-10-30,,federalreserve.gov
+CLAIMS:2013-10-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-10-31T12:30:00Z,minute,rule,2013-10-31,,규칙: 매주 목요일 08:30 ET
+NFP:2013-11-01,NFP,미국 고용보고서,1,us_macro,2013-11-01T12:30:00Z,minute,rule,2013-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-11-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-11-07T13:30:00Z,minute,rule,2013-11-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-11-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-11-14T13:30:00Z,minute,rule,2013-11-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-11-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-11-21T13:30:00Z,minute,rule,2013-11-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-11-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-11-27T13:30:00Z,minute,rule,2013-11-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-12-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-12-05T13:30:00Z,minute,rule,2013-12-05,,규칙: 매주 목요일 08:30 ET
+NFP:2013-12-06,NFP,미국 고용보고서,1,us_macro,2013-12-06T13:30:00Z,minute,rule,2013-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2013-12-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-12-12T13:30:00Z,minute,rule,2013-12-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2013-12-18,FOMC,FOMC 금리 결정,1,us_macro,2013-12-18T19:00:00Z,minute,official,2013-12-18,,federalreserve.gov
+CLAIMS:2013-12-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-12-19T13:30:00Z,minute,rule,2013-12-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2013-12-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2013-12-26T13:30:00Z,minute,rule,2013-12-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-01-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-01-02T13:30:00Z,minute,rule,2014-01-02,,규칙: 매주 목요일 08:30 ET
+NFP:2014-01-03,NFP,미국 고용보고서,1,us_macro,2014-01-03T13:30:00Z,minute,rule,2013-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-01-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-01-09T13:30:00Z,minute,rule,2014-01-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-01-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-01-16T13:30:00Z,minute,rule,2014-01-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-01-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-01-23T13:30:00Z,minute,rule,2014-01-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-01-29,FOMC,FOMC 금리 결정,1,us_macro,2014-01-29T19:00:00Z,minute,official,2014-01-29,,federalreserve.gov
+CLAIMS:2014-01-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-01-30T13:30:00Z,minute,rule,2014-01-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-02-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-02-06T13:30:00Z,minute,rule,2014-02-06,,규칙: 매주 목요일 08:30 ET
+NFP:2014-02-07,NFP,미국 고용보고서,1,us_macro,2014-02-07T13:30:00Z,minute,rule,2014-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-02-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-02-13T13:30:00Z,minute,rule,2014-02-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-02-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-02-20T13:30:00Z,minute,rule,2014-02-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-02-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-02-27T13:30:00Z,minute,rule,2014-02-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-03-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-03-06T13:30:00Z,minute,rule,2014-03-06,,규칙: 매주 목요일 08:30 ET
+NFP:2014-03-07,NFP,미국 고용보고서,1,us_macro,2014-03-07T13:30:00Z,minute,rule,2014-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-03-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-03-13T12:30:00Z,minute,rule,2014-03-13,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-03-19,FOMC,FOMC 금리 결정,1,us_macro,2014-03-19T18:00:00Z,minute,official,2014-03-19,,federalreserve.gov
+CLAIMS:2014-03-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-03-20T12:30:00Z,minute,rule,2014-03-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-03-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-03-27T12:30:00Z,minute,rule,2014-03-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-04-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-04-03T12:30:00Z,minute,rule,2014-04-03,,규칙: 매주 목요일 08:30 ET
+NFP:2014-04-04,NFP,미국 고용보고서,1,us_macro,2014-04-04T12:30:00Z,minute,rule,2014-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-04-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-04-10T12:30:00Z,minute,rule,2014-04-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-04-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-04-17T12:30:00Z,minute,rule,2014-04-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-04-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-04-24T12:30:00Z,minute,rule,2014-04-24,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-04-30,FOMC,FOMC 금리 결정,1,us_macro,2014-04-30T18:00:00Z,minute,official,2014-04-30,,federalreserve.gov
+CLAIMS:2014-05-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-05-01T12:30:00Z,minute,rule,2014-05-01,,규칙: 매주 목요일 08:30 ET
+NFP:2014-05-02,NFP,미국 고용보고서,1,us_macro,2014-05-02T12:30:00Z,minute,rule,2014-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-05-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-05-08T12:30:00Z,minute,rule,2014-05-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-05-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-05-15T12:30:00Z,minute,rule,2014-05-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-05-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-05-22T12:30:00Z,minute,rule,2014-05-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-05-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-05-29T12:30:00Z,minute,rule,2014-05-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-06-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-06-05T12:30:00Z,minute,rule,2014-06-05,,규칙: 매주 목요일 08:30 ET
+NFP:2014-06-06,NFP,미국 고용보고서,1,us_macro,2014-06-06T12:30:00Z,minute,rule,2014-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-06-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-06-12T12:30:00Z,minute,rule,2014-06-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-06-18,FOMC,FOMC 금리 결정,1,us_macro,2014-06-18T18:00:00Z,minute,official,2014-06-18,,federalreserve.gov
+CLAIMS:2014-06-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-06-19T12:30:00Z,minute,rule,2014-06-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-06-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-06-26T12:30:00Z,minute,rule,2014-06-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-07-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-07-03T12:30:00Z,minute,rule,2014-07-03,,규칙: 매주 목요일 08:30 ET
+NFP:2014-07-04,NFP,미국 고용보고서,1,us_macro,2014-07-04T12:30:00Z,minute,rule,2014-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-07-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-07-10T12:30:00Z,minute,rule,2014-07-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-07-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-07-17T12:30:00Z,minute,rule,2014-07-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-07-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-07-24T12:30:00Z,minute,rule,2014-07-24,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-07-30,FOMC,FOMC 금리 결정,1,us_macro,2014-07-30T18:00:00Z,minute,official,2014-07-30,,federalreserve.gov
+CLAIMS:2014-07-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-07-31T12:30:00Z,minute,rule,2014-07-31,,규칙: 매주 목요일 08:30 ET
+NFP:2014-08-01,NFP,미국 고용보고서,1,us_macro,2014-08-01T12:30:00Z,minute,rule,2014-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-08-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-08-07T12:30:00Z,minute,rule,2014-08-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-08-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-08-14T12:30:00Z,minute,rule,2014-08-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-08-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-08-21T12:30:00Z,minute,rule,2014-08-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-08-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-08-28T12:30:00Z,minute,rule,2014-08-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-09-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-09-04T12:30:00Z,minute,rule,2014-09-04,,규칙: 매주 목요일 08:30 ET
+NFP:2014-09-05,NFP,미국 고용보고서,1,us_macro,2014-09-05T12:30:00Z,minute,rule,2014-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-09-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-09-11T12:30:00Z,minute,rule,2014-09-11,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-09-17,FOMC,FOMC 금리 결정,1,us_macro,2014-09-17T18:00:00Z,minute,official,2014-09-17,,federalreserve.gov
+CLAIMS:2014-09-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-09-18T12:30:00Z,minute,rule,2014-09-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-09-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-09-25T12:30:00Z,minute,rule,2014-09-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-10-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-10-02T12:30:00Z,minute,rule,2014-10-02,,규칙: 매주 목요일 08:30 ET
+NFP:2014-10-03,NFP,미국 고용보고서,1,us_macro,2014-10-03T12:30:00Z,minute,rule,2014-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-10-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-10-09T12:30:00Z,minute,rule,2014-10-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-10-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-10-16T12:30:00Z,minute,rule,2014-10-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-10-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-10-23T12:30:00Z,minute,rule,2014-10-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-10-29,FOMC,FOMC 금리 결정,1,us_macro,2014-10-29T18:00:00Z,minute,official,2014-10-29,,federalreserve.gov
+CLAIMS:2014-10-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-10-30T12:30:00Z,minute,rule,2014-10-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-11-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-11-06T13:30:00Z,minute,rule,2014-11-06,,규칙: 매주 목요일 08:30 ET
+NFP:2014-11-07,NFP,미국 고용보고서,1,us_macro,2014-11-07T13:30:00Z,minute,rule,2014-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-11-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-11-13T13:30:00Z,minute,rule,2014-11-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-11-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-11-20T13:30:00Z,minute,rule,2014-11-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-11-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-11-26T13:30:00Z,minute,rule,2014-11-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-12-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-12-04T13:30:00Z,minute,rule,2014-12-04,,규칙: 매주 목요일 08:30 ET
+NFP:2014-12-05,NFP,미국 고용보고서,1,us_macro,2014-12-05T13:30:00Z,minute,rule,2014-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2014-12-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-12-11T13:30:00Z,minute,rule,2014-12-11,,규칙: 매주 목요일 08:30 ET
+FOMC:2014-12-17,FOMC,FOMC 금리 결정,1,us_macro,2014-12-17T19:00:00Z,minute,official,2014-12-17,,federalreserve.gov
+CLAIMS:2014-12-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-12-18T13:30:00Z,minute,rule,2014-12-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-12-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-12-24T13:30:00Z,minute,rule,2014-12-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2014-12-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2014-12-31T13:30:00Z,minute,rule,2015-01-01,,규칙: 매주 목요일 08:30 ET
+NFP:2015-01-02,NFP,미국 고용보고서,1,us_macro,2015-01-02T13:30:00Z,minute,rule,2014-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-01-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-01-08T13:30:00Z,minute,rule,2015-01-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-01-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-01-15T13:30:00Z,minute,rule,2015-01-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-01-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-01-22T13:30:00Z,minute,rule,2015-01-22,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-01-28,FOMC,FOMC 금리 결정,1,us_macro,2015-01-28T19:00:00Z,minute,official,2015-01-28,,federalreserve.gov
+CLAIMS:2015-01-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-01-29T13:30:00Z,minute,rule,2015-01-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-02-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-02-05T13:30:00Z,minute,rule,2015-02-05,,규칙: 매주 목요일 08:30 ET
+NFP:2015-02-06,NFP,미국 고용보고서,1,us_macro,2015-02-06T13:30:00Z,minute,rule,2015-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-02-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-02-12T13:30:00Z,minute,rule,2015-02-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-02-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-02-19T13:30:00Z,minute,rule,2015-02-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-02-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-02-26T13:30:00Z,minute,rule,2015-02-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-03-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-03-05T13:30:00Z,minute,rule,2015-03-05,,규칙: 매주 목요일 08:30 ET
+NFP:2015-03-06,NFP,미국 고용보고서,1,us_macro,2015-03-06T13:30:00Z,minute,rule,2015-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-03-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-03-12T12:30:00Z,minute,rule,2015-03-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-03-18,FOMC,FOMC 금리 결정,1,us_macro,2015-03-18T18:00:00Z,minute,official,2015-03-18,,federalreserve.gov
+CLAIMS:2015-03-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-03-19T12:30:00Z,minute,rule,2015-03-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-03-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-03-26T12:30:00Z,minute,rule,2015-03-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-04-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-04-02T12:30:00Z,minute,rule,2015-04-02,,규칙: 매주 목요일 08:30 ET
+NFP:2015-04-03,NFP,미국 고용보고서,1,us_macro,2015-04-03T12:30:00Z,minute,rule,2015-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-04-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-04-09T12:30:00Z,minute,rule,2015-04-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-04-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-04-16T12:30:00Z,minute,rule,2015-04-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-04-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-04-23T12:30:00Z,minute,rule,2015-04-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-04-29,FOMC,FOMC 금리 결정,1,us_macro,2015-04-29T18:00:00Z,minute,official,2015-04-29,,federalreserve.gov
+CLAIMS:2015-04-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-04-30T12:30:00Z,minute,rule,2015-04-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-05-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-05-07T12:30:00Z,minute,rule,2015-05-07,,규칙: 매주 목요일 08:30 ET
+NFP:2015-05-08,NFP,미국 고용보고서,1,us_macro,2015-05-08T12:30:00Z,minute,rule,2015-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-05-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-05-14T12:30:00Z,minute,rule,2015-05-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-05-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-05-21T12:30:00Z,minute,rule,2015-05-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-05-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-05-28T12:30:00Z,minute,rule,2015-05-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-06-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-06-04T12:30:00Z,minute,rule,2015-06-04,,규칙: 매주 목요일 08:30 ET
+NFP:2015-06-05,NFP,미국 고용보고서,1,us_macro,2015-06-05T12:30:00Z,minute,rule,2015-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-06-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-06-11T12:30:00Z,minute,rule,2015-06-11,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-06-17,FOMC,FOMC 금리 결정,1,us_macro,2015-06-17T18:00:00Z,minute,official,2015-06-17,,federalreserve.gov
+CLAIMS:2015-06-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-06-18T12:30:00Z,minute,rule,2015-06-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-06-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-06-25T12:30:00Z,minute,rule,2015-06-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-07-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-07-02T12:30:00Z,minute,rule,2015-07-02,,규칙: 매주 목요일 08:30 ET
+NFP:2015-07-03,NFP,미국 고용보고서,1,us_macro,2015-07-03T12:30:00Z,minute,rule,2015-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-07-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-07-09T12:30:00Z,minute,rule,2015-07-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-07-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-07-16T12:30:00Z,minute,rule,2015-07-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-07-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-07-23T12:30:00Z,minute,rule,2015-07-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-07-29,FOMC,FOMC 금리 결정,1,us_macro,2015-07-29T18:00:00Z,minute,official,2015-07-29,,federalreserve.gov
+CLAIMS:2015-07-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-07-30T12:30:00Z,minute,rule,2015-07-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-08-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-08-06T12:30:00Z,minute,rule,2015-08-06,,규칙: 매주 목요일 08:30 ET
+NFP:2015-08-07,NFP,미국 고용보고서,1,us_macro,2015-08-07T12:30:00Z,minute,rule,2015-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-08-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-08-13T12:30:00Z,minute,rule,2015-08-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-08-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-08-20T12:30:00Z,minute,rule,2015-08-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-08-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-08-27T12:30:00Z,minute,rule,2015-08-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-09-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-09-03T12:30:00Z,minute,rule,2015-09-03,,규칙: 매주 목요일 08:30 ET
+NFP:2015-09-04,NFP,미국 고용보고서,1,us_macro,2015-09-04T12:30:00Z,minute,rule,2015-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-09-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-09-10T12:30:00Z,minute,rule,2015-09-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-09-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-09-17T12:30:00Z,minute,rule,2015-09-17,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-09-17,FOMC,FOMC 금리 결정,1,us_macro,2015-09-17T18:00:00Z,minute,official,2015-09-17,,federalreserve.gov
+CLAIMS:2015-09-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-09-24T12:30:00Z,minute,rule,2015-09-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-10-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-10-01T12:30:00Z,minute,rule,2015-10-01,,규칙: 매주 목요일 08:30 ET
+NFP:2015-10-02,NFP,미국 고용보고서,1,us_macro,2015-10-02T12:30:00Z,minute,rule,2015-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-10-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-10-08T12:30:00Z,minute,rule,2015-10-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-10-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-10-15T12:30:00Z,minute,rule,2015-10-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-10-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-10-22T12:30:00Z,minute,rule,2015-10-22,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-10-28,FOMC,FOMC 금리 결정,1,us_macro,2015-10-28T18:00:00Z,minute,official,2015-10-28,,federalreserve.gov
+CLAIMS:2015-10-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-10-29T12:30:00Z,minute,rule,2015-10-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-11-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-11-05T13:30:00Z,minute,rule,2015-11-05,,규칙: 매주 목요일 08:30 ET
+NFP:2015-11-06,NFP,미국 고용보고서,1,us_macro,2015-11-06T13:30:00Z,minute,rule,2015-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-11-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-11-12T13:30:00Z,minute,rule,2015-11-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-11-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-11-19T13:30:00Z,minute,rule,2015-11-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-11-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-11-25T13:30:00Z,minute,rule,2015-11-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-12-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-12-03T13:30:00Z,minute,rule,2015-12-03,,규칙: 매주 목요일 08:30 ET
+NFP:2015-12-04,NFP,미국 고용보고서,1,us_macro,2015-12-04T13:30:00Z,minute,rule,2015-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2015-12-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-12-10T13:30:00Z,minute,rule,2015-12-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2015-12-16,FOMC,FOMC 금리 결정,1,us_macro,2015-12-16T19:00:00Z,minute,official,2015-12-16,,federalreserve.gov
+CLAIMS:2015-12-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-12-17T13:30:00Z,minute,rule,2015-12-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-12-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-12-24T13:30:00Z,minute,rule,2015-12-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2015-12-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2015-12-31T13:30:00Z,minute,rule,2015-12-31,,규칙: 매주 목요일 08:30 ET
+NFP:2016-01-01,NFP,미국 고용보고서,1,us_macro,2016-01-01T13:30:00Z,minute,rule,2015-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-01-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-01-07T13:30:00Z,minute,rule,2016-01-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-01-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-01-14T13:30:00Z,minute,rule,2016-01-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-01-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-01-21T13:30:00Z,minute,rule,2016-01-21,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-01-27,FOMC,FOMC 금리 결정,1,us_macro,2016-01-27T19:00:00Z,minute,official,2016-01-27,,federalreserve.gov
+CLAIMS:2016-01-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-01-28T13:30:00Z,minute,rule,2016-01-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-02-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-02-04T13:30:00Z,minute,rule,2016-02-04,,규칙: 매주 목요일 08:30 ET
+NFP:2016-02-05,NFP,미국 고용보고서,1,us_macro,2016-02-05T13:30:00Z,minute,rule,2016-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-02-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-02-11T13:30:00Z,minute,rule,2016-02-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-02-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-02-18T13:30:00Z,minute,rule,2016-02-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-02-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-02-25T13:30:00Z,minute,rule,2016-02-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-03-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-03-03T13:30:00Z,minute,rule,2016-03-03,,규칙: 매주 목요일 08:30 ET
+NFP:2016-03-04,NFP,미국 고용보고서,1,us_macro,2016-03-04T13:30:00Z,minute,rule,2016-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-03-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-03-10T13:30:00Z,minute,rule,2016-03-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-03-16,FOMC,FOMC 금리 결정,1,us_macro,2016-03-16T18:00:00Z,minute,official,2016-03-16,,federalreserve.gov
+CLAIMS:2016-03-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-03-17T12:30:00Z,minute,rule,2016-03-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-03-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-03-24T12:30:00Z,minute,rule,2016-03-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-03-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-03-31T12:30:00Z,minute,rule,2016-03-31,,규칙: 매주 목요일 08:30 ET
+NFP:2016-04-01,NFP,미국 고용보고서,1,us_macro,2016-04-01T12:30:00Z,minute,rule,2016-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-04-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-04-07T12:30:00Z,minute,rule,2016-04-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-04-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-04-14T12:30:00Z,minute,rule,2016-04-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-04-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-04-21T12:30:00Z,minute,rule,2016-04-21,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-04-27,FOMC,FOMC 금리 결정,1,us_macro,2016-04-27T18:00:00Z,minute,official,2016-04-27,,federalreserve.gov
+CLAIMS:2016-04-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-04-28T12:30:00Z,minute,rule,2016-04-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-05-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-05-05T12:30:00Z,minute,rule,2016-05-05,,규칙: 매주 목요일 08:30 ET
+NFP:2016-05-06,NFP,미국 고용보고서,1,us_macro,2016-05-06T12:30:00Z,minute,rule,2016-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-05-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-05-12T12:30:00Z,minute,rule,2016-05-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-05-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-05-19T12:30:00Z,minute,rule,2016-05-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-05-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-05-26T12:30:00Z,minute,rule,2016-05-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-06-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-06-02T12:30:00Z,minute,rule,2016-06-02,,규칙: 매주 목요일 08:30 ET
+NFP:2016-06-03,NFP,미국 고용보고서,1,us_macro,2016-06-03T12:30:00Z,minute,rule,2016-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-06-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-06-09T12:30:00Z,minute,rule,2016-06-09,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-06-15,FOMC,FOMC 금리 결정,1,us_macro,2016-06-15T18:00:00Z,minute,official,2016-06-15,,federalreserve.gov
+CLAIMS:2016-06-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-06-16T12:30:00Z,minute,rule,2016-06-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-06-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-06-23T12:30:00Z,minute,rule,2016-06-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-06-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-06-30T12:30:00Z,minute,rule,2016-06-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-07-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-07-07T12:30:00Z,minute,rule,2016-07-07,,규칙: 매주 목요일 08:30 ET
+NFP:2016-07-08,NFP,미국 고용보고서,1,us_macro,2016-07-08T12:30:00Z,minute,rule,2016-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-07-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-07-14T12:30:00Z,minute,rule,2016-07-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-07-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-07-21T12:30:00Z,minute,rule,2016-07-21,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-07-27,FOMC,FOMC 금리 결정,1,us_macro,2016-07-27T18:00:00Z,minute,official,2016-07-27,,federalreserve.gov
+CLAIMS:2016-07-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-07-28T12:30:00Z,minute,rule,2016-07-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-08-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-08-04T12:30:00Z,minute,rule,2016-08-04,,규칙: 매주 목요일 08:30 ET
+NFP:2016-08-05,NFP,미국 고용보고서,1,us_macro,2016-08-05T12:30:00Z,minute,rule,2016-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-08-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-08-11T12:30:00Z,minute,rule,2016-08-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-08-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-08-18T12:30:00Z,minute,rule,2016-08-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-08-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-08-25T12:30:00Z,minute,rule,2016-08-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-09-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-09-01T12:30:00Z,minute,rule,2016-09-01,,규칙: 매주 목요일 08:30 ET
+NFP:2016-09-02,NFP,미국 고용보고서,1,us_macro,2016-09-02T12:30:00Z,minute,rule,2016-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-09-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-09-08T12:30:00Z,minute,rule,2016-09-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-09-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-09-15T12:30:00Z,minute,rule,2016-09-15,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-09-21,FOMC,FOMC 금리 결정,1,us_macro,2016-09-21T18:00:00Z,minute,official,2016-09-21,,federalreserve.gov
+CLAIMS:2016-09-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-09-22T12:30:00Z,minute,rule,2016-09-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-09-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-09-29T12:30:00Z,minute,rule,2016-09-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-10-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-10-06T12:30:00Z,minute,rule,2016-10-06,,규칙: 매주 목요일 08:30 ET
+NFP:2016-10-07,NFP,미국 고용보고서,1,us_macro,2016-10-07T12:30:00Z,minute,rule,2016-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-10-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-10-13T12:30:00Z,minute,rule,2016-10-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-10-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-10-20T12:30:00Z,minute,rule,2016-10-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-10-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-10-27T12:30:00Z,minute,rule,2016-10-27,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-11-02,FOMC,FOMC 금리 결정,1,us_macro,2016-11-02T18:00:00Z,minute,official,2016-11-02,,federalreserve.gov
+CLAIMS:2016-11-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-11-03T12:30:00Z,minute,rule,2016-11-03,,규칙: 매주 목요일 08:30 ET
+NFP:2016-11-04,NFP,미국 고용보고서,1,us_macro,2016-11-04T12:30:00Z,minute,rule,2016-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-11-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-11-10T13:30:00Z,minute,rule,2016-11-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-11-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-11-17T13:30:00Z,minute,rule,2016-11-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-11-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-11-23T13:30:00Z,minute,rule,2016-11-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-12-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-12-01T13:30:00Z,minute,rule,2016-12-01,,규칙: 매주 목요일 08:30 ET
+NFP:2016-12-02,NFP,미국 고용보고서,1,us_macro,2016-12-02T13:30:00Z,minute,rule,2016-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2016-12-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-12-08T13:30:00Z,minute,rule,2016-12-08,,규칙: 매주 목요일 08:30 ET
+FOMC:2016-12-14,FOMC,FOMC 금리 결정,1,us_macro,2016-12-14T19:00:00Z,minute,official,2016-12-14,,federalreserve.gov
+CLAIMS:2016-12-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-12-15T13:30:00Z,minute,rule,2016-12-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-12-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-12-22T13:30:00Z,minute,rule,2016-12-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2016-12-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2016-12-29T13:30:00Z,minute,rule,2016-12-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-01-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-01-05T13:30:00Z,minute,rule,2017-01-05,,규칙: 매주 목요일 08:30 ET
+NFP:2017-01-06,NFP,미국 고용보고서,1,us_macro,2017-01-06T13:30:00Z,minute,rule,2016-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-01-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-01-12T13:30:00Z,minute,rule,2017-01-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-01-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-01-19T13:30:00Z,minute,rule,2017-01-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-01-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-01-26T13:30:00Z,minute,rule,2017-01-26,,규칙: 매주 목요일 08:30 ET
+FOMC:2017-02-01,FOMC,FOMC 금리 결정,1,us_macro,2017-02-01T19:00:00Z,minute,official,2017-02-01,,federalreserve.gov
+CLAIMS:2017-02-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-02-02T13:30:00Z,minute,rule,2017-02-02,,규칙: 매주 목요일 08:30 ET
+NFP:2017-02-03,NFP,미국 고용보고서,1,us_macro,2017-02-03T13:30:00Z,minute,rule,2017-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-02-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-02-09T13:30:00Z,minute,rule,2017-02-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-02-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-02-16T13:30:00Z,minute,rule,2017-02-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-02-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-02-23T13:30:00Z,minute,rule,2017-02-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-03-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-03-02T13:30:00Z,minute,rule,2017-03-02,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-03-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-03-09T13:30:00Z,minute,rule,2017-03-09,,규칙: 매주 목요일 08:30 ET
+NFP:2017-03-10,NFP,미국 고용보고서,1,us_macro,2017-03-10T13:30:00Z,minute,rule,2017-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2017-03-15,FOMC,FOMC 금리 결정,1,us_macro,2017-03-15T18:00:00Z,minute,official,2017-03-15,,federalreserve.gov
+CLAIMS:2017-03-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-03-16T12:30:00Z,minute,rule,2017-03-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-03-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-03-23T12:30:00Z,minute,rule,2017-03-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-03-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-03-30T12:30:00Z,minute,rule,2017-03-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-04-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-04-06T12:30:00Z,minute,rule,2017-04-06,,규칙: 매주 목요일 08:30 ET
+NFP:2017-04-07,NFP,미국 고용보고서,1,us_macro,2017-04-07T12:30:00Z,minute,rule,2017-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-04-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-04-13T12:30:00Z,minute,rule,2017-04-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-04-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-04-20T12:30:00Z,minute,rule,2017-04-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-04-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-04-27T12:30:00Z,minute,rule,2017-04-27,,규칙: 매주 목요일 08:30 ET
+FOMC:2017-05-03,FOMC,FOMC 금리 결정,1,us_macro,2017-05-03T18:00:00Z,minute,official,2017-05-03,,federalreserve.gov
+CLAIMS:2017-05-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-05-04T12:30:00Z,minute,rule,2017-05-04,,규칙: 매주 목요일 08:30 ET
+NFP:2017-05-05,NFP,미국 고용보고서,1,us_macro,2017-05-05T12:30:00Z,minute,rule,2017-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-05-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-05-11T12:30:00Z,minute,rule,2017-05-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-05-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-05-18T12:30:00Z,minute,rule,2017-05-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-05-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-05-25T12:30:00Z,minute,rule,2017-05-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-06-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-06-01T12:30:00Z,minute,rule,2017-06-01,,규칙: 매주 목요일 08:30 ET
+NFP:2017-06-02,NFP,미국 고용보고서,1,us_macro,2017-06-02T12:30:00Z,minute,rule,2017-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-06-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-06-08T12:30:00Z,minute,rule,2017-06-08,,규칙: 매주 목요일 08:30 ET
+FOMC:2017-06-14,FOMC,FOMC 금리 결정,1,us_macro,2017-06-14T18:00:00Z,minute,official,2017-06-14,,federalreserve.gov
+CLAIMS:2017-06-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-06-15T12:30:00Z,minute,rule,2017-06-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-06-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-06-22T12:30:00Z,minute,rule,2017-06-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-06-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-06-29T12:30:00Z,minute,rule,2017-06-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-07-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-07-06T12:30:00Z,minute,rule,2017-07-06,,규칙: 매주 목요일 08:30 ET
+NFP:2017-07-07,NFP,미국 고용보고서,1,us_macro,2017-07-07T12:30:00Z,minute,rule,2017-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-07-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-07-13T12:30:00Z,minute,rule,2017-07-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-07-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-07-20T12:30:00Z,minute,rule,2017-07-20,,규칙: 매주 목요일 08:30 ET
+FOMC:2017-07-26,FOMC,FOMC 금리 결정,1,us_macro,2017-07-26T18:00:00Z,minute,official,2017-07-26,,federalreserve.gov
+CLAIMS:2017-07-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-07-27T12:30:00Z,minute,rule,2017-07-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-08-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-08-03T12:30:00Z,minute,rule,2017-08-03,,규칙: 매주 목요일 08:30 ET
+NFP:2017-08-04,NFP,미국 고용보고서,1,us_macro,2017-08-04T12:30:00Z,minute,rule,2017-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-08-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-08-10T12:30:00Z,minute,rule,2017-08-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-08-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-08-17T12:30:00Z,minute,rule,2017-08-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-08-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-08-24T12:30:00Z,minute,rule,2017-08-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-08-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-08-31T12:30:00Z,minute,rule,2017-08-31,,규칙: 매주 목요일 08:30 ET
+NFP:2017-09-01,NFP,미국 고용보고서,1,us_macro,2017-09-01T12:30:00Z,minute,rule,2017-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-09-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-09-07T12:30:00Z,minute,rule,2017-09-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-09-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-09-14T12:30:00Z,minute,rule,2017-09-14,,규칙: 매주 목요일 08:30 ET
+FOMC:2017-09-20,FOMC,FOMC 금리 결정,1,us_macro,2017-09-20T18:00:00Z,minute,official,2017-09-20,,federalreserve.gov
+CLAIMS:2017-09-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-09-21T12:30:00Z,minute,rule,2017-09-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-09-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-09-28T12:30:00Z,minute,rule,2017-09-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-10-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-10-05T12:30:00Z,minute,rule,2017-10-05,,규칙: 매주 목요일 08:30 ET
+NFP:2017-10-06,NFP,미국 고용보고서,1,us_macro,2017-10-06T12:30:00Z,minute,rule,2017-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-10-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-10-12T12:30:00Z,minute,rule,2017-10-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-10-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-10-19T12:30:00Z,minute,rule,2017-10-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-10-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-10-26T12:30:00Z,minute,rule,2017-10-26,,규칙: 매주 목요일 08:30 ET
+FOMC:2017-11-01,FOMC,FOMC 금리 결정,1,us_macro,2017-11-01T18:00:00Z,minute,official,2017-11-01,,federalreserve.gov
+CLAIMS:2017-11-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-11-02T12:30:00Z,minute,rule,2017-11-02,,규칙: 매주 목요일 08:30 ET
+NFP:2017-11-03,NFP,미국 고용보고서,1,us_macro,2017-11-03T12:30:00Z,minute,rule,2017-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2017-11-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-11-09T13:30:00Z,minute,rule,2017-11-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-11-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-11-16T13:30:00Z,minute,rule,2017-11-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-11-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-11-22T13:30:00Z,minute,rule,2017-11-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-11-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-11-30T13:30:00Z,minute,rule,2017-11-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-12-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-12-07T13:30:00Z,minute,rule,2017-12-07,,규칙: 매주 목요일 08:30 ET
+NFP:2017-12-08,NFP,미국 고용보고서,1,us_macro,2017-12-08T13:30:00Z,minute,rule,2017-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2017-12-13,FOMC,FOMC 금리 결정,1,us_macro,2017-12-13T19:00:00Z,minute,official,2017-12-13,,federalreserve.gov
+CLAIMS:2017-12-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-12-14T13:30:00Z,minute,rule,2017-12-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-12-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-12-21T13:30:00Z,minute,rule,2017-12-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2017-12-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2017-12-28T13:30:00Z,minute,rule,2017-12-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-01-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-01-04T13:30:00Z,minute,rule,2018-01-04,,규칙: 매주 목요일 08:30 ET
+NFP:2018-01-05,NFP,미국 고용보고서,1,us_macro,2018-01-05T13:30:00Z,minute,rule,2017-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-01-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-01-11T13:30:00Z,minute,rule,2018-01-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-01-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-01-18T13:30:00Z,minute,rule,2018-01-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-01-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-01-25T13:30:00Z,minute,rule,2018-01-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-01-31,FOMC,FOMC 금리 결정,1,us_macro,2018-01-31T19:00:00Z,minute,official,2018-01-31,,federalreserve.gov
+CLAIMS:2018-02-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-02-01T13:30:00Z,minute,rule,2018-02-01,,규칙: 매주 목요일 08:30 ET
+NFP:2018-02-02,NFP,미국 고용보고서,1,us_macro,2018-02-02T13:30:00Z,minute,rule,2018-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-02-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-02-08T13:30:00Z,minute,rule,2018-02-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-02-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-02-15T13:30:00Z,minute,rule,2018-02-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-02-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-02-22T13:30:00Z,minute,rule,2018-02-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-03-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-03-01T13:30:00Z,minute,rule,2018-03-01,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-03-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-03-08T13:30:00Z,minute,rule,2018-03-08,,규칙: 매주 목요일 08:30 ET
+NFP:2018-03-09,NFP,미국 고용보고서,1,us_macro,2018-03-09T13:30:00Z,minute,rule,2018-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-03-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-03-15T12:30:00Z,minute,rule,2018-03-15,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-03-21,FOMC,FOMC 금리 결정,1,us_macro,2018-03-21T18:00:00Z,minute,official,2018-03-21,,federalreserve.gov
+CLAIMS:2018-03-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-03-22T12:30:00Z,minute,rule,2018-03-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-03-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-03-29T12:30:00Z,minute,rule,2018-03-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-04-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-04-05T12:30:00Z,minute,rule,2018-04-05,,규칙: 매주 목요일 08:30 ET
+NFP:2018-04-06,NFP,미국 고용보고서,1,us_macro,2018-04-06T12:30:00Z,minute,rule,2018-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-04-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-04-12T12:30:00Z,minute,rule,2018-04-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-04-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-04-19T12:30:00Z,minute,rule,2018-04-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-04-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-04-26T12:30:00Z,minute,rule,2018-04-26,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-05-02,FOMC,FOMC 금리 결정,1,us_macro,2018-05-02T18:00:00Z,minute,official,2018-05-02,,federalreserve.gov
+CLAIMS:2018-05-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-05-03T12:30:00Z,minute,rule,2018-05-03,,규칙: 매주 목요일 08:30 ET
+NFP:2018-05-04,NFP,미국 고용보고서,1,us_macro,2018-05-04T12:30:00Z,minute,rule,2018-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-05-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-05-10T12:30:00Z,minute,rule,2018-05-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-05-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-05-17T12:30:00Z,minute,rule,2018-05-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-05-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-05-24T12:30:00Z,minute,rule,2018-05-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-05-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-05-31T12:30:00Z,minute,rule,2018-05-31,,규칙: 매주 목요일 08:30 ET
+NFP:2018-06-01,NFP,미국 고용보고서,1,us_macro,2018-06-01T12:30:00Z,minute,rule,2018-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-06-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-06-07T12:30:00Z,minute,rule,2018-06-07,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-06-13,FOMC,FOMC 금리 결정,1,us_macro,2018-06-13T18:00:00Z,minute,official,2018-06-13,,federalreserve.gov
+CLAIMS:2018-06-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-06-14T12:30:00Z,minute,rule,2018-06-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-06-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-06-21T12:30:00Z,minute,rule,2018-06-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-06-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-06-28T12:30:00Z,minute,rule,2018-06-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-07-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-07-05T12:30:00Z,minute,rule,2018-07-05,,규칙: 매주 목요일 08:30 ET
+NFP:2018-07-06,NFP,미국 고용보고서,1,us_macro,2018-07-06T12:30:00Z,minute,rule,2018-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-07-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-07-12T12:30:00Z,minute,rule,2018-07-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-07-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-07-19T12:30:00Z,minute,rule,2018-07-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-07-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-07-26T12:30:00Z,minute,rule,2018-07-26,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-08-01,FOMC,FOMC 금리 결정,1,us_macro,2018-08-01T18:00:00Z,minute,official,2018-08-01,,federalreserve.gov
+CLAIMS:2018-08-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-08-02T12:30:00Z,minute,rule,2018-08-02,,규칙: 매주 목요일 08:30 ET
+NFP:2018-08-03,NFP,미국 고용보고서,1,us_macro,2018-08-03T12:30:00Z,minute,rule,2018-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-08-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-08-09T12:30:00Z,minute,rule,2018-08-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-08-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-08-16T12:30:00Z,minute,rule,2018-08-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-08-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-08-23T12:30:00Z,minute,rule,2018-08-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-08-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-08-30T12:30:00Z,minute,rule,2018-08-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-09-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-09-06T12:30:00Z,minute,rule,2018-09-06,,규칙: 매주 목요일 08:30 ET
+NFP:2018-09-07,NFP,미국 고용보고서,1,us_macro,2018-09-07T12:30:00Z,minute,rule,2018-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-09-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-09-13T12:30:00Z,minute,rule,2018-09-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-09-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-09-20T12:30:00Z,minute,rule,2018-09-20,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-09-26,FOMC,FOMC 금리 결정,1,us_macro,2018-09-26T18:00:00Z,minute,official,2018-09-26,,federalreserve.gov
+CLAIMS:2018-09-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-09-27T12:30:00Z,minute,rule,2018-09-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-10-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-10-04T12:30:00Z,minute,rule,2018-10-04,,규칙: 매주 목요일 08:30 ET
+NFP:2018-10-05,NFP,미국 고용보고서,1,us_macro,2018-10-05T12:30:00Z,minute,rule,2018-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-10-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-10-11T12:30:00Z,minute,rule,2018-10-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-10-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-10-18T12:30:00Z,minute,rule,2018-10-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-10-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-10-25T12:30:00Z,minute,rule,2018-10-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-11-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-11-01T12:30:00Z,minute,rule,2018-11-01,,규칙: 매주 목요일 08:30 ET
+NFP:2018-11-02,NFP,미국 고용보고서,1,us_macro,2018-11-02T12:30:00Z,minute,rule,2018-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-11-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-11-08T13:30:00Z,minute,rule,2018-11-08,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-11-08,FOMC,FOMC 금리 결정,1,us_macro,2018-11-08T19:00:00Z,minute,official,2018-11-08,,federalreserve.gov
+CLAIMS:2018-11-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-11-15T13:30:00Z,minute,rule,2018-11-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-11-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-11-21T13:30:00Z,minute,rule,2018-11-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-11-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-11-29T13:30:00Z,minute,rule,2018-11-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-12-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-12-06T13:30:00Z,minute,rule,2018-12-06,,규칙: 매주 목요일 08:30 ET
+NFP:2018-12-07,NFP,미국 고용보고서,1,us_macro,2018-12-07T13:30:00Z,minute,rule,2018-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2018-12-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-12-13T13:30:00Z,minute,rule,2018-12-13,,규칙: 매주 목요일 08:30 ET
+FOMC:2018-12-19,FOMC,FOMC 금리 결정,1,us_macro,2018-12-19T19:00:00Z,minute,official,2018-12-19,,federalreserve.gov
+CLAIMS:2018-12-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-12-20T13:30:00Z,minute,rule,2018-12-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2018-12-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2018-12-27T13:30:00Z,minute,rule,2018-12-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-01-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-01-03T13:30:00Z,minute,rule,2019-01-03,,규칙: 매주 목요일 08:30 ET
+NFP:2019-01-04,NFP,미국 고용보고서,1,us_macro,2019-01-04T13:30:00Z,minute,rule,2018-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-01-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-01-10T13:30:00Z,minute,rule,2019-01-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-01-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-01-17T13:30:00Z,minute,rule,2019-01-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-01-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-01-24T13:30:00Z,minute,rule,2019-01-24,,규칙: 매주 목요일 08:30 ET
+FOMC:2019-01-30,FOMC,FOMC 금리 결정,1,us_macro,2019-01-30T19:00:00Z,minute,official,2019-01-30,,federalreserve.gov
+CLAIMS:2019-01-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-01-31T13:30:00Z,minute,rule,2019-01-31,,규칙: 매주 목요일 08:30 ET
+NFP:2019-02-01,NFP,미국 고용보고서,1,us_macro,2019-02-01T13:30:00Z,minute,rule,2019-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-02-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-02-07T13:30:00Z,minute,rule,2019-02-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-02-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-02-14T13:30:00Z,minute,rule,2019-02-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-02-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-02-21T13:30:00Z,minute,rule,2019-02-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-02-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-02-28T13:30:00Z,minute,rule,2019-02-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-03-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-03-07T13:30:00Z,minute,rule,2019-03-07,,규칙: 매주 목요일 08:30 ET
+NFP:2019-03-08,NFP,미국 고용보고서,1,us_macro,2019-03-08T13:30:00Z,minute,rule,2019-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-03-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-03-14T12:30:00Z,minute,rule,2019-03-14,,규칙: 매주 목요일 08:30 ET
+FOMC:2019-03-20,FOMC,FOMC 금리 결정,1,us_macro,2019-03-20T18:00:00Z,minute,official,2019-03-20,,federalreserve.gov
+CLAIMS:2019-03-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-03-21T12:30:00Z,minute,rule,2019-03-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-03-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-03-28T12:30:00Z,minute,rule,2019-03-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-04-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-04-04T12:30:00Z,minute,rule,2019-04-04,,규칙: 매주 목요일 08:30 ET
+NFP:2019-04-05,NFP,미국 고용보고서,1,us_macro,2019-04-05T12:30:00Z,minute,rule,2019-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-04-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-04-11T12:30:00Z,minute,rule,2019-04-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-04-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-04-18T12:30:00Z,minute,rule,2019-04-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-04-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-04-25T12:30:00Z,minute,rule,2019-04-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2019-05-01,FOMC,FOMC 금리 결정,1,us_macro,2019-05-01T18:00:00Z,minute,official,2019-05-01,,federalreserve.gov
+CLAIMS:2019-05-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-05-02T12:30:00Z,minute,rule,2019-05-02,,규칙: 매주 목요일 08:30 ET
+NFP:2019-05-03,NFP,미국 고용보고서,1,us_macro,2019-05-03T12:30:00Z,minute,rule,2019-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-05-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-05-09T12:30:00Z,minute,rule,2019-05-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-05-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-05-16T12:30:00Z,minute,rule,2019-05-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-05-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-05-23T12:30:00Z,minute,rule,2019-05-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-05-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-05-30T12:30:00Z,minute,rule,2019-05-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-06-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-06-06T12:30:00Z,minute,rule,2019-06-06,,규칙: 매주 목요일 08:30 ET
+NFP:2019-06-07,NFP,미국 고용보고서,1,us_macro,2019-06-07T12:30:00Z,minute,rule,2019-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-06-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-06-13T12:30:00Z,minute,rule,2019-06-13,,규칙: 매주 목요일 08:30 ET
+FOMC:2019-06-19,FOMC,FOMC 금리 결정,1,us_macro,2019-06-19T18:00:00Z,minute,official,2019-06-19,,federalreserve.gov
+CLAIMS:2019-06-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-06-20T12:30:00Z,minute,rule,2019-06-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-06-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-06-27T12:30:00Z,minute,rule,2019-06-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-07-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-07-03T12:30:00Z,minute,rule,2019-07-04,,규칙: 매주 목요일 08:30 ET
+NFP:2019-07-05,NFP,미국 고용보고서,1,us_macro,2019-07-05T12:30:00Z,minute,rule,2019-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-07-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-07-11T12:30:00Z,minute,rule,2019-07-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-07-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-07-18T12:30:00Z,minute,rule,2019-07-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-07-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-07-25T12:30:00Z,minute,rule,2019-07-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2019-07-31,FOMC,FOMC 금리 결정,1,us_macro,2019-07-31T18:00:00Z,minute,official,2019-07-31,,federalreserve.gov
+CLAIMS:2019-08-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-08-01T12:30:00Z,minute,rule,2019-08-01,,규칙: 매주 목요일 08:30 ET
+NFP:2019-08-02,NFP,미국 고용보고서,1,us_macro,2019-08-02T12:30:00Z,minute,rule,2019-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-08-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-08-08T12:30:00Z,minute,rule,2019-08-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-08-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-08-15T12:30:00Z,minute,rule,2019-08-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-08-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-08-22T12:30:00Z,minute,rule,2019-08-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-08-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-08-29T12:30:00Z,minute,rule,2019-08-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-09-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-09-05T12:30:00Z,minute,rule,2019-09-05,,규칙: 매주 목요일 08:30 ET
+NFP:2019-09-06,NFP,미국 고용보고서,1,us_macro,2019-09-06T12:30:00Z,minute,rule,2019-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-09-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-09-12T12:30:00Z,minute,rule,2019-09-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2019-09-18,FOMC,FOMC 금리 결정,1,us_macro,2019-09-18T18:00:00Z,minute,official,2019-09-18,,federalreserve.gov
+CLAIMS:2019-09-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-09-19T12:30:00Z,minute,rule,2019-09-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-09-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-09-26T12:30:00Z,minute,rule,2019-09-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-10-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-10-03T12:30:00Z,minute,rule,2019-10-03,,규칙: 매주 목요일 08:30 ET
+NFP:2019-10-04,NFP,미국 고용보고서,1,us_macro,2019-10-04T12:30:00Z,minute,rule,2019-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-10-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-10-10T12:30:00Z,minute,rule,2019-10-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-10-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-10-17T12:30:00Z,minute,rule,2019-10-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-10-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-10-24T12:30:00Z,minute,rule,2019-10-24,,규칙: 매주 목요일 08:30 ET
+FOMC:2019-10-30,FOMC,FOMC 금리 결정,1,us_macro,2019-10-30T18:00:00Z,minute,official,2019-10-30,,federalreserve.gov
+CLAIMS:2019-10-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-10-31T12:30:00Z,minute,rule,2019-10-31,,규칙: 매주 목요일 08:30 ET
+NFP:2019-11-01,NFP,미국 고용보고서,1,us_macro,2019-11-01T12:30:00Z,minute,rule,2019-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2019-11-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-11-07T13:30:00Z,minute,rule,2019-11-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-11-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-11-14T13:30:00Z,minute,rule,2019-11-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-11-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-11-21T13:30:00Z,minute,rule,2019-11-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-11-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-11-27T13:30:00Z,minute,rule,2019-11-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-12-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-12-05T13:30:00Z,minute,rule,2019-12-05,,규칙: 매주 목요일 08:30 ET
+NFP:2019-12-06,NFP,미국 고용보고서,1,us_macro,2019-12-06T13:30:00Z,minute,rule,2019-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2019-12-11,FOMC,FOMC 금리 결정,1,us_macro,2019-12-11T19:00:00Z,minute,official,2019-12-11,,federalreserve.gov
+CLAIMS:2019-12-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-12-12T13:30:00Z,minute,rule,2019-12-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-12-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-12-19T13:30:00Z,minute,rule,2019-12-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2019-12-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2019-12-26T13:30:00Z,minute,rule,2019-12-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-01-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-01-02T13:30:00Z,minute,rule,2020-01-02,,규칙: 매주 목요일 08:30 ET
+NFP:2020-01-03,NFP,미국 고용보고서,1,us_macro,2020-01-03T13:30:00Z,minute,rule,2019-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-01-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-01-09T13:30:00Z,minute,rule,2020-01-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-01-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-01-16T13:30:00Z,minute,rule,2020-01-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-01-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-01-23T13:30:00Z,minute,rule,2020-01-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2020-01-29,FOMC,FOMC 금리 결정,1,us_macro,2020-01-29T19:00:00Z,minute,official,2020-01-29,,federalreserve.gov
+CLAIMS:2020-01-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-01-30T13:30:00Z,minute,rule,2020-01-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-02-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-02-06T13:30:00Z,minute,rule,2020-02-06,,규칙: 매주 목요일 08:30 ET
+NFP:2020-02-07,NFP,미국 고용보고서,1,us_macro,2020-02-07T13:30:00Z,minute,rule,2020-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-02-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-02-13T13:30:00Z,minute,rule,2020-02-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-02-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-02-20T13:30:00Z,minute,rule,2020-02-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-02-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-02-27T13:30:00Z,minute,rule,2020-02-27,,규칙: 매주 목요일 08:30 ET
+FOMC_UNSCHED:2020-03-02,FOMC_UNSCHED,FOMC 비정례 결정,0,us_macro,2020-03-02T00:00:00Z,day,day,2020-03-02,,federalreserve.gov
+CLAIMS:2020-03-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-03-05T13:30:00Z,minute,rule,2020-03-05,,규칙: 매주 목요일 08:30 ET
+NFP:2020-03-06,NFP,미국 고용보고서,1,us_macro,2020-03-06T13:30:00Z,minute,rule,2020-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-03-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-03-12T12:30:00Z,minute,rule,2020-03-12,,규칙: 매주 목요일 08:30 ET
+FOMC_UNSCHED:2020-03-15,FOMC_UNSCHED,FOMC 비정례 결정,0,us_macro,2020-03-15T00:00:00Z,day,day,2020-03-15,,federalreserve.gov
+CLAIMS:2020-03-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-03-19T12:30:00Z,minute,rule,2020-03-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-03-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-03-26T12:30:00Z,minute,rule,2020-03-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-04-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-04-02T12:30:00Z,minute,rule,2020-04-02,,규칙: 매주 목요일 08:30 ET
+NFP:2020-04-03,NFP,미국 고용보고서,1,us_macro,2020-04-03T12:30:00Z,minute,rule,2020-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-04-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-04-09T12:30:00Z,minute,rule,2020-04-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-04-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-04-16T12:30:00Z,minute,rule,2020-04-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-04-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-04-23T12:30:00Z,minute,rule,2020-04-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2020-04-29,FOMC,FOMC 금리 결정,1,us_macro,2020-04-29T18:00:00Z,minute,official,2020-04-29,,federalreserve.gov
+CLAIMS:2020-04-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-04-30T12:30:00Z,minute,rule,2020-04-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-05-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-05-07T12:30:00Z,minute,rule,2020-05-07,,규칙: 매주 목요일 08:30 ET
+NFP:2020-05-08,NFP,미국 고용보고서,1,us_macro,2020-05-08T12:30:00Z,minute,rule,2020-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-05-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-05-14T12:30:00Z,minute,rule,2020-05-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-05-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-05-21T12:30:00Z,minute,rule,2020-05-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-05-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-05-28T12:30:00Z,minute,rule,2020-05-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-06-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-06-04T12:30:00Z,minute,rule,2020-06-04,,규칙: 매주 목요일 08:30 ET
+NFP:2020-06-05,NFP,미국 고용보고서,1,us_macro,2020-06-05T12:30:00Z,minute,rule,2020-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2020-06-10,FOMC,FOMC 금리 결정,1,us_macro,2020-06-10T18:00:00Z,minute,official,2020-06-10,,federalreserve.gov
+CLAIMS:2020-06-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-06-11T12:30:00Z,minute,rule,2020-06-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-06-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-06-18T12:30:00Z,minute,rule,2020-06-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-06-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-06-25T12:30:00Z,minute,rule,2020-06-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-07-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-07-02T12:30:00Z,minute,rule,2020-07-02,,규칙: 매주 목요일 08:30 ET
+NFP:2020-07-03,NFP,미국 고용보고서,1,us_macro,2020-07-03T12:30:00Z,minute,rule,2020-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-07-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-07-09T12:30:00Z,minute,rule,2020-07-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-07-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-07-16T12:30:00Z,minute,rule,2020-07-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-07-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-07-23T12:30:00Z,minute,rule,2020-07-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2020-07-29,FOMC,FOMC 금리 결정,1,us_macro,2020-07-29T18:00:00Z,minute,official,2020-07-29,,federalreserve.gov
+CLAIMS:2020-07-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-07-30T12:30:00Z,minute,rule,2020-07-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-08-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-08-06T12:30:00Z,minute,rule,2020-08-06,,규칙: 매주 목요일 08:30 ET
+NFP:2020-08-07,NFP,미국 고용보고서,1,us_macro,2020-08-07T12:30:00Z,minute,rule,2020-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-08-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-08-13T12:30:00Z,minute,rule,2020-08-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-08-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-08-20T12:30:00Z,minute,rule,2020-08-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-08-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-08-27T12:30:00Z,minute,rule,2020-08-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-09-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-09-03T12:30:00Z,minute,rule,2020-09-03,,규칙: 매주 목요일 08:30 ET
+NFP:2020-09-04,NFP,미국 고용보고서,1,us_macro,2020-09-04T12:30:00Z,minute,rule,2020-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-09-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-09-10T12:30:00Z,minute,rule,2020-09-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2020-09-16,FOMC,FOMC 금리 결정,1,us_macro,2020-09-16T18:00:00Z,minute,official,2020-09-16,,federalreserve.gov
+CLAIMS:2020-09-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-09-17T12:30:00Z,minute,rule,2020-09-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-09-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-09-24T12:30:00Z,minute,rule,2020-09-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-10-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-10-01T12:30:00Z,minute,rule,2020-10-01,,규칙: 매주 목요일 08:30 ET
+NFP:2020-10-02,NFP,미국 고용보고서,1,us_macro,2020-10-02T12:30:00Z,minute,rule,2020-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-10-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-10-08T12:30:00Z,minute,rule,2020-10-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-10-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-10-15T12:30:00Z,minute,rule,2020-10-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-10-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-10-22T12:30:00Z,minute,rule,2020-10-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-10-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-10-29T12:30:00Z,minute,rule,2020-10-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-11-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-11-05T13:30:00Z,minute,rule,2020-11-05,,규칙: 매주 목요일 08:30 ET
+FOMC:2020-11-05,FOMC,FOMC 금리 결정,1,us_macro,2020-11-05T19:00:00Z,minute,official,2020-11-05,,federalreserve.gov
+NFP:2020-11-06,NFP,미국 고용보고서,1,us_macro,2020-11-06T13:30:00Z,minute,rule,2020-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-11-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-11-12T13:30:00Z,minute,rule,2020-11-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-11-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-11-19T13:30:00Z,minute,rule,2020-11-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-11-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-11-25T13:30:00Z,minute,rule,2020-11-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-12-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-12-03T13:30:00Z,minute,rule,2020-12-03,,규칙: 매주 목요일 08:30 ET
+NFP:2020-12-04,NFP,미국 고용보고서,1,us_macro,2020-12-04T13:30:00Z,minute,rule,2020-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2020-12-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-12-10T13:30:00Z,minute,rule,2020-12-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2020-12-16,FOMC,FOMC 금리 결정,1,us_macro,2020-12-16T19:00:00Z,minute,official,2020-12-16,,federalreserve.gov
+CLAIMS:2020-12-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-12-17T13:30:00Z,minute,rule,2020-12-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-12-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-12-24T13:30:00Z,minute,rule,2020-12-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2020-12-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2020-12-31T13:30:00Z,minute,rule,2020-12-31,,규칙: 매주 목요일 08:30 ET
+NFP:2021-01-01,NFP,미국 고용보고서,1,us_macro,2021-01-01T13:30:00Z,minute,rule,2020-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-01-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-01-07T13:30:00Z,minute,rule,2021-01-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-01-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-01-14T13:30:00Z,minute,rule,2021-01-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-01-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-01-21T13:30:00Z,minute,rule,2021-01-21,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-01-27,FOMC,FOMC 금리 결정,1,us_macro,2021-01-27T19:00:00Z,minute,official,2021-01-27,,federalreserve.gov
+CLAIMS:2021-01-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-01-28T13:30:00Z,minute,rule,2021-01-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-02-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-02-04T13:30:00Z,minute,rule,2021-02-04,,규칙: 매주 목요일 08:30 ET
+NFP:2021-02-05,NFP,미국 고용보고서,1,us_macro,2021-02-05T13:30:00Z,minute,rule,2021-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-02-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-02-11T13:30:00Z,minute,rule,2021-02-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-02-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-02-18T13:30:00Z,minute,rule,2021-02-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-02-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-02-25T13:30:00Z,minute,rule,2021-02-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-03-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-03-04T13:30:00Z,minute,rule,2021-03-04,,규칙: 매주 목요일 08:30 ET
+NFP:2021-03-05,NFP,미국 고용보고서,1,us_macro,2021-03-05T13:30:00Z,minute,rule,2021-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-03-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-03-11T13:30:00Z,minute,rule,2021-03-11,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-03-17,FOMC,FOMC 금리 결정,1,us_macro,2021-03-17T18:00:00Z,minute,official,2021-03-17,,federalreserve.gov
+CLAIMS:2021-03-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-03-18T12:30:00Z,minute,rule,2021-03-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-03-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-03-25T12:30:00Z,minute,rule,2021-03-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-04-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-04-01T12:30:00Z,minute,rule,2021-04-01,,규칙: 매주 목요일 08:30 ET
+NFP:2021-04-02,NFP,미국 고용보고서,1,us_macro,2021-04-02T12:30:00Z,minute,rule,2021-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-04-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-04-08T12:30:00Z,minute,rule,2021-04-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-04-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-04-15T12:30:00Z,minute,rule,2021-04-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-04-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-04-22T12:30:00Z,minute,rule,2021-04-22,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-04-28,FOMC,FOMC 금리 결정,1,us_macro,2021-04-28T18:00:00Z,minute,official,2021-04-28,,federalreserve.gov
+CLAIMS:2021-04-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-04-29T12:30:00Z,minute,rule,2021-04-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-05-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-05-06T12:30:00Z,minute,rule,2021-05-06,,규칙: 매주 목요일 08:30 ET
+NFP:2021-05-07,NFP,미국 고용보고서,1,us_macro,2021-05-07T12:30:00Z,minute,rule,2021-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-05-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-05-13T12:30:00Z,minute,rule,2021-05-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-05-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-05-20T12:30:00Z,minute,rule,2021-05-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-05-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-05-27T12:30:00Z,minute,rule,2021-05-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-06-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-06-03T12:30:00Z,minute,rule,2021-06-03,,규칙: 매주 목요일 08:30 ET
+NFP:2021-06-04,NFP,미국 고용보고서,1,us_macro,2021-06-04T12:30:00Z,minute,rule,2021-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-06-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-06-10T12:30:00Z,minute,rule,2021-06-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-06-16,FOMC,FOMC 금리 결정,1,us_macro,2021-06-16T18:00:00Z,minute,official,2021-06-16,,federalreserve.gov
+CLAIMS:2021-06-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-06-17T12:30:00Z,minute,rule,2021-06-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-06-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-06-24T12:30:00Z,minute,rule,2021-06-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-07-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-07-01T12:30:00Z,minute,rule,2021-07-01,,규칙: 매주 목요일 08:30 ET
+NFP:2021-07-02,NFP,미국 고용보고서,1,us_macro,2021-07-02T12:30:00Z,minute,rule,2021-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-07-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-07-08T12:30:00Z,minute,rule,2021-07-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-07-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-07-15T12:30:00Z,minute,rule,2021-07-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-07-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-07-22T12:30:00Z,minute,rule,2021-07-22,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-07-28,FOMC,FOMC 금리 결정,1,us_macro,2021-07-28T18:00:00Z,minute,official,2021-07-28,,federalreserve.gov
+CLAIMS:2021-07-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-07-29T12:30:00Z,minute,rule,2021-07-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-08-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-08-05T12:30:00Z,minute,rule,2021-08-05,,규칙: 매주 목요일 08:30 ET
+NFP:2021-08-06,NFP,미국 고용보고서,1,us_macro,2021-08-06T12:30:00Z,minute,rule,2021-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-08-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-08-12T12:30:00Z,minute,rule,2021-08-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-08-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-08-19T12:30:00Z,minute,rule,2021-08-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-08-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-08-26T12:30:00Z,minute,rule,2021-08-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-09-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-09-02T12:30:00Z,minute,rule,2021-09-02,,규칙: 매주 목요일 08:30 ET
+NFP:2021-09-03,NFP,미국 고용보고서,1,us_macro,2021-09-03T12:30:00Z,minute,rule,2021-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-09-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-09-09T12:30:00Z,minute,rule,2021-09-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-09-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-09-16T12:30:00Z,minute,rule,2021-09-16,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-09-22,FOMC,FOMC 금리 결정,1,us_macro,2021-09-22T18:00:00Z,minute,official,2021-09-22,,federalreserve.gov
+CLAIMS:2021-09-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-09-23T12:30:00Z,minute,rule,2021-09-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-09-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-09-30T12:30:00Z,minute,rule,2021-09-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-10-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-10-07T12:30:00Z,minute,rule,2021-10-07,,규칙: 매주 목요일 08:30 ET
+NFP:2021-10-08,NFP,미국 고용보고서,1,us_macro,2021-10-08T12:30:00Z,minute,rule,2021-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-10-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-10-14T12:30:00Z,minute,rule,2021-10-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-10-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-10-21T12:30:00Z,minute,rule,2021-10-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-10-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-10-28T12:30:00Z,minute,rule,2021-10-28,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-11-03,FOMC,FOMC 금리 결정,1,us_macro,2021-11-03T18:00:00Z,minute,official,2021-11-03,,federalreserve.gov
+CLAIMS:2021-11-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-11-04T12:30:00Z,minute,rule,2021-11-04,,규칙: 매주 목요일 08:30 ET
+NFP:2021-11-05,NFP,미국 고용보고서,1,us_macro,2021-11-05T12:30:00Z,minute,rule,2021-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-11-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-11-11T13:30:00Z,minute,rule,2021-11-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-11-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-11-18T13:30:00Z,minute,rule,2021-11-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-11-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-11-24T13:30:00Z,minute,rule,2021-11-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-12-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-12-02T13:30:00Z,minute,rule,2021-12-02,,규칙: 매주 목요일 08:30 ET
+NFP:2021-12-03,NFP,미국 고용보고서,1,us_macro,2021-12-03T13:30:00Z,minute,rule,2021-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2021-12-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-12-09T13:30:00Z,minute,rule,2021-12-09,,규칙: 매주 목요일 08:30 ET
+FOMC:2021-12-15,FOMC,FOMC 금리 결정,1,us_macro,2021-12-15T19:00:00Z,minute,official,2021-12-15,,federalreserve.gov
+CLAIMS:2021-12-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-12-16T13:30:00Z,minute,rule,2021-12-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-12-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-12-23T13:30:00Z,minute,rule,2021-12-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2021-12-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2021-12-30T13:30:00Z,minute,rule,2021-12-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-01-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-01-06T13:30:00Z,minute,rule,2022-01-06,,규칙: 매주 목요일 08:30 ET
+NFP:2022-01-07,NFP,미국 고용보고서,1,us_macro,2022-01-07T13:30:00Z,minute,rule,2021-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-01-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-01-13T13:30:00Z,minute,rule,2022-01-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-01-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-01-20T13:30:00Z,minute,rule,2022-01-20,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-01-26,FOMC,FOMC 금리 결정,1,us_macro,2022-01-26T19:00:00Z,minute,official,2022-01-26,,federalreserve.gov
+CLAIMS:2022-01-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-01-27T13:30:00Z,minute,rule,2022-01-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-02-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-02-03T13:30:00Z,minute,rule,2022-02-03,,규칙: 매주 목요일 08:30 ET
+NFP:2022-02-04,NFP,미국 고용보고서,1,us_macro,2022-02-04T13:30:00Z,minute,rule,2022-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-02-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-02-10T13:30:00Z,minute,rule,2022-02-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-02-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-02-17T13:30:00Z,minute,rule,2022-02-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-02-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-02-24T13:30:00Z,minute,rule,2022-02-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-03-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-03-03T13:30:00Z,minute,rule,2022-03-03,,규칙: 매주 목요일 08:30 ET
+NFP:2022-03-04,NFP,미국 고용보고서,1,us_macro,2022-03-04T13:30:00Z,minute,rule,2022-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-03-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-03-10T13:30:00Z,minute,rule,2022-03-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-03-16,FOMC,FOMC 금리 결정,1,us_macro,2022-03-16T18:00:00Z,minute,official,2022-03-16,,federalreserve.gov
+CLAIMS:2022-03-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-03-17T12:30:00Z,minute,rule,2022-03-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-03-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-03-24T12:30:00Z,minute,rule,2022-03-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-03-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-03-31T12:30:00Z,minute,rule,2022-03-31,,규칙: 매주 목요일 08:30 ET
+NFP:2022-04-01,NFP,미국 고용보고서,1,us_macro,2022-04-01T12:30:00Z,minute,rule,2022-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-04-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-04-07T12:30:00Z,minute,rule,2022-04-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-04-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-04-14T12:30:00Z,minute,rule,2022-04-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-04-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-04-21T12:30:00Z,minute,rule,2022-04-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-04-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-04-28T12:30:00Z,minute,rule,2022-04-28,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-05-04,FOMC,FOMC 금리 결정,1,us_macro,2022-05-04T18:00:00Z,minute,official,2022-05-04,,federalreserve.gov
+CLAIMS:2022-05-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-05-05T12:30:00Z,minute,rule,2022-05-05,,규칙: 매주 목요일 08:30 ET
+NFP:2022-05-06,NFP,미국 고용보고서,1,us_macro,2022-05-06T12:30:00Z,minute,rule,2022-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-05-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-05-12T12:30:00Z,minute,rule,2022-05-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-05-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-05-19T12:30:00Z,minute,rule,2022-05-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-05-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-05-26T12:30:00Z,minute,rule,2022-05-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-06-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-06-02T12:30:00Z,minute,rule,2022-06-02,,규칙: 매주 목요일 08:30 ET
+NFP:2022-06-03,NFP,미국 고용보고서,1,us_macro,2022-06-03T12:30:00Z,minute,rule,2022-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-06-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-06-09T12:30:00Z,minute,rule,2022-06-09,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-06-15,FOMC,FOMC 금리 결정,1,us_macro,2022-06-15T18:00:00Z,minute,official,2022-06-15,,federalreserve.gov
+CLAIMS:2022-06-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-06-16T12:30:00Z,minute,rule,2022-06-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-06-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-06-23T12:30:00Z,minute,rule,2022-06-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-06-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-06-30T12:30:00Z,minute,rule,2022-06-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-07-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-07-07T12:30:00Z,minute,rule,2022-07-07,,규칙: 매주 목요일 08:30 ET
+NFP:2022-07-08,NFP,미국 고용보고서,1,us_macro,2022-07-08T12:30:00Z,minute,rule,2022-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-07-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-07-14T12:30:00Z,minute,rule,2022-07-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-07-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-07-21T12:30:00Z,minute,rule,2022-07-21,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-07-27,FOMC,FOMC 금리 결정,1,us_macro,2022-07-27T18:00:00Z,minute,official,2022-07-27,,federalreserve.gov
+CLAIMS:2022-07-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-07-28T12:30:00Z,minute,rule,2022-07-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-08-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-08-04T12:30:00Z,minute,rule,2022-08-04,,규칙: 매주 목요일 08:30 ET
+NFP:2022-08-05,NFP,미국 고용보고서,1,us_macro,2022-08-05T12:30:00Z,minute,rule,2022-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-08-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-08-11T12:30:00Z,minute,rule,2022-08-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-08-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-08-18T12:30:00Z,minute,rule,2022-08-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-08-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-08-25T12:30:00Z,minute,rule,2022-08-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-09-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-09-01T12:30:00Z,minute,rule,2022-09-01,,규칙: 매주 목요일 08:30 ET
+NFP:2022-09-02,NFP,미국 고용보고서,1,us_macro,2022-09-02T12:30:00Z,minute,rule,2022-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-09-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-09-08T12:30:00Z,minute,rule,2022-09-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-09-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-09-15T12:30:00Z,minute,rule,2022-09-15,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-09-21,FOMC,FOMC 금리 결정,1,us_macro,2022-09-21T18:00:00Z,minute,official,2022-09-21,,federalreserve.gov
+CLAIMS:2022-09-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-09-22T12:30:00Z,minute,rule,2022-09-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-09-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-09-29T12:30:00Z,minute,rule,2022-09-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-10-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-10-06T12:30:00Z,minute,rule,2022-10-06,,규칙: 매주 목요일 08:30 ET
+NFP:2022-10-07,NFP,미국 고용보고서,1,us_macro,2022-10-07T12:30:00Z,minute,rule,2022-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-10-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-10-13T12:30:00Z,minute,rule,2022-10-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-10-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-10-20T12:30:00Z,minute,rule,2022-10-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-10-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-10-27T12:30:00Z,minute,rule,2022-10-27,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-11-02,FOMC,FOMC 금리 결정,1,us_macro,2022-11-02T18:00:00Z,minute,official,2022-11-02,,federalreserve.gov
+CLAIMS:2022-11-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-11-03T12:30:00Z,minute,rule,2022-11-03,,규칙: 매주 목요일 08:30 ET
+NFP:2022-11-04,NFP,미국 고용보고서,1,us_macro,2022-11-04T12:30:00Z,minute,rule,2022-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-11-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-11-10T13:30:00Z,minute,rule,2022-11-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-11-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-11-17T13:30:00Z,minute,rule,2022-11-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-11-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-11-23T13:30:00Z,minute,rule,2022-11-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-12-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-12-01T13:30:00Z,minute,rule,2022-12-01,,규칙: 매주 목요일 08:30 ET
+NFP:2022-12-02,NFP,미국 고용보고서,1,us_macro,2022-12-02T13:30:00Z,minute,rule,2022-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2022-12-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-12-08T13:30:00Z,minute,rule,2022-12-08,,규칙: 매주 목요일 08:30 ET
+FOMC:2022-12-14,FOMC,FOMC 금리 결정,1,us_macro,2022-12-14T19:00:00Z,minute,official,2022-12-14,,federalreserve.gov
+CLAIMS:2022-12-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-12-15T13:30:00Z,minute,rule,2022-12-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-12-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-12-22T13:30:00Z,minute,rule,2022-12-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2022-12-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2022-12-29T13:30:00Z,minute,rule,2022-12-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-01-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-01-05T13:30:00Z,minute,rule,2023-01-05,,규칙: 매주 목요일 08:30 ET
+NFP:2023-01-06,NFP,미국 고용보고서,1,us_macro,2023-01-06T13:30:00Z,minute,rule,2022-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-01-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-01-12T13:30:00Z,minute,rule,2023-01-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-01-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-01-19T13:30:00Z,minute,rule,2023-01-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-01-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-01-26T13:30:00Z,minute,rule,2023-01-26,,규칙: 매주 목요일 08:30 ET
+FOMC:2023-02-01,FOMC,FOMC 금리 결정,1,us_macro,2023-02-01T19:00:00Z,minute,official,2023-02-01,,federalreserve.gov
+CLAIMS:2023-02-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-02-02T13:30:00Z,minute,rule,2023-02-02,,규칙: 매주 목요일 08:30 ET
+NFP:2023-02-03,NFP,미국 고용보고서,1,us_macro,2023-02-03T13:30:00Z,minute,rule,2023-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-02-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-02-09T13:30:00Z,minute,rule,2023-02-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-02-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-02-16T13:30:00Z,minute,rule,2023-02-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-02-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-02-23T13:30:00Z,minute,rule,2023-02-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-03-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-03-02T13:30:00Z,minute,rule,2023-03-02,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-03-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-03-09T13:30:00Z,minute,rule,2023-03-09,,규칙: 매주 목요일 08:30 ET
+NFP:2023-03-10,NFP,미국 고용보고서,1,us_macro,2023-03-10T13:30:00Z,minute,rule,2023-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-03-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-03-16T12:30:00Z,minute,rule,2023-03-16,,규칙: 매주 목요일 08:30 ET
+FOMC:2023-03-22,FOMC,FOMC 금리 결정,1,us_macro,2023-03-22T18:00:00Z,minute,official,2023-03-22,,federalreserve.gov
+CLAIMS:2023-03-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-03-23T12:30:00Z,minute,rule,2023-03-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-03-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-03-30T12:30:00Z,minute,rule,2023-03-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-04-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-04-06T12:30:00Z,minute,rule,2023-04-06,,규칙: 매주 목요일 08:30 ET
+NFP:2023-04-07,NFP,미국 고용보고서,1,us_macro,2023-04-07T12:30:00Z,minute,rule,2023-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-04-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-04-13T12:30:00Z,minute,rule,2023-04-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-04-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-04-20T12:30:00Z,minute,rule,2023-04-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-04-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-04-27T12:30:00Z,minute,rule,2023-04-27,,규칙: 매주 목요일 08:30 ET
+FOMC:2023-05-03,FOMC,FOMC 금리 결정,1,us_macro,2023-05-03T18:00:00Z,minute,official,2023-05-03,,federalreserve.gov
+CLAIMS:2023-05-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-05-04T12:30:00Z,minute,rule,2023-05-04,,규칙: 매주 목요일 08:30 ET
+NFP:2023-05-05,NFP,미국 고용보고서,1,us_macro,2023-05-05T12:30:00Z,minute,rule,2023-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-05-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-05-11T12:30:00Z,minute,rule,2023-05-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-05-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-05-18T12:30:00Z,minute,rule,2023-05-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-05-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-05-25T12:30:00Z,minute,rule,2023-05-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-06-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-06-01T12:30:00Z,minute,rule,2023-06-01,,규칙: 매주 목요일 08:30 ET
+NFP:2023-06-02,NFP,미국 고용보고서,1,us_macro,2023-06-02T12:30:00Z,minute,rule,2023-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-06-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-06-08T12:30:00Z,minute,rule,2023-06-08,,규칙: 매주 목요일 08:30 ET
+FOMC:2023-06-14,FOMC,FOMC 금리 결정,1,us_macro,2023-06-14T18:00:00Z,minute,official,2023-06-14,,federalreserve.gov
+CLAIMS:2023-06-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-06-15T12:30:00Z,minute,rule,2023-06-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-06-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-06-22T12:30:00Z,minute,rule,2023-06-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-06-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-06-29T12:30:00Z,minute,rule,2023-06-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-07-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-07-06T12:30:00Z,minute,rule,2023-07-06,,규칙: 매주 목요일 08:30 ET
+NFP:2023-07-07,NFP,미국 고용보고서,1,us_macro,2023-07-07T12:30:00Z,minute,rule,2023-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-07-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-07-13T12:30:00Z,minute,rule,2023-07-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-07-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-07-20T12:30:00Z,minute,rule,2023-07-20,,규칙: 매주 목요일 08:30 ET
+FOMC:2023-07-26,FOMC,FOMC 금리 결정,1,us_macro,2023-07-26T18:00:00Z,minute,official,2023-07-26,,federalreserve.gov
+CLAIMS:2023-07-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-07-27T12:30:00Z,minute,rule,2023-07-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-08-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-08-03T12:30:00Z,minute,rule,2023-08-03,,규칙: 매주 목요일 08:30 ET
+NFP:2023-08-04,NFP,미국 고용보고서,1,us_macro,2023-08-04T12:30:00Z,minute,rule,2023-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-08-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-08-10T12:30:00Z,minute,rule,2023-08-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-08-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-08-17T12:30:00Z,minute,rule,2023-08-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-08-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-08-24T12:30:00Z,minute,rule,2023-08-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-08-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-08-31T12:30:00Z,minute,rule,2023-08-31,,규칙: 매주 목요일 08:30 ET
+NFP:2023-09-01,NFP,미국 고용보고서,1,us_macro,2023-09-01T12:30:00Z,minute,rule,2023-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-09-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-09-07T12:30:00Z,minute,rule,2023-09-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-09-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-09-14T12:30:00Z,minute,rule,2023-09-14,,규칙: 매주 목요일 08:30 ET
+FOMC:2023-09-20,FOMC,FOMC 금리 결정,1,us_macro,2023-09-20T18:00:00Z,minute,official,2023-09-20,,federalreserve.gov
+CLAIMS:2023-09-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-09-21T12:30:00Z,minute,rule,2023-09-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-09-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-09-28T12:30:00Z,minute,rule,2023-09-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-10-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-10-05T12:30:00Z,minute,rule,2023-10-05,,규칙: 매주 목요일 08:30 ET
+NFP:2023-10-06,NFP,미국 고용보고서,1,us_macro,2023-10-06T12:30:00Z,minute,rule,2023-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-10-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-10-12T12:30:00Z,minute,rule,2023-10-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-10-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-10-19T12:30:00Z,minute,rule,2023-10-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-10-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-10-26T12:30:00Z,minute,rule,2023-10-26,,규칙: 매주 목요일 08:30 ET
+FOMC:2023-11-01,FOMC,FOMC 금리 결정,1,us_macro,2023-11-01T18:00:00Z,minute,official,2023-11-01,,federalreserve.gov
+CLAIMS:2023-11-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-11-02T12:30:00Z,minute,rule,2023-11-02,,규칙: 매주 목요일 08:30 ET
+NFP:2023-11-03,NFP,미국 고용보고서,1,us_macro,2023-11-03T12:30:00Z,minute,rule,2023-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2023-11-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-11-09T13:30:00Z,minute,rule,2023-11-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-11-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-11-16T13:30:00Z,minute,rule,2023-11-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-11-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-11-22T13:30:00Z,minute,rule,2023-11-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-11-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-11-30T13:30:00Z,minute,rule,2023-11-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-12-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-12-07T13:30:00Z,minute,rule,2023-12-07,,규칙: 매주 목요일 08:30 ET
+NFP:2023-12-08,NFP,미국 고용보고서,1,us_macro,2023-12-08T13:30:00Z,minute,rule,2023-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2023-12-13,FOMC,FOMC 금리 결정,1,us_macro,2023-12-13T19:00:00Z,minute,official,2023-12-13,,federalreserve.gov
+CLAIMS:2023-12-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-12-14T13:30:00Z,minute,rule,2023-12-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-12-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-12-21T13:30:00Z,minute,rule,2023-12-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2023-12-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2023-12-28T13:30:00Z,minute,rule,2023-12-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-01-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-01-04T13:30:00Z,minute,rule,2024-01-04,,규칙: 매주 목요일 08:30 ET
+NFP:2024-01-05,NFP,미국 고용보고서,1,us_macro,2024-01-05T13:30:00Z,minute,rule,2023-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-01-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-01-11T13:30:00Z,minute,rule,2024-01-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-01-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-01-18T13:30:00Z,minute,rule,2024-01-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-01-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-01-25T13:30:00Z,minute,rule,2024-01-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2024-01-31,FOMC,FOMC 금리 결정,1,us_macro,2024-01-31T19:00:00Z,minute,official,2024-01-31,,federalreserve.gov
+CLAIMS:2024-02-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-02-01T13:30:00Z,minute,rule,2024-02-01,,규칙: 매주 목요일 08:30 ET
+NFP:2024-02-02,NFP,미국 고용보고서,1,us_macro,2024-02-02T13:30:00Z,minute,rule,2024-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-02-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-02-08T13:30:00Z,minute,rule,2024-02-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-02-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-02-15T13:30:00Z,minute,rule,2024-02-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-02-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-02-22T13:30:00Z,minute,rule,2024-02-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-02-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-02-29T13:30:00Z,minute,rule,2024-02-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-03-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-03-07T13:30:00Z,minute,rule,2024-03-07,,규칙: 매주 목요일 08:30 ET
+NFP:2024-03-08,NFP,미국 고용보고서,1,us_macro,2024-03-08T13:30:00Z,minute,rule,2024-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-03-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-03-14T12:30:00Z,minute,rule,2024-03-14,,규칙: 매주 목요일 08:30 ET
+FOMC:2024-03-20,FOMC,FOMC 금리 결정,1,us_macro,2024-03-20T18:00:00Z,minute,official,2024-03-20,,federalreserve.gov
+CLAIMS:2024-03-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-03-21T12:30:00Z,minute,rule,2024-03-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-03-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-03-28T12:30:00Z,minute,rule,2024-03-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-04-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-04-04T12:30:00Z,minute,rule,2024-04-04,,규칙: 매주 목요일 08:30 ET
+NFP:2024-04-05,NFP,미국 고용보고서,1,us_macro,2024-04-05T12:30:00Z,minute,rule,2024-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-04-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-04-11T12:30:00Z,minute,rule,2024-04-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-04-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-04-18T12:30:00Z,minute,rule,2024-04-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-04-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-04-25T12:30:00Z,minute,rule,2024-04-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2024-05-01,FOMC,FOMC 금리 결정,1,us_macro,2024-05-01T18:00:00Z,minute,official,2024-05-01,,federalreserve.gov
+CLAIMS:2024-05-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-05-02T12:30:00Z,minute,rule,2024-05-02,,규칙: 매주 목요일 08:30 ET
+NFP:2024-05-03,NFP,미국 고용보고서,1,us_macro,2024-05-03T12:30:00Z,minute,rule,2024-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-05-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-05-09T12:30:00Z,minute,rule,2024-05-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-05-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-05-16T12:30:00Z,minute,rule,2024-05-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-05-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-05-23T12:30:00Z,minute,rule,2024-05-23,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-05-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-05-30T12:30:00Z,minute,rule,2024-05-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-06-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-06-06T12:30:00Z,minute,rule,2024-06-06,,규칙: 매주 목요일 08:30 ET
+NFP:2024-06-07,NFP,미국 고용보고서,1,us_macro,2024-06-07T12:30:00Z,minute,rule,2024-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2024-06-12,FOMC,FOMC 금리 결정,1,us_macro,2024-06-12T18:00:00Z,minute,official,2024-06-12,,federalreserve.gov
+CLAIMS:2024-06-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-06-13T12:30:00Z,minute,rule,2024-06-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-06-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-06-20T12:30:00Z,minute,rule,2024-06-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-06-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-06-27T12:30:00Z,minute,rule,2024-06-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-07-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-07-03T12:30:00Z,minute,rule,2024-07-04,,규칙: 매주 목요일 08:30 ET
+NFP:2024-07-05,NFP,미국 고용보고서,1,us_macro,2024-07-05T12:30:00Z,minute,rule,2024-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-07-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-07-11T12:30:00Z,minute,rule,2024-07-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-07-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-07-18T12:30:00Z,minute,rule,2024-07-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-07-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-07-25T12:30:00Z,minute,rule,2024-07-25,,규칙: 매주 목요일 08:30 ET
+FOMC:2024-07-31,FOMC,FOMC 금리 결정,1,us_macro,2024-07-31T18:00:00Z,minute,official,2024-07-31,,federalreserve.gov
+CLAIMS:2024-08-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-08-01T12:30:00Z,minute,rule,2024-08-01,,규칙: 매주 목요일 08:30 ET
+NFP:2024-08-02,NFP,미국 고용보고서,1,us_macro,2024-08-02T12:30:00Z,minute,rule,2024-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-08-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-08-08T12:30:00Z,minute,rule,2024-08-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-08-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-08-15T12:30:00Z,minute,rule,2024-08-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-08-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-08-22T12:30:00Z,minute,rule,2024-08-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-08-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-08-29T12:30:00Z,minute,rule,2024-08-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-09-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-09-05T12:30:00Z,minute,rule,2024-09-05,,규칙: 매주 목요일 08:30 ET
+NFP:2024-09-06,NFP,미국 고용보고서,1,us_macro,2024-09-06T12:30:00Z,minute,rule,2024-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-09-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-09-12T12:30:00Z,minute,rule,2024-09-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2024-09-18,FOMC,FOMC 금리 결정,1,us_macro,2024-09-18T18:00:00Z,minute,official,2024-09-18,,federalreserve.gov
+CLAIMS:2024-09-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-09-19T12:30:00Z,minute,rule,2024-09-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-09-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-09-26T12:30:00Z,minute,rule,2024-09-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-10-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-10-03T12:30:00Z,minute,rule,2024-10-03,,규칙: 매주 목요일 08:30 ET
+NFP:2024-10-04,NFP,미국 고용보고서,1,us_macro,2024-10-04T12:30:00Z,minute,rule,2024-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-10-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-10-10T12:30:00Z,minute,rule,2024-10-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-10-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-10-17T12:30:00Z,minute,rule,2024-10-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-10-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-10-24T12:30:00Z,minute,rule,2024-10-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-10-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-10-31T12:30:00Z,minute,rule,2024-10-31,,규칙: 매주 목요일 08:30 ET
+NFP:2024-11-01,NFP,미국 고용보고서,1,us_macro,2024-11-01T12:30:00Z,minute,rule,2024-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-11-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-11-07T13:30:00Z,minute,rule,2024-11-07,,규칙: 매주 목요일 08:30 ET
+FOMC:2024-11-07,FOMC,FOMC 금리 결정,1,us_macro,2024-11-07T19:00:00Z,minute,official,2024-11-07,,federalreserve.gov
+CLAIMS:2024-11-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-11-14T13:30:00Z,minute,rule,2024-11-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-11-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-11-21T13:30:00Z,minute,rule,2024-11-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-11-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-11-27T13:30:00Z,minute,rule,2024-11-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-12-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-12-05T13:30:00Z,minute,rule,2024-12-05,,규칙: 매주 목요일 08:30 ET
+NFP:2024-12-06,NFP,미국 고용보고서,1,us_macro,2024-12-06T13:30:00Z,minute,rule,2024-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2024-12-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-12-12T13:30:00Z,minute,rule,2024-12-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2024-12-18,FOMC,FOMC 금리 결정,1,us_macro,2024-12-18T19:00:00Z,minute,official,2024-12-18,,federalreserve.gov
+CLAIMS:2024-12-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-12-19T13:30:00Z,minute,rule,2024-12-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2024-12-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2024-12-26T13:30:00Z,minute,rule,2024-12-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-01-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-01-02T13:30:00Z,minute,rule,2025-01-02,,규칙: 매주 목요일 08:30 ET
+NFP:2025-01-03,NFP,미국 고용보고서,1,us_macro,2025-01-03T13:30:00Z,minute,rule,2024-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-01-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-01-09T13:30:00Z,minute,rule,2025-01-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-01-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-01-16T13:30:00Z,minute,rule,2025-01-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-01-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-01-23T13:30:00Z,minute,rule,2025-01-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2025-01-29,FOMC,FOMC 금리 결정,1,us_macro,2025-01-29T19:00:00Z,minute,official,2025-01-29,,federalreserve.gov
+CLAIMS:2025-01-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-01-30T13:30:00Z,minute,rule,2025-01-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-02-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-02-06T13:30:00Z,minute,rule,2025-02-06,,규칙: 매주 목요일 08:30 ET
+NFP:2025-02-07,NFP,미국 고용보고서,1,us_macro,2025-02-07T13:30:00Z,minute,rule,2025-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-02-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-02-13T13:30:00Z,minute,rule,2025-02-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-02-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-02-20T13:30:00Z,minute,rule,2025-02-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-02-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-02-27T13:30:00Z,minute,rule,2025-02-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-03-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-03-06T13:30:00Z,minute,rule,2025-03-06,,규칙: 매주 목요일 08:30 ET
+NFP:2025-03-07,NFP,미국 고용보고서,1,us_macro,2025-03-07T13:30:00Z,minute,rule,2025-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-03-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-03-13T12:30:00Z,minute,rule,2025-03-13,,규칙: 매주 목요일 08:30 ET
+FOMC:2025-03-19,FOMC,FOMC 금리 결정,1,us_macro,2025-03-19T18:00:00Z,minute,official,2025-03-19,,federalreserve.gov
+CLAIMS:2025-03-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-03-20T12:30:00Z,minute,rule,2025-03-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-03-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-03-27T12:30:00Z,minute,rule,2025-03-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-04-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-04-03T12:30:00Z,minute,rule,2025-04-03,,규칙: 매주 목요일 08:30 ET
+NFP:2025-04-04,NFP,미국 고용보고서,1,us_macro,2025-04-04T12:30:00Z,minute,rule,2025-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-04-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-04-10T12:30:00Z,minute,rule,2025-04-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-04-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-04-17T12:30:00Z,minute,rule,2025-04-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-04-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-04-24T12:30:00Z,minute,rule,2025-04-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-05-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-05-01T12:30:00Z,minute,rule,2025-05-01,,규칙: 매주 목요일 08:30 ET
+NFP:2025-05-02,NFP,미국 고용보고서,1,us_macro,2025-05-02T12:30:00Z,minute,rule,2025-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2025-05-07,FOMC,FOMC 금리 결정,1,us_macro,2025-05-07T18:00:00Z,minute,official,2025-05-07,,federalreserve.gov
+CLAIMS:2025-05-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-05-08T12:30:00Z,minute,rule,2025-05-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-05-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-05-15T12:30:00Z,minute,rule,2025-05-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-05-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-05-22T12:30:00Z,minute,rule,2025-05-22,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-05-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-05-29T12:30:00Z,minute,rule,2025-05-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-06-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-06-05T12:30:00Z,minute,rule,2025-06-05,,규칙: 매주 목요일 08:30 ET
+NFP:2025-06-06,NFP,미국 고용보고서,1,us_macro,2025-06-06T12:30:00Z,minute,rule,2025-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-06-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-06-12T12:30:00Z,minute,rule,2025-06-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2025-06-18,FOMC,FOMC 금리 결정,1,us_macro,2025-06-18T18:00:00Z,minute,official,2025-06-18,,federalreserve.gov
+CLAIMS:2025-06-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-06-19T12:30:00Z,minute,rule,2025-06-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-06-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-06-26T12:30:00Z,minute,rule,2025-06-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-07-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-07-03T12:30:00Z,minute,rule,2025-07-03,,규칙: 매주 목요일 08:30 ET
+NFP:2025-07-04,NFP,미국 고용보고서,1,us_macro,2025-07-04T12:30:00Z,minute,rule,2025-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-07-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-07-10T12:30:00Z,minute,rule,2025-07-10,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-07-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-07-17T12:30:00Z,minute,rule,2025-07-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-07-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-07-24T12:30:00Z,minute,rule,2025-07-24,,규칙: 매주 목요일 08:30 ET
+FOMC:2025-07-30,FOMC,FOMC 금리 결정,1,us_macro,2025-07-30T18:00:00Z,minute,official,2025-07-30,,federalreserve.gov
+CLAIMS:2025-07-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-07-31T12:30:00Z,minute,rule,2025-07-31,,규칙: 매주 목요일 08:30 ET
+NFP:2025-08-01,NFP,미국 고용보고서,1,us_macro,2025-08-01T12:30:00Z,minute,rule,2025-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-08-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-08-07T12:30:00Z,minute,rule,2025-08-07,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-08-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-08-14T12:30:00Z,minute,rule,2025-08-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-08-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-08-21T12:30:00Z,minute,rule,2025-08-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-08-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-08-28T12:30:00Z,minute,rule,2025-08-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-09-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-09-04T12:30:00Z,minute,rule,2025-09-04,,규칙: 매주 목요일 08:30 ET
+NFP:2025-09-05,NFP,미국 고용보고서,1,us_macro,2025-09-05T12:30:00Z,minute,rule,2025-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-09-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-09-11T12:30:00Z,minute,rule,2025-09-11,,규칙: 매주 목요일 08:30 ET
+FOMC:2025-09-17,FOMC,FOMC 금리 결정,1,us_macro,2025-09-17T18:00:00Z,minute,official,2025-09-17,,federalreserve.gov
+CLAIMS:2025-09-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-09-18T12:30:00Z,minute,rule,2025-09-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-09-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-09-25T12:30:00Z,minute,rule,2025-09-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-10-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-10-02T12:30:00Z,minute,rule,2025-10-02,,규칙: 매주 목요일 08:30 ET
+NFP:2025-10-03,NFP,미국 고용보고서,1,us_macro,2025-10-03T12:30:00Z,minute,rule,2025-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-10-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-10-09T12:30:00Z,minute,rule,2025-10-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-10-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-10-16T12:30:00Z,minute,rule,2025-10-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-10-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-10-23T12:30:00Z,minute,rule,2025-10-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2025-10-29,FOMC,FOMC 금리 결정,1,us_macro,2025-10-29T18:00:00Z,minute,official,2025-10-29,,federalreserve.gov
+CLAIMS:2025-10-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-10-30T12:30:00Z,minute,rule,2025-10-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-11-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-11-06T13:30:00Z,minute,rule,2025-11-06,,규칙: 매주 목요일 08:30 ET
+NFP:2025-11-07,NFP,미국 고용보고서,1,us_macro,2025-11-07T13:30:00Z,minute,rule,2025-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2025-11-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-11-13T13:30:00Z,minute,rule,2025-11-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-11-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-11-20T13:30:00Z,minute,rule,2025-11-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-11-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-11-26T13:30:00Z,minute,rule,2025-11-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-12-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-12-04T13:30:00Z,minute,rule,2025-12-04,,규칙: 매주 목요일 08:30 ET
+NFP:2025-12-05,NFP,미국 고용보고서,1,us_macro,2025-12-05T13:30:00Z,minute,rule,2025-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2025-12-10,FOMC,FOMC 금리 결정,1,us_macro,2025-12-10T19:00:00Z,minute,official,2025-12-10,,federalreserve.gov
+CLAIMS:2025-12-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-12-11T13:30:00Z,minute,rule,2025-12-11,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-12-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-12-18T13:30:00Z,minute,rule,2025-12-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-12-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-12-24T13:30:00Z,minute,rule,2025-12-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2025-12-31,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2025-12-31T13:30:00Z,minute,rule,2026-01-01,,규칙: 매주 목요일 08:30 ET
+NFP:2026-01-02,NFP,미국 고용보고서,1,us_macro,2026-01-02T13:30:00Z,minute,rule,2025-12,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-01-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-01-08T13:30:00Z,minute,rule,2026-01-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-01-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-01-15T13:30:00Z,minute,rule,2026-01-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-01-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-01-22T13:30:00Z,minute,rule,2026-01-22,,규칙: 매주 목요일 08:30 ET
+FOMC:2026-01-28,FOMC,FOMC 금리 결정,1,us_macro,2026-01-28T19:00:00Z,minute,official,2026-01-28,,federalreserve.gov
+CLAIMS:2026-01-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-01-29T13:30:00Z,minute,rule,2026-01-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-02-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-02-05T13:30:00Z,minute,rule,2026-02-05,,규칙: 매주 목요일 08:30 ET
+NFP:2026-02-06,NFP,미국 고용보고서,1,us_macro,2026-02-06T13:30:00Z,minute,rule,2026-01,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-02-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-02-12T13:30:00Z,minute,rule,2026-02-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-02-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-02-19T13:30:00Z,minute,rule,2026-02-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-02-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-02-26T13:30:00Z,minute,rule,2026-02-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-03-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-03-05T13:30:00Z,minute,rule,2026-03-05,,규칙: 매주 목요일 08:30 ET
+NFP:2026-03-06,NFP,미국 고용보고서,1,us_macro,2026-03-06T13:30:00Z,minute,rule,2026-02,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-03-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-03-12T12:30:00Z,minute,rule,2026-03-12,,규칙: 매주 목요일 08:30 ET
+FOMC:2026-03-18,FOMC,FOMC 금리 결정,1,us_macro,2026-03-18T18:00:00Z,minute,official,2026-03-18,,federalreserve.gov
+CLAIMS:2026-03-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-03-19T12:30:00Z,minute,rule,2026-03-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-03-26,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-03-26T12:30:00Z,minute,rule,2026-03-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-04-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-04-02T12:30:00Z,minute,rule,2026-04-02,,규칙: 매주 목요일 08:30 ET
+NFP:2026-04-03,NFP,미국 고용보고서,1,us_macro,2026-04-03T12:30:00Z,minute,rule,2026-03,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-04-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-04-09T12:30:00Z,minute,rule,2026-04-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-04-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-04-16T12:30:00Z,minute,rule,2026-04-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-04-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-04-23T12:30:00Z,minute,rule,2026-04-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2026-04-29,FOMC,FOMC 금리 결정,1,us_macro,2026-04-29T18:00:00Z,minute,official,2026-04-29,,federalreserve.gov
+CLAIMS:2026-04-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-04-30T12:30:00Z,minute,rule,2026-04-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-05-07,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-05-07T12:30:00Z,minute,rule,2026-05-07,,규칙: 매주 목요일 08:30 ET
+NFP:2026-05-08,NFP,미국 고용보고서,1,us_macro,2026-05-08T12:30:00Z,minute,rule,2026-04,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-05-14,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-05-14T12:30:00Z,minute,rule,2026-05-14,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-05-21,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-05-21T12:30:00Z,minute,rule,2026-05-21,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-05-28,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-05-28T12:30:00Z,minute,rule,2026-05-28,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-06-04,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-06-04T12:30:00Z,minute,rule,2026-06-04,,규칙: 매주 목요일 08:30 ET
+NFP:2026-06-05,NFP,미국 고용보고서,1,us_macro,2026-06-05T12:30:00Z,minute,rule,2026-05,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-06-11,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-06-11T12:30:00Z,minute,rule,2026-06-11,,규칙: 매주 목요일 08:30 ET
+FOMC:2026-06-17,FOMC,FOMC 금리 결정,1,us_macro,2026-06-17T18:00:00Z,minute,official,2026-06-17,,federalreserve.gov
+CLAIMS:2026-06-18,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-06-18T12:30:00Z,minute,rule,2026-06-18,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-06-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-06-25T12:30:00Z,minute,rule,2026-06-25,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-07-02,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-07-02T12:30:00Z,minute,rule,2026-07-02,,규칙: 매주 목요일 08:30 ET
+NFP:2026-07-03,NFP,미국 고용보고서,1,us_macro,2026-07-03T12:30:00Z,minute,rule,2026-06,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-07-09,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-07-09T12:30:00Z,minute,rule,2026-07-09,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-07-16,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-07-16T12:30:00Z,minute,rule,2026-07-16,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-07-23,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-07-23T12:30:00Z,minute,rule,2026-07-23,,규칙: 매주 목요일 08:30 ET
+FOMC:2026-07-29,FOMC,FOMC 금리 결정,1,us_macro,2026-07-29T18:00:00Z,minute,official,2026-07-29,,federalreserve.gov
+CLAIMS:2026-07-30,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-07-30T12:30:00Z,minute,rule,2026-07-30,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-08-06,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-08-06T12:30:00Z,minute,rule,2026-08-06,,규칙: 매주 목요일 08:30 ET
+NFP:2026-08-07,NFP,미국 고용보고서,1,us_macro,2026-08-07T12:30:00Z,minute,rule,2026-07,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-08-13,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-08-13T12:30:00Z,minute,rule,2026-08-13,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-08-20,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-08-20T12:30:00Z,minute,rule,2026-08-20,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-08-27,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-08-27T12:30:00Z,minute,rule,2026-08-27,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-09-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-09-03T12:30:00Z,minute,rule,2026-09-03,,규칙: 매주 목요일 08:30 ET
+NFP:2026-09-04,NFP,미국 고용보고서,1,us_macro,2026-09-04T12:30:00Z,minute,rule,2026-08,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-09-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-09-10T12:30:00Z,minute,rule,2026-09-10,,규칙: 매주 목요일 08:30 ET
+FOMC:2026-09-16,FOMC,FOMC 금리 결정,1,us_macro,2026-09-16T18:00:00Z,minute,official,2026-09-16,,federalreserve.gov
+CLAIMS:2026-09-17,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-09-17T12:30:00Z,minute,rule,2026-09-17,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-09-24,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-09-24T12:30:00Z,minute,rule,2026-09-24,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-10-01,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-10-01T12:30:00Z,minute,rule,2026-10-01,,규칙: 매주 목요일 08:30 ET
+NFP:2026-10-02,NFP,미국 고용보고서,1,us_macro,2026-10-02T12:30:00Z,minute,rule,2026-09,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-10-08,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-10-08T12:30:00Z,minute,rule,2026-10-08,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-10-15,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-10-15T12:30:00Z,minute,rule,2026-10-15,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-10-22,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-10-22T12:30:00Z,minute,rule,2026-10-22,,규칙: 매주 목요일 08:30 ET
+FOMC:2026-10-28,FOMC,FOMC 금리 결정,1,us_macro,2026-10-28T18:00:00Z,minute,official,2026-10-28,,federalreserve.gov
+CLAIMS:2026-10-29,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-10-29T12:30:00Z,minute,rule,2026-10-29,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-11-05,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-11-05T13:30:00Z,minute,rule,2026-11-05,,규칙: 매주 목요일 08:30 ET
+NFP:2026-11-06,NFP,미국 고용보고서,1,us_macro,2026-11-06T13:30:00Z,minute,rule,2026-10,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+CLAIMS:2026-11-12,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-11-12T13:30:00Z,minute,rule,2026-11-12,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-11-19,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-11-19T13:30:00Z,minute,rule,2026-11-19,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-11-25,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-11-25T13:30:00Z,minute,rule,2026-11-26,,규칙: 매주 목요일 08:30 ET
+CLAIMS:2026-12-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-12-03T13:30:00Z,minute,rule,2026-12-03,,규칙: 매주 목요일 08:30 ET
+NFP:2026-12-04,NFP,미국 고용보고서,1,us_macro,2026-12-04T13:30:00Z,minute,rule,2026-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
+FOMC:2026-12-09,FOMC,FOMC 금리 결정,1,us_macro,2026-12-09T19:00:00Z,minute,official,2026-12-09,,federalreserve.gov
+FOMC:2027-01-27,FOMC,FOMC 금리 결정,1,us_macro,2027-01-27T19:00:00Z,minute,official,2027-01-27,,federalreserve.gov
+FOMC:2027-03-17,FOMC,FOMC 금리 결정,1,us_macro,2027-03-17T18:00:00Z,minute,official,2027-03-17,,federalreserve.gov
+FOMC:2027-04-28,FOMC,FOMC 금리 결정,1,us_macro,2027-04-28T18:00:00Z,minute,official,2027-04-28,,federalreserve.gov
+FOMC:2027-06-09,FOMC,FOMC 금리 결정,1,us_macro,2027-06-09T18:00:00Z,minute,official,2027-06-09,,federalreserve.gov
+FOMC:2027-07-28,FOMC,FOMC 금리 결정,1,us_macro,2027-07-28T18:00:00Z,minute,official,2027-07-28,,federalreserve.gov
+FOMC:2027-09-15,FOMC,FOMC 금리 결정,1,us_macro,2027-09-15T18:00:00Z,minute,official,2027-09-15,,federalreserve.gov
+FOMC:2027-10-27,FOMC,FOMC 금리 결정,1,us_macro,2027-10-27T18:00:00Z,minute,official,2027-10-27,,federalreserve.gov
+FOMC:2027-11-17,FOMC,FOMC 금리 결정,1,us_macro,2027-11-17T19:00:00Z,minute,official,2027-11-17,,federalreserve.gov

@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
 
@@ -37,6 +37,19 @@ jobs:
         env:
           WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
         run: python -u collector/pit_news.py --daily --budget 300 --audit 2 --max-minutes 20
+
+      - name: 분봉 캐시 복원 (Binance 5분봉은 언제든 다시 받을 수 있어 저장소 대신 캐시에 둔다)
+        uses: actions/cache@v4
+        with:
+          path: .cache/intraday
+          key: intraday-${{ github.run_id }}
+          restore-keys: intraday-
+
+      - name: 중요도 엔진 (분봉·FOMC 일정 → 사전·사후 점수 → 워크포워드 검증)
+        continue-on-error: true
+        run: |
+          pip install --quiet numpy
+          python -u collector/event_engine.py --daily --max-minutes 15
 
       - name: 분석 화면 만들기 (lab.html)
         run: python collector/build_lab.py

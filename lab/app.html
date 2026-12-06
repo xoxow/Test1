@@ -48,7 +48,8 @@ h3{font-size:13px;margin:0;color:var(--mute);font-weight:600}
 .legend{position:absolute;left:10px;top:8px;z-index:3;font-size:13px;pointer-events:none;display:flex;flex-wrap:wrap;gap:2px 12px;padding-right:70px}
 .legend b{font-weight:600}
 .find{font-size:20px;font-weight:650;letter-spacing:-.01em;line-height:1.3;margin:0}
-.scroll{overflow-x:auto}
+.scroll{overflow-x:auto;flex:none}
+.view details,.view h2,.view .cells,.view .note,.view .find{flex:none}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:13px}
 th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
 th:first-child,td:first-child{text-align:left}
@@ -91,6 +92,7 @@ aside{border-right:0;border-bottom:1px solid var(--line);padding:14px max(16px,e
       <button role="tab" data-tab="cmp" aria-selected="false">종목 비교</button>
       <button role="tab" data-tab="bt" aria-selected="false">백테스트</button>
       <button role="tab" data-tab="news" aria-selected="false">뉴스</button>
+      <button role="tab" data-tab="ev" aria-selected="false">중요도 검증</button>
     </nav>
   </header>
   <div class="body">
@@ -108,6 +110,13 @@ aside{border-right:0;border-bottom:1px solid var(--line);padding:14px max(16px,e
           </div></div>
           <label class="f">아래 창<select id="cLow"></select></label>
           <p class="note" id="lowNote"></p>
+          <label class="f">차트 위 이벤트<select id="cEv">
+            <option value="t1">주요 예정 지표 (FOMC·고용·CPI)</option>
+            <option value="pre">사전 점수 상위 (그때 알 수 있던 정보만)</option>
+            <option value="post">사후 반응이 컸던 것 (|z| ≥ 2)</option>
+            <option value="off">표시 안 함</option>
+          </select></label>
+          <p class="note" id="evNote"></p>
           <div class="box"><h2 id="dayTitle">그날의 뉴스</h2><p class="note" id="dayHint" style="margin-top:4px">차트에서 날짜를 누르면 그날 수집된 뉴스가 여기에 나옵니다.</p><ul class="news" id="dayNews"></ul></div>
         </div>
       </section>
@@ -159,6 +168,16 @@ aside{border-right:0;border-bottom:1px solid var(--line);padding:14px max(16px,e
           <p class="note" id="nNote"></p>
         </div>
       </section>
+      <!-- 중요도 검증 -->
+      <section data-pane="ev" class="pane" hidden>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <h2>무엇을 검증하나</h2>
+          <p class="note"><b>사전 점수</b>는 이벤트가 나온 시각에 공개된 정보(예정 일정 등급, 출처, 새로움, 확산, 당시 편집자 순위)만으로 매깁니다. <b>사후 반응</b>은 그 뒤 가격 변화를 같은 시간대의 평소 흔들림으로 나눈 z값입니다.</p>
+          <p class="note">분기마다 그 이전에 결과가 확정된 이벤트로만 가중치를 배우고, 다음 분기에서 사전 점수가 사후 반응의 순서를 맞히는지 잽니다. 가장 단순한 규칙 <b>B1(주요 예정 지표만)</b>보다 확실히 나을 때만 학습 가중치를 씁니다.</p>
+          <p class="note">사후 반응은 시간상 가깝다는 사실일 뿐, 원인이라는 증거가 아닙니다.</p>
+          <p class="note">설계 문서: docs/news-filter-design.md · 전체 보고서: data/events/report.md</p>
+        </div>
+      </section>
     </aside>
 
     <main class="view">
@@ -183,6 +202,21 @@ aside{border-right:0;border-bottom:1px solid var(--line);padding:14px max(16px,e
         <p class="note">학습 구간에서 고른 설정이 검증 구간에서도 통하는지가 핵심입니다. 검증 구간만 크게 나빠지면 과거에 끼워 맞춘(과최적화) 결과일 가능성이 큽니다.</p>
         <div class="scroll"><table id="bTable"></table></div>
         <details><summary style="cursor:pointer;font-weight:600">거래 내역</summary><div class="scroll"><table id="bTrades"></table></div></details>
+      </section>
+      <section data-pane="ev" class="pane" hidden style="display:contents">
+        <p class="find" id="vFind"></p>
+        <div class="cells" id="vCells"></div>
+        <h2>시험 구간 성적 (단독 이벤트, 라벨 = 1일 반응 |z| ≥ 2)</h2>
+        <div class="scroll"><table id="vPooled"></table></div>
+        <p class="note" id="vCi"></p>
+        <h2>보정표: 학습 점수가 높을수록 반응이 컸나</h2>
+        <div class="scroll"><table id="vCal"></table></div>
+        <h2>배운 가중치</h2>
+        <div class="scroll"><table id="vW"></table></div>
+        <h2>무작위 시각에도 |z| ≥ 2가 나오는 비율</h2>
+        <p class="note">적중률은 이 비율보다 높아야 의미가 있습니다.</p>
+        <div class="scroll"><table id="vNull"></table></div>
+        <details><summary style="cursor:pointer;font-weight:600">분기별 결과</summary><div class="scroll"><table id="vFolds"></table></div></details>
       </section>
       <section data-pane="news" class="pane" hidden style="display:contents">
         <p class="find" id="nFind"></p>
@@ -284,7 +318,7 @@ function showTab(tab) {
   state.tab = tab;
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tab));
   document.querySelectorAll('.pane').forEach(p => p.hidden = p.dataset.pane !== tab);
-  if (!built[tab]) { built[tab] = true; ({ chart: initChart, cmp: initCmp, bt: initBT, news: initNews })[tab](); }
+  if (!built[tab]) { built[tab] = true; ({ chart: initChart, cmp: initCmp, bt: initBT, news: initNews, ev: initEv })[tab](); }
   else if (tab === 'cmp') renderCmp();
   if (location.hash.slice(1) !== tab) history.replaceState(null, '', '#' + tab);
 }
@@ -303,6 +337,8 @@ function initChart() {
   $('cSym').onchange = () => { state.sym = $('cSym').value; save(); renderChart(true); };
   ['iS20', 'iS60', 'iS200', 'iBB', 'iVol'].forEach(id => $(id).onchange = () => renderChart());
   low.onchange = () => renderChart();
+  if (prefs.ev) $('cEv').value = prefs.ev;
+  $('cEv').onchange = () => { prefs.ev = $('cEv').value; try { localStorage.setItem('lab.prefs', JSON.stringify({ ...JSON.parse(localStorage.getItem('lab.prefs') || '{}'), ev: prefs.ev })); } catch (e) {} renderChart(); };
   renderChart(true);
 }
 function clearSeries(chart, keep) { for (const k in ser) if (ser[k].c === chart && !(keep || []).includes(k)) { chart.removeSeries(ser[k].s); delete ser[k]; } }
@@ -329,6 +365,7 @@ function renderChart(fit) {
     $('lLeg').textContent = `${m.n} · ${m.id}`;
     $('lowNote').textContent = `각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
   }
+  ser.px.s.setMarkers(evMarkers(s, t));
   if (fit) { const n = s.time.length; cM.timeScale().setVisibleLogicalRange({ from: n - 260, to: n + 4 }); }
   legend({});
 }
@@ -359,12 +396,47 @@ function pitItem(r) {
   return li;
 }
 function showDayNews(day) {
+  const evs = evOn(S[state.sym], day).slice(0, 12);
   const pit = PITD.get(pitKey(day)) || [];
-  const list = newsOn(day); $('dayTitle').textContent = `${fmtD(day)} 뉴스 ${pit.length + list.length}건`;
-  if (pit.length) { $('dayHint').textContent = '당시 판 기준 주요 뉴스 (위키백과 Current events, 다음 날 12:00 UTC 판)'; $('dayNews').replaceChildren(...pit.map(pitItem), ...list.slice(0, 20).map(newsItem)); return; }
+  const list = newsOn(day); $('dayTitle').textContent = `${fmtD(day)} · 이벤트 ${evs.length}건 · 뉴스 ${pit.length + list.length}건`;
+  const evHead = evs.length ? [mk('li', {}, [mk('b', { text: `${label(S[state.sym])} 이벤트 ${evs.length}건 (사전 점수순)` })]), ...evs.map(evItem)] : [];
+  if (pit.length || evs.length) { $('dayHint').textContent = pit.length ? '이벤트 점수, 그다음 당시 판 기준 주요 뉴스 (위키백과 Current events, 다음 날 12:00 UTC 판)' : '이 종목에 대한 이벤트 점수입니다. z는 평소 흔들림의 몇 배인지입니다.'; $('dayNews').replaceChildren(...evHead, ...pit.map(pitItem), ...list.slice(0, 20).map(newsItem)); return; }
   const first = L.news.length ? L.news[0][0].slice(0, 8) : null;
   $('dayHint').textContent = list.length ? '' : (L.news.length ? `이 날짜에는 수집된 뉴스가 없습니다. 뉴스는 ${first.slice(0, 4)}-${first.slice(4, 6)}-${first.slice(6)}부터 쌓이고 있습니다.` : '아직 수집된 뉴스가 없습니다. 매일 수집이 돌면 쌓입니다.');
   $('dayNews').replaceChildren(...list.slice(0, 30).map(newsItem));
+}
+
+/* ---------- 이벤트 (중요도 엔진) ---------- */
+const EVD = window.LAB_EV || {}, EVE = EVD.ev || [], EVP = EVD.pairs || {};
+const EVS = { FOMC: 'FOMC', FOMC_UNSCHED: 'FOMC', NFP: '고용', CPI: 'CPI', CLAIMS: '청구' };
+const evShort = e => e[0] === 'scheduled' ? (EVS[e[1]] || e[1]) : e[0] === 'wiki' ? '뉴스' : '기사';
+const zTxt = z => z == null ? '–' : (z > 0 ? '+' : '') + z.toFixed(1);
+function snapDay(s, day) { let lo = 0, hi = s.d.length; while (lo < hi) { const m = (lo + hi) >> 1; if (s.d[m] < day) lo = m + 1; else hi = m; } return lo < s.d.length ? s.d[lo] : null; }
+function evMarkers(s, t) {
+  const mode = $('cEv').value, ps = EVP[s.s] || [];
+  if (mode === 'off' || !ps.length) { $('evNote').textContent = ps.length ? '' : '이 종목은 중요도 엔진 대상이 아닙니다.'; return []; }
+  const warn = resolve(getComputedStyle(document.body).getPropertyValue('--warn').trim());
+  const pick = ps.filter(p => { const e = EVE[p[1]]; if (mode === 't1') return e[0] === 'scheduled' && e[1] !== 'CLAIMS'; if (mode === 'pre') return p[2] != null && p[2] >= 0.8; return p[6] != null && Math.abs(p[6]) >= 2; });
+  const byDay = new Map();
+  for (const p of pick) { const d = snapDay(s, p[0]); if (d == null) continue; const cur = byDay.get(d); const key = mode === 'post' ? Math.abs(p[6]) : (p[2] || 0); if (!cur || key > cur.k) byDay.set(d, { p, k: key, n: (cur ? cur.n : 0) + 1 }); else cur.n++; }
+  const out = [...byDay.entries()].sort((a, b) => a[0] - b[0]).map(([d, o]) => { const e = EVE[o.p[1]], big = o.p[6] != null && Math.abs(o.p[6]) >= 2;
+    return { time: d * 86400, position: 'aboveBar', shape: e[0] === 'scheduled' ? 'circle' : 'square', color: big ? warn : t.acc, text: evShort(e) + (o.n > 1 ? ` +${o.n - 1}` : ''), size: 0.6 }; });
+  $('evNote').textContent = `${out.length}일 표시. 주황 = 그날 1일 반응 |z| ≥ 2. 날짜를 누르면 점수가 나옵니다.` + (mode === 'pre' ? ' 사전 점수는 학습 전 손 설정 가중치(B2)입니다.' : '');
+  return out;
+}
+function evOn(s, day) {
+  const i = s.d.indexOf(day), prev = i > 0 ? s.d[i - 1] : day - 1;
+  return (EVP[s.s] || []).filter(p => p[0] > prev && p[0] <= day).sort((a, b) => (b[2] || 0) - (a[2] || 0));
+}
+function evItem(p) {
+  const e = EVE[p[1]], li = mk('li');
+  li.append(mk('span', { cls: 'tag', text: evShort(e) }));
+  if (e[6]) li.append(mk('a', { href: e[6], target: '_blank', rel: 'noopener', text: e[2] })); else li.append(document.createTextNode(e[2]));
+  const q = { official: '공식 시각', practice: '공식 날짜·관행 시각', rule: '규칙 추정 날짜', detected: '수집 감지', day: '날짜만', pit_day: '날짜만(당시 판)', seendate: 'GDELT 수집 시각' }[e[5]] || e[5];
+  const when = e[4] === 'minute' ? e[3].slice(0, 16).replace('T', ' ') + ' UTC' : e[3].slice(0, 10);
+  const fl = [(p[8] & 2) ? '휴장 중 → 다음 개장 기준' : '', (p[8] & 1) ? '1일 반응은 일봉 근사' : '', p[7] > 1 ? `동시 이벤트 ${p[7]}개` : ''].filter(Boolean).join(' · ');
+  li.append(mk('div', { cls: 'm', text: `${when} · ${q} · 사전 ${p[2] == null ? '–' : p[2].toFixed(2)}${p[3] != null ? ' · 학습 ' + p[3].toFixed(2) : ''} · 반응 z 5분 ${zTxt(p[4])} / 1시간 ${zTxt(p[5])} / 1일 ${zTxt(p[6])}${fl ? ' · ' + fl : ''}` }));
+  return li;
 }
 
 /* ---------- 2. 비교 ---------- */
@@ -556,10 +628,34 @@ function renderNews() {
   $('nList').replaceChildren(...list.slice(0, 300).map(newsItem));
 }
 
+/* ---------- 5. 중요도 검증 ---------- */
+function initEv() {
+  const R = EVD.report || {};
+  const f3 = x => x == null ? '–' : x.toFixed(3), pc = x => x == null ? '–' : (x * 100).toFixed(1) + '%';
+  const tbl = (id, head, rows) => { const tb = $(id); tb.replaceChildren(mk('tr', {}, head.map(h => mk('th', { text: h }))), ...rows.map(r => mk('tr', {}, r.map(c => mk('td', { text: c }))))); };
+  if (!R.pooled) { $('vFind').textContent = R.counts ? '아직 시험할 수 있는 분기가 없습니다. 학습 표본이 쌓이면 나옵니다.' : '중요도 엔진 결과가 없습니다. collector/event_engine.py --build 를 실행하세요.'; return; }
+  const P = R.pooled, c = R.cond || [];
+  $('vFind').textContent = R.adopt ? '학습 가중치가 단순 규칙(B1)보다 나았습니다. 사전 점수에 학습 가중치를 씁니다.' : '학습 가중치는 단순 규칙(B1: 주요 예정 지표만)을 넘지 못했습니다. 화면 필터는 B1이나 손 설정 가중치를 쓰는 것이 맞습니다.';
+  const cell = (k, v, s) => mk('div', { cls: 'cell' }, [mk('div', { cls: 'k', text: k }), mk('div', { cls: 'v', text: v }), mk('div', { cls: 's', text: s || '' })]);
+  $('vCells').replaceChildren(cell('시험 행', R.n_test, '단독 이벤트'), cell('학습 ρ', f3(P.LRN.spearman), 'B1 ' + f3(P.B1.spearman)),
+    cell('월별 상위 3 적중률', pc(P.LRN.precision_at_k), 'B1 ' + pc(P.B1.precision_at_k)), cell('B1 이상인 분기', R.won ? `${R.won[0]}/${R.won[1]}` : '–', '절반 이상이어야 함'),
+    cell('시도 횟수', R.trials, '설정을 바꿔 돌린 횟수'));
+  const nm = { LRN: '학습 가중치', B0: 'B0 관련성만', B1: 'B1 주요 예정 지표만', B2: 'B2 손 설정 가중치', B3: 'B3 확산만' };
+  tbl('vPooled', ['점수', '스피어만 ρ', '월별 상위 3 적중률', '재현율', 'AUC', '큰 반응 비율'], Object.keys(nm).map(k => [nm[k], f3(P[k].spearman), pc(P[k].precision_at_k), pc(P[k].recall_at_k), f3(P[k].auc), pc(P[k].base_rate)]));
+  const ci = R.ci || {};
+  $('vCi').textContent = `학습 − B1 차이의 95% 구간 (주 단위 블록 부트스트랩): ρ ${ci.spearman ? ci.spearman.map(x => x.toFixed(3)).join(' ~ ') : '–'}, 적중률 ${ci.precision_at_k ? ci.precision_at_k.map(x => (x * 100).toFixed(1) + '%p').join(' ~ ') : '–'}. 채택 조건 ${c.map(x => x ? '✔' : '✘').join(' ')} (ρ가 B1보다 높음 · 구간이 0 초과 · 분기 절반 이상 우세). 마지막 1년(${(R.seal || '').slice(0, 10)} 이후)은 봉인해 평가하지 않았습니다.`;
+  tbl('vCal', ['분위', '행', '평균 점수', '평균 |z|', '큰 반응 비율'], (R.calib || []).map(b => [b.bin, b.n, b.score_mean.toFixed(3), b.absz_mean.toFixed(2), pc(b.big_rate)]));
+  const fm = R.final;
+  tbl('vW', ['신호', '표준화 계수', '음수 제외 가중치'], fm ? Object.entries(fm.coef_standardized).map(([k, v]) => [k, v.toFixed(3), fm.weights_nonneg[k] != null ? fm.weights_nonneg[k].toFixed(3) : '']) : []);
+  tbl('vNull', ['자산', '표본', '|z| ≥ 2 비율'], Object.entries(R.null || {}).map(([k, v]) => [label(S[k] || { s: k, n: k }), v.n, pc(v.big_rate)]));
+  tbl('vFolds', ['분기', '학습 행 (양성)', '시험 행', '상태', '학습 ρ', 'B1 ρ'], (R.folds || []).map(f => [f.quarter, `${f.train} (${f.train_pos})`, f.test, f.status, f3(f.l), f3(f.b)]));
+}
+
 /* ---------- 시작 ---------- */
+const TABS = ['chart', 'cmp', 'bt', 'news', 'ev'];
 const h = location.hash.slice(1);
-showTab(['chart', 'cmp', 'bt', 'news'].includes(h) ? h : 'chart');
-addEventListener('hashchange', () => { const k = location.hash.slice(1); if (['chart', 'cmp', 'bt', 'news'].includes(k) && k !== state.tab) showTab(k); });
+showTab(TABS.includes(h) ? h : 'chart');
+addEventListener('hashchange', () => { const k = location.hash.slice(1); if (TABS.includes(k) && k !== state.tab) showTab(k); });
 }
 }
 </script>

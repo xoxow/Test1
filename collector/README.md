@@ -28,3 +28,18 @@ GitHub 서버에서는 키 없는 FRED 다운로드가 막혀 있어, 지금은 
 - `python collector/build_lab.py` → 저장소 루트에 `lab.html` 생성 (데이터 포함 단일 파일, 더블클릭으로 열기)
 - 매일 자동 실행 후 GitHub Actions 실행 페이지의 Artifacts 에서 `lab`(lab.html)을 내려받을 수도 있습니다 (14일 보관).
 - 탭: 차트(지표, 아래 창에 RSI 또는 거시 지표), 종목 비교(수익률·상관계수), 백테스트(다음 날 시가 체결, 학습/검증 구간), 뉴스.
+
+## 뉴스·지표 중요도 엔진 (`event_engine.py`)
+
+설계: `docs/news-filter-design.md`. 매일 수집 뒤 자동으로 돈다.
+
+```
+python collector/event_engine.py --fetch    # 분봉(Binance·Yahoo)·FOMC 일정 받기
+python collector/event_engine.py --build    # 이벤트 → 사전·사후 점수 → 워크포워드 검증 → data/events/report.md
+python collector/event_engine.py --daily    # 둘 다
+```
+
+- 사후 반응: 5분·1시간·1일 반응을 같은 시간대의 평소 흔들림(강건 표준편차)으로 나눈 z값. 휴장 중 이벤트는 다음 개장 기준, 창이 겹치면 '동시 이벤트'.
+- 사전 점수: 그 시각에 알 수 있던 신호만 사용(일정 등급, 서프라이즈, 출처, 새로움, 확산, 당시 편집자 순위) × 자산 관련성.
+- 검증: 분기별 워크포워드, 기준선 B0~B3, 스피어만 ρ·월별 상위 3 적중률·AUC·보정표, 주 단위 블록 부트스트랩, 마지막 1년 봉인(`--unseal`로 해제).
+- numpy가 필요하다(`pip install numpy`). 설정은 `collector/events_config.json`. 설정을 바꿀 때마다 `data/events/trials.json`에 시도 횟수가 쌓인다.
