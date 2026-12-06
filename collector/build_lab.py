@@ -16,6 +16,7 @@ DATA = os.path.join(ROOT, "data")
 START = "2012-01-01"      # 화면에 넣는 가격 시작일 (파일 크기 때문에)
 NEWS_DAYS = 30            # 화면에 넣는 최근 뉴스 기간
 NEWS_PER_TOPIC_DAY = 40
+PIT_PER_DAY = 4            # 당시 기준 뉴스: 날짜별 상위 항목 수
 
 NAMES = {
     "BTCUSDT": "비트코인", "ETHUSDT": "이더리움", "SOLUSDT": "솔라나", "BNBUSDT": "BNB", "XRPUSDT": "리플",
@@ -87,6 +88,35 @@ def build():
                       "d": [r["date"] for r in fin], "x": [sig(float(r["value"])) for r in fin],
                       "vin": [[r["date"], sig(float(r["value"])), r["seen_on"]] for r in vin]})
 
+    # 당시 기준 뉴스 엔진 결과: 날짜별 주목도 지수를 거시 지표처럼 쓰고, 날짜별 상위 항목을 화면에 넣는다
+    pdir = os.path.join(DATA, "pit_news")
+    pit = []
+    dpath = os.path.join(pdir, "daily.csv")
+    if os.path.exists(dpath):
+        drows = [r for r in read_csv(dpath) if r["date"] >= START]
+        for sid, col, label in [("NEWS_ATT", "attention", "뉴스 주목도 (당시 판 기준)"),
+                                ("NEWS_N", "n_items", "주요 뉴스 항목 수 (당시 판 기준)"),
+                                ("NEWS_ECON", "econ_attention", "경제 뉴스 주목도 (당시 판 기준, 2009년 이후 분류)")]:
+            rr = [r for r in drows if r[col] != ""]
+            if rr:
+                macro.append({"id": sid, "n": label, "lag": 1, "d": [r["date"] for r in rr],
+                              "x": [sig(float(r[col]), 4) for r in rr], "vin": []})
+        for root, _, fs in os.walk(os.path.join(pdir, "items")):
+            for fn in sorted(fs):
+                if not fn.endswith(".jsonl") or fn[:4] < START[:4]:
+                    continue
+                by = {}
+                with open(os.path.join(root, fn), encoding="utf-8") as f:
+                    for line in f:
+                        r = json.loads(line)
+                        by.setdefault(r["date"], []).append(r)
+                for d, items in by.items():
+                    for r in sorted(items, key=lambda x: x.get("rank", 99))[:PIT_PER_DAY]:
+                        src = r["sources"][0] if r["sources"] else ["", ""]
+                        pit.append([d.replace("-", ""), r.get("rank", 0), r.get("score", 0), r.get("cat") or "",
+                                    (r.get("story") or "")[:90], r["text"][:200], src[0][:40], src[1]])
+        pit.sort()
+
     news = []
     ndir = os.path.join(DATA, "news")
     files = []
@@ -116,6 +146,7 @@ def build():
            "groups": GROUPS, "topics": list(cfg["news"]["queries"].keys()),
            "symbols": symbols, "macro": macro, "news": news}
     js = "window.LAB=" + json.dumps(lab, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    pjs = "window.LAB_PIT=" + json.dumps(pit, ensure_ascii=False, separators=(",", ":")) + ";\n"
 
     os.makedirs(os.path.join(ROOT, "lab"), exist_ok=True)
     with open(os.path.join(ROOT, "lab", "lab-data.js"), "w", encoding="utf-8") as f:
@@ -123,15 +154,17 @@ def build():
     tpl = open(os.path.join(ROOT, "lab", "app.html"), encoding="utf-8").read()
     marker = "<!--LAB-DATA-->"
     assert marker in tpl
+    with open(os.path.join(ROOT, "lab", "lab-pit.js"), "w", encoding="utf-8") as f:
+        f.write(pjs)
     with open(os.path.join(ROOT, "lab", "artifact.html"), "w", encoding="utf-8") as f:
-        f.write(tpl.replace(marker, '<script src="lab-data.js"></script>'))
-    inline = tpl.replace(marker, "<script>" + js.replace("</", "<\\/") + "</script>")
+        f.write(tpl.replace(marker, '<script src="lab-data.js"></script><script src="lab-pit.js"></script>'))
+    inline = tpl.replace(marker, "<script>" + js.replace("</", "<\\/") + "</script><script>" + pjs.replace("</", "<\\/") + "</script>")
     with open(os.path.join(ROOT, "lab.html"), "w", encoding="utf-8") as f:
         f.write('<!DOCTYPE html>\n<html lang="ko">\n<head>\n<meta charset="UTF-8">\n'
                 '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
                 '<style>html,body{margin:0}[hidden]{display:none!important}</style>\n</head>\n<body>\n'
                 + inline + "\n</body>\n</html>\n")
-    print(f"lab.html {len(inline) / 1e6:.1f}MB · 종목 {len(symbols)} · 거시 {len(macro)} · 뉴스 {len(news)}")
+    print(f"lab.html {len(inline) / 1e6:.1f}MB · 종목 {len(symbols)} · 거시 {len(macro)} · 뉴스 {len(news)} · 당시 기준 뉴스 {len(pit)}")
 
 
 if __name__ == "__main__":

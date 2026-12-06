@@ -16,7 +16,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -31,6 +31,12 @@ jobs:
           # 선택: fred.stlouisfed.org 에서 무료 발급한 키를 저장소 Secrets 에 FRED_API_KEY 로 넣으면 FRED 전체 지표 사용
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: python -u collector/collect.py
+
+      - name: 당시 기준 뉴스 (위키백과 당일 판, 최근 + 밀린 과거 일부 + 사후 편집 감사)
+        continue-on-error: true
+        env:
+          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+        run: python -u collector/pit_news.py --daily --budget 300 --audit 2 --max-minutes 20
 
       - name: 분석 화면 만들기 (lab.html)
         run: python collector/build_lab.py

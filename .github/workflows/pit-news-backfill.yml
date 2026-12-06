@@ -1,0 +1,47 @@
+name: 당시 기준 뉴스 과거 수집 (수동)
+
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "시작일 (YYYY-MM-DD)"
+        default: "2012-01-01"
+      end:
+        description: "종료일 (YYYY-MM-DD)"
+        default: "2026-12-05"
+      minutes:
+        description: "최대 실행 시간(분). 끝나지 않으면 다시 실행하면 이어서 받음"
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-data
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 수집 (이미 받은 날짜는 건너뜀)
+        env:
+          WIKIMEDIA_TOKEN: ${{ secrets.WIKIMEDIA_TOKEN }}
+        run: |
+          python -u collector/pit_news.py --from "${{ inputs.start }}" --to "${{ inputs.end }}" --max-minutes "${{ inputs.minutes }}"
+          python -u collector/pit_news.py --audit 24
+      - name: 커밋
+        run: |
+          git config user.name "data-collector-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pit_news
+          if ! git diff --cached --quiet; then
+            git commit -m "data: 당시 기준 뉴스 ${{ inputs.start }}~${{ inputs.end }}"
+            git pull --rebase --autostash
+            git push
+          fi

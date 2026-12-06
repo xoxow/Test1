@@ -151,10 +151,12 @@ aside{border-right:0;border-bottom:1px solid var(--line);padding:14px max(16px,e
       <!-- 뉴스 -->
       <section data-pane="news" class="pane" hidden>
         <div style="display:flex;flex-direction:column;gap:12px">
-          <label class="f">날짜<select id="nDay"></select></label>
-          <label class="f">주제<select id="nTopic"></select></label>
-          <label class="f">검색<input type="search" id="nQ" placeholder="예: rate, Samsung"></label>
-          <p class="note">출처: GDELT. 전 세계 언론의 기사 목록(제목·링크)이며, 본문은 원문 사이트에서 봅니다.</p>
+          <label class="f">출처<select id="nSrc"><option value="pit">당시 기준 주요 뉴스 (과거 전체)</option><option value="gdelt">최근 기사 목록 (GDELT)</option></select></label>
+          <label class="f" id="nDateL">기준 날짜 (그날까지 7일)<input type="date" id="nDate"></label>
+          <label class="f" id="nDayL" hidden>날짜<select id="nDay"></select></label>
+          <label class="f" id="nTopicL" hidden>주제<select id="nTopic"></select></label>
+          <label class="f">검색<input type="search" id="nQ" placeholder="예: Lehman, rate, Samsung"></label>
+          <p class="note" id="nNote"></p>
         </div>
       </section>
     </aside>
@@ -238,6 +240,7 @@ const rollMin = (a, n) => a.map((_, i) => i < n ? null : Math.min(...a.slice(i -
 /* ---------- 거시: 그날 알 수 있었던 값 ---------- */
 // 수집 시작 이후 값은 처음 관측된 날(seen_on)부터, 그 이전 과거분은 발표 지연을 보수적으로 가정해서 씀
 function macroLag(m) {
+  if (m.lag != null) return m.lag;
   const d = m.d.slice(-30).map(x => Date.parse(x) / DAY); let gaps = []; for (let i = 1; i < d.length; i++) gaps.push(d[i] - d[i - 1]);
   gaps.sort((a, b) => a - b); const g = gaps[gaps.length >> 1] || 1;
   return g <= 5 ? 1 : g <= 40 ? 45 : 120;
@@ -342,8 +345,23 @@ function newsItem(n) {
   li.append(mk('div', { cls: 'm' }, [mk('span', { cls: 'tag', text: n[1] }), document.createTextNode(`${n[4]} · ${n[0].slice(9, 11)}:${n[0].slice(11, 13)} UTC`)]));
   return li;
 }
+const PIT = window.LAB_PIT || [], PITD = new Map();
+for (const r of PIT) { if (!PITD.has(r[0])) PITD.set(r[0], []); PITD.get(r[0]).push(r); }
+const pitKey = day => fmtD(day).replaceAll('-', '');
+const pitFmt = k => `${k.slice(0, 4)}-${k.slice(4, 6)}-${k.slice(6)}`;
+function pitItem(r) {
+  const li = mk('li');
+  if (r[4]) li.append(mk('span', { cls: 'tag', text: r[4] }));
+  li.append(document.createTextNode(r[5] + ' '));
+  if (r[7]) li.append(mk('a', { href: r[7], target: '_blank', rel: 'noopener', text: `(${r[6] || '출처'})` }));
+  const ka = new Date(Date.parse(pitFmt(r[0])) + 36 * 36e5).toISOString().slice(0, 16).replace('T', ' ');
+  li.append(mk('div', { cls: 'm', text: `${pitFmt(r[0])} · 그날 ${r[1]}위 · 점수 ${r[2]}${r[3] ? ' · ' + r[3] : ''} · 알 수 있던 시각 ${ka} UTC` }));
+  return li;
+}
 function showDayNews(day) {
-  const list = newsOn(day); $('dayTitle').textContent = `${fmtD(day)} 뉴스 ${list.length}건`;
+  const pit = PITD.get(pitKey(day)) || [];
+  const list = newsOn(day); $('dayTitle').textContent = `${fmtD(day)} 뉴스 ${pit.length + list.length}건`;
+  if (pit.length) { $('dayHint').textContent = '당시 판 기준 주요 뉴스 (위키백과 Current events, 다음 날 12:00 UTC 판)'; $('dayNews').replaceChildren(...pit.map(pitItem), ...list.slice(0, 20).map(newsItem)); return; }
   const first = L.news.length ? L.news[0][0].slice(0, 8) : null;
   $('dayHint').textContent = list.length ? '' : (L.news.length ? `이 날짜에는 수집된 뉴스가 없습니다. 뉴스는 ${first.slice(0, 4)}-${first.slice(4, 6)}-${first.slice(6)}부터 쌓이고 있습니다.` : '아직 수집된 뉴스가 없습니다. 매일 수집이 돌면 쌓입니다.');
   $('dayNews').replaceChildren(...list.slice(0, 30).map(newsItem));
@@ -508,6 +526,11 @@ function drawBT(R) {
 
 /* ---------- 4. 뉴스 ---------- */
 function initNews() {
+  const lastPit = PIT.length ? PIT[PIT.length - 1][0] : null;
+  $('nDate').value = lastPit ? pitFmt(lastPit) : fmtD(lastDay);
+  $('nSrc').onchange = () => { const g = $('nSrc').value === 'gdelt'; $('nDateL').hidden = g; $('nDayL').hidden = !g; $('nTopicL').hidden = !g; renderNews(); };
+  $('nDate').onchange = renderNews;
+  if (!PIT.length) { $('nSrc').value = 'gdelt'; $('nSrc').onchange(); }
   const days = [...new Set(L.news.map(n => n[0].slice(0, 8)))].sort().reverse();
   $('nDay').append(mk('option', { value: '', text: `전체 (${days.length}일)` }), ...days.map(d => mk('option', { value: d, text: `${d.slice(0, 4)}-${d.slice(4, 6)}-${d.slice(6)}` })));
   $('nTopic').append(mk('option', { value: '', text: '전체' }), ...L.topics.map(t => mk('option', { value: t, text: t })));
@@ -515,6 +538,18 @@ function initNews() {
   renderNews();
 }
 function renderNews() {
+  if ($('nSrc').value === 'pit') {
+    const q = $('nQ').value.trim().toLowerCase();
+    const first = PIT.length ? pitFmt(PIT[0][0]) : '-', last = PIT.length ? pitFmt(PIT[PIT.length - 1][0]) : '-';
+    $('nNote').textContent = `각 날짜의 다음 날 12:00 UTC 시점 위키백과 Current events 판에서, 그날과 그 이전 정보만으로 점수를 매긴 상위 항목입니다. 나중에 덧붙여진 내용과 오늘의 키워드는 쓰지 않습니다. 범위 ${first} ~ ${last}.`;
+    let list;
+    if (q) list = PIT.filter(r => (r[5] + ' ' + r[4]).toLowerCase().includes(q)).slice(-300).reverse();
+    else { const end = Date.parse($('nDate').value) / DAY; const keys = []; for (let k = 0; k < 7; k++) keys.push(pitKey(end - k)); list = keys.flatMap(k => PITD.get(k) || []); }
+    $('nFind').textContent = q ? `'${$('nQ').value.trim()}' 검색 결과 ${list.length}건 (최신순, 최대 300)` : `${$('nDate').value}까지 7일간 그때 중요했던 뉴스 ${list.length}건`;
+    $('nList').replaceChildren(...list.map(pitItem));
+    return;
+  }
+  $('nNote').textContent = '출처: GDELT. 최근 며칠간 전 세계 언론의 기사 목록(제목·링크)입니다.';
   const d = $('nDay').value, tp = $('nTopic').value, q = $('nQ').value.trim().toLowerCase();
   const list = L.news.filter(n => (!d || n[0].startsWith(d)) && (!tp || n[1] === tp) && (!q || n[2].toLowerCase().includes(q))).sort((a, b) => b[0].localeCompare(a[0]));
   $('nFind').textContent = L.news.length ? `기사 ${list.length}건` : '아직 수집된 뉴스가 없습니다. 매일 수집이 돌면 여기에 쌓입니다.';
