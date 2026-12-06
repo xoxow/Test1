@@ -96,7 +96,7 @@ def build():
         drows = [r for r in read_csv(dpath) if r["date"] >= START]
         for sid, col, label in [("NEWS_ATT", "attention", "뉴스 주목도 (당시 판 기준)"),
                                 ("NEWS_N", "n_items", "주요 뉴스 항목 수 (당시 판 기준)"),
-                                ("NEWS_ECON", "econ_attention", "경제 뉴스 주목도 (당시 판 기준, 2009년 이후 분류)")]:
+                                ("NEWS_ECON", "econ_attention", "경제 뉴스 주목도 (당시 판 기준, 편집자 분류가 있는 시기만)")]:
             rr = [r for r in drows if r[col] != ""]
             if rr:
                 macro.append({"id": sid, "n": label, "lag": 1, "d": [r["date"] for r in rr],

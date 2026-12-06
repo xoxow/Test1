@@ -304,7 +304,22 @@ def score_all():
                 it.update({"story_size": size, "ongoing_days": ongoing,
                            "novelty": None if novelty is None else round(novelty, 2), "score": round(s, 3),
                            "econ": bool(it.get("cat") and ECON.search(it["cat"])) if it.get("cat") else None})
-            ranked = sorted(items, key=lambda r: -r["score"])
+            # 순위: 한 사건이 상위를 독차지하지 않도록 '사건별 대표 항목'을 먼저 세운다.
+            #  사건 점수 = 그 사건 항목 점수의 합, 대표 = 사건 바로 아래(얕은) 항목 중 점수 높은 것
+            root = lambda it: (it.get("story") or it["text"][:80]).split(" > ")[0]
+            depth = lambda it: (it.get("story") or "").count(" > ")
+            groups = {}
+            for it in items:
+                groups.setdefault(root(it), []).append(it)
+            order = sorted(groups.values(), key=lambda g: -sum(i["score"] for i in g))
+            for g in order:
+                g.sort(key=lambda i: (depth(i), -i["score"], i["order"]))
+            ranked, k = [], 0
+            while len(ranked) < len(items):
+                for g in order:
+                    if k < len(g):
+                        ranked.append(g[k])
+                k += 1
             for rank, it in enumerate(ranked):
                 it["rank"] = rank + 1
                 it["rank_pct"] = round(1 - rank / max(len(items), 1), 3)
