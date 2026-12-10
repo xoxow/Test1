@@ -3216,36 +3216,129 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2025-10-26,2025-10-27T12:00:00Z,11,7,0,0,12.02,2025 Argentine legislative election | At least nine people are killed and 29 others are injured when a bus collides wi | Enlargement of ASEAN
 2025-10-27,2025-10-28T12:00:00Z,11,8,1,0.993,12.192,2025 Atlantic hurricane season | Gaza War | War in the Sahel
 2025-10-28,2025-10-29T12:00:00Z,16,13,2,2.578,20.772,"Gaza war | 2025 Turkish referee betting scandal, Gambling in Turkey | 2025 Atlantic hurricane season"
-2026-01-30,2026-01-31T12:00:00Z,6,5,0,0,6.064,Israel–South Africa relations | Insurgency in Balochistan | At least one person is killed and six others are reported missing when a fishing
-2026-01-31,2026-02-01T12:00:00Z,5,4,0,0,6.133,"2026 Iran explosions | A historic Dutch fort building in Siak Regency, Indonesia, collapsed, injuring 1 | 2026 Australian Open"
-2026-02-01,2026-02-02T12:00:00Z,10,7,0,0,12.467,"2026 Australian Open | 2026 Costa Rican general election | Insurgency in Balochistan, India–Pakistan relations"
-2026-02-02,2026-02-03T12:00:00Z,7,4,0,0,8.129,Gaza war | Syrian conflict | Five children are killed and six are injured when a bus collides with a truck in
-2026-02-03,2026-02-04T12:00:00Z,14,9,0,0,18.155,Middle Eastern crisis | Criticism of X (formerly Twitter) | Russo-Ukrainian war
-2026-02-04,2026-02-05T12:00:00Z,14,12,1,1.193,17.347,Gaza war | Russo-Ukrainian war | Decline of newspapers
-2026-02-05,2026-02-06T12:00:00Z,13,8,0,0,16.231,Russia–United States relations | SpaceX deactivates Starlink terminals in Russian-occupied territories of Ukraine | One person is killed and three others are injured when a double-decker bus strik
-2026-02-06,2026-02-07T12:00:00Z,19,16,0,0,23.521,The wreckage of an Embraer EMB 110 Bandeirante operating a cargo flight for Agap | Organized crime in France | Russo-Ukrainian war
-2026-02-07,2026-02-08T12:00:00Z,20,11,1,1.193,25.46,"2026 Winter Olympics | Israeli–Palestinian conflict | Two people killed, nine others are injured, and several are trapped, including s"
-2026-02-08,2026-02-09T12:00:00Z,19,14,1,1.12,23.156,"2026 Portuguese presidential election | Epstein files | 2026 Thai general election, 2026 Thai constitutional referendum"
-2026-02-09,2026-02-10T12:00:00Z,16,15,3,3.949,19.759,Russo-Ukrainian war | United States embargo against Cuba | HKSAR v Lai Chee Ying & Others
-2026-02-10,2026-02-11T12:00:00Z,21,16,3,4.326,26.278,United States embargo against Cuba | Russo-Ukrainian war | 2026 Tumbler Ridge shooting
-2026-02-11,2026-02-12T12:00:00Z,12,9,2,2.279,14.849,Russo-Ukrainian war | Papua conflict | The Constitutional Court of Slovakia suspends a criminal code amendment that wou
-2026-02-12,2026-02-13T12:00:00Z,12,12,1,1.599,14.513,German economic crisis | 2026 Winter Olympics | Connections of Jeffrey Epstein
-2026-02-13,2026-02-14T12:00:00Z,11,6,1,1.15,11.854,2026 Bangladeshi general election | Operation Southern Spear | 2026 Liberal Party of Australia leadership spill
-2026-02-14,2026-02-15T12:00:00Z,5,5,1,1.222,5.716,2026 Winter Olympics | Ukraine and the International Monetary Fund | Ethiopia–Sudan relations
-2026-02-15,2026-02-16T12:00:00Z,15,10,0,0,17.114,Russo-Ukrainian war | Middle Eastern crisis | Somali Civil War
-2026-02-16,2026-02-17T12:00:00Z,9,4,1,1.068,9.419,"At least 42 people are injured, including 10 critically, in a fire at an industr | Five people are injured when a passenger train derails near Goppenstein, Ferden, | 2026 Pawtucket shooting"
-2026-02-17,2026-02-18T12:00:00Z,15,10,1,1.172,18.824,"Russo-Ukrainian war | Solar eclipse of February 17, 2026 | An 18-year-old is arrested after running towards the United States Capitol in Wa"
-2026-02-18,2026-02-19T12:00:00Z,10,8,0,0,10.7,Middle Eastern crisis | 2028 Philippine presidential election | China–Poland relations
-2026-02-19,2026-02-20T12:00:00Z,10,4,0,0,12.389,United States president Donald Trump says he has ordered defense secretary Pete  | Connections of Jeffrey Epstein | Arrest of Yoon Suk Yeol
-2026-02-20,2026-02-21T12:00:00Z,17,9,0,0,21.409,"Tariffs in the second Trump administration, Learning Resources v. Trump | Middle Eastern crisis | Seven people are killed, including a pregnant woman, two children are injured an"
-2026-02-21,2026-02-22T12:00:00Z,10,10,1,1.088,11.629,Russo-Ukrainian war | Afghanistan–Pakistan clashes | Terrorism in Ukraine
-2026-02-22,2026-02-23T12:00:00Z,11,8,0,0,14.926,Mexican drug war | 2026 Winter Olympics | Search and rescue operations begin for three individuals who have been reported 
-2026-02-23,2026-02-24T12:00:00Z,26,15,1,1.143,30.777,Insurgency in Khyber Pakhtunkhwa | Connections of Jeffrey Epstein | Mexican drug war
+2025-10-29,2025-10-30T12:00:00Z,17,10,2,1.865,21.71,2025 Dutch general election | 2025 Tanzanian general election | Tariffs in the second Trump administration
+2025-10-30,2025-10-31T12:00:00Z,8,5,0,0,9.868,"In the United Kingdom, King Charles III begins the formal process of revoking Pr | China–United States relations | Israeli–Lebanese conflict"
+2025-10-31,2025-11-01T12:00:00Z,8,4,1,1.026,8.206,The United Nations Security Council approves a United States-backed resolution s | Police in Guyana arrest opposition leader Azruddin Mohamed following an indictme | 2025 Korean Series
+2025-11-01,2025-11-02T12:00:00Z,15,8,0,0,15.692,Israel–Hezbollah conflict | At least 23 people are killed and 11 others are injured in a fire and explosion  | Smoking in the Maldives
+2025-11-02,2025-11-03T12:00:00Z,10,7,0,0,11.283,"Nigeria–United States relations, Boko Haram insurgency | The death toll from flooding in Vietnam increases to 35, with five people still  | 2025 North Macedonian local elections"
+2025-11-03,2025-11-04T12:00:00Z,19,13,0,0,21.08,2024 Spanish floods | 2025 Shap derailment | Mexican drug war
+2025-11-04,2025-11-05T12:00:00Z,18,13,0,0,22.111,2025 United States elections | 2025 Pacific typhoon season | Gaza war
+2025-11-05,2025-11-06T12:00:00Z,10,4,1,1.599,12.242,The United Methodist Church ratifies a constitutional amendment restructuring th | 2025 United States listeriosis outbreak | 2025 Pacific typhoon season
+2025-11-06,2025-11-07T12:00:00Z,13,10,0,0,15.738,2025 Pacific typhoon season | War crimes in the Russo-Ukrainian war (2022–present) | Khaled El-Enany is elected director-general of UNESCO by the General Conference 
+2025-11-07,2025-11-08T12:00:00Z,11,8,0,0,13.811,2025 Pacific typhoon season | Tornadoes of 2025 | Jakarta School bombing
+2025-11-08,2025-11-09T12:00:00Z,10,9,1,1.043,10.646,2025 Tanzanian election protests | Russo-Ukrainian war | 2026 Djiboutian presidential election
+2025-11-09,2025-11-10T12:00:00Z,10,7,1,1.03,12.452,Ecuadorian security crisis | 2025 Pacific typhoon season | Maldives–Sri Lanka relations
+2025-11-10,2025-11-11T12:00:00Z,19,11,1,1.599,22.863,"A court declares Brazilian telecommunications company Oi bankrupt, the largest b | 2024 South Korean martial law crisis | Indonesian president Prabowo Subianto posthumously grants the title of National "
+2025-11-11,2025-11-12T12:00:00Z,20,14,0,0,22.743,"2025 Turkish Air Force Lockheed C-130 crash | Polish president Karol Nawrocki and at least 100,000 people participate in a nat | Russo-Ukrainian war"
+2025-11-12,2025-11-13T12:00:00Z,7,4,1,1.068,7.743,Two police officers are injured and 29 people are arrested when a riot breaks ou | Six people are killed in a stampede during a military recruitment event in Accra | Ethiopian Airlines Flight 302
+2025-11-13,2025-11-14T12:00:00Z,11,4,0,0,12.061,"Latin America–United States relations, Tariffs in the second Trump administratio | The Africa Centres for Disease Control and Prevention reports about 300,000 conf | 2025 Islamabad suicide bombing, 2025 Afghanistan–Pakistan conflict"
+2025-11-14,2025-11-15T12:00:00Z,17,9,0,0,19.867,"War on drugs, 2025 United States military strikes on alleged drug traffickers | Mariana dam disaster | from France breaks the world records in speed skating at the 2025–26 ISU Speed S"
+2025-11-15,2025-11-16T12:00:00Z,9,6,0,0,10.329,Syrian conflict | Modern immigration to the United Kingdom | Canada–Holy See relations
+2025-11-16,2025-11-17T12:00:00Z,8,6,0,0,9.942,2025 Chilean general election | Nuclear program of Iran | 2025 CFL season
+2025-11-17,2025-11-18T12:00:00Z,20,14,2,2.232,21.413,"Russo-Ukrainian war | Gaza war | Capital punishment in Bangladesh, Trial of Sheikh Hasina"
+2025-11-18,2025-11-19T12:00:00Z,19,12,1,1.515,22.138,Saudi Arabia–United States relations | The United Kingdom announces it will ban above-face-value ticket resale for conc | Palestinian political violence
+2025-11-19,2025-11-20T12:00:00Z,17,12,0,0,18.425,Russo-Ukrainian war | Gaza war | Russia–United Kingdom relations
+2025-11-20,2025-11-21T12:00:00Z,19,8,0,0,23.039,"2025 United Nations Climate Change Conference, Brazil–Germany relations | Gaza war | Human trafficking in the Philippines"
+2025-11-21,2025-11-22T12:00:00Z,11,8,0,0,14.074,Russo-Ukrainian war | At least 18 people are killed and 21 others injured in an explosion at a glue fa | 2025 Bangladesh earthquake
+2025-11-22,2025-11-23T12:00:00Z,6,6,0,0,7.38,"Belarus–Ukraine relations, Belarus–United States relations | Gaza war | Israel–Hezbollah conflict"
+2025-11-23,2025-11-24T12:00:00Z,8,7,0,0,9.243,2025 massacres of Syrian Alawites | Israel–Hezbollah conflict | 2025 Guinea-Bissau general election
+2025-11-24,2025-11-25T12:00:00Z,14,10,0,0,17.203,"Gaza war | Capital punishment in Sri Lanka | Seven people are killed, and more than 30 others are injured after two private b"
+2025-11-25,2025-11-26T12:00:00Z,14,12,1,1.043,16.899,"Russo–Ukrainian war | The Hayli Gubbi volcano in the Afar Region of Ethiopia erupts, sending ash plume | A plane chartered by Samaritan's Purse crashes in Unity State, South Sudan, kill"
+2025-11-26,2025-11-27T12:00:00Z,21,17,1,1.369,24.396,"Holy See–Lebanon relations, Holy See–Turkey relations | 2025 Tai Po apartment fire | 2025 Guinea-Bissau coup d'état, 2025 Guinea-Bissau general election"
+2025-11-27,2025-11-28T12:00:00Z,19,16,1,1.068,21.609,"2025 North Indian Ocean cyclone season | Alejandro Gertz Manero resigns as Attorney General of Mexico, citing an invitati | Russo-Ukrainian war"
+2025-11-28,2025-11-29T12:00:00Z,10,6,0,0,12.595,"2025 North Indian Ocean cyclone season | Syrian conflict, Israeli invasion of Syria | Honduras–United States relations"
+2025-11-29,2025-11-30T12:00:00Z,10,9,0,0,11.611,2025 North Indian Ocean cyclone season | Gaza war | 2025 Guinea-Bissau coup d'état
+2025-11-30,2025-12-01T12:00:00Z,10,8,0,0,11.024,"2025 North Indian Ocean cyclone season | 2025 Philippine anti-corruption protests, Flood control projects scandal in the  | 2025 Swiss referendums"
+2025-12-01,2025-12-02T12:00:00Z,22,17,0,0,23.901,Russo-Ukrainian war | 2025 North Indian Ocean cyclone season | Ragebait is named word of the year by the Oxford University Press.
+2025-12-02,2025-12-03T12:00:00Z,13,6,0,0,14.014,"2025 Guinea-Bissau coup d'état, 2025 Guinea-Bissau general election | 2026 Haitian general election | Tunisian police arrest former human rights minister Ayachi Hammami to enforce a "
+2025-12-03,2025-12-04T12:00:00Z,5,5,0,0,7.077,Gaza war | Yemeni crisis | Search for Malaysia Airlines Flight 370
+2025-12-04,2025-12-05T12:00:00Z,12,11,0,0,12.709,Hamas–Popular Forces conflict | Russia–United Kingdom relations | Eurovision Song Contest 2026
+2025-12-05,2025-12-06T12:00:00Z,9,7,1,1.093,9.978,Afghanistan–Pakistan clashes | Flood control projects scandal in the Philippines | Proposed acquisition of Warner Bros. by Netflix
+2025-12-06,2025-12-07T12:00:00Z,11,9,1,1.082,12.945,Terrorism in Colombia | 2025 Arpora nightclub fire | At least five people are killed and four others are injured when a vehicle explo
+2025-12-07,2025-12-08T12:00:00Z,10,8,0,0,11.328,2025 Beninese coup attempt | 2025 North Indian Ocean cyclone season | 2025 Formula One World Championship
+2025-12-08,2025-12-09T12:00:00Z,18,13,2,1.961,20.253,Yemeni civil war | 2025 Cambodian–Thai border crisis | 83rd Golden Globe Awards
+2025-12-09,2025-12-10T12:00:00Z,25,15,2,2.208,31.524,"M23 campaign, Democratic Republic of the Congo–Rwanda conflict | Pakistani economic crisis | 2025 Cambodian–Thai border crisis"
+2025-12-10,2025-12-11T12:00:00Z,20,18,1,1.499,22.001,Terrorism in Canada | Tourism in the United States | 2025 United States naval deployment in the Caribbean
+2025-12-11,2025-12-12T12:00:00Z,11,6,1,1.193,12.129,2025 Bulgarian budget protests | Greek economic minister Kyriakos Pierrakakis is elected the new president of the | One person is killed and several others are injured when a boat carrying migrant
+2025-12-12,2025-12-13T12:00:00Z,6,4,0,0,7.293,"Corruption in the Philippines | One person is killed and several others are missing and presumed trapped under r | Police in Mashhad, Iran, arrests Nobel laureate Narges Mohammadi during a ceremo"
+2025-12-13,2025-12-14T12:00:00Z,11,8,0,0,13.762,Sudanese civil war | 2025 Cambodia–Thailand conflict | Middle Eastern crisis
+2025-12-14,2025-12-15T12:00:00Z,11,9,0,0,12.914,2025 Chilean general election | Gaza war | 2025 Bondi Beach shooting
+2025-12-15,2025-12-16T12:00:00Z,12,7,0,0,13.09,"Laos–Thailand relations, 2025 Cambodia–Thailand conflict | 2024 anti-tourism protests in Spain | Ten people are killed when a Cessna Citation III aircraft flying from Acapulco t"
+2025-12-16,2025-12-17T12:00:00Z,10,7,0,0,10.82,"2025 Honduran general election | Colombia–United States relations, War on drugs | The U.S. National Oceanic and Atmospheric Administration records the Arctic's wa"
+2025-12-17,2025-12-18T12:00:00Z,6,5,0,0,6.399,"Foreign relations of the United States, Travel bans under the Trump administrati | Brazil's Supreme Federal Court rules that Indigenous land rights constitute unam | 2025 FIFA Intercontinental Cup"
+2025-12-18,2025-12-19T12:00:00Z,8,7,0,0,8.925,2025 Cambodia–Thailand conflict | 2025 North Carolina Cessna Citation II crash | Mass shootings in the United States
+2025-12-19,2025-12-20T12:00:00Z,10,10,1,1.05,11.622,"Immigration policy of the second Trump administration, 2025 Brown University sho | Insurgency in Khyber Pakhtunkhwa | Russo-Ukrainian war, Ukraine–European Union relations"
+2025-12-20,2025-12-21T12:00:00Z,6,4,0,0,7.915,"Seven elephants are killed, and another one is injured when a passenger train st | Capital punishment in Iran | US intervention in the Syrian civil war, December 2025 Palmyra attack, Operation"
+2025-12-21,2025-12-22T12:00:00Z,2,1,0,0,1.95,Israeli occupation of the West Bank | Nine people are killed and ten others are injured in a mass shooting when 12 gun
+2025-12-22,2025-12-23T12:00:00Z,13,8,2,2.243,15.371,"Russo-Ukrainian war | Middle Eastern crisis | A Mexican Navy plane, identified as a Beechcraft Super King Air carrying eight p"
+2025-12-23,2025-12-24T12:00:00Z,13,11,1,1.193,14.55,Harmony Jets Flight 185 | At least two people are killed and 20 others are injured in an explosion and fir | The Italian Competition Authority fines Irish low-cost carrier Ryanair €255 mill
+2025-12-24,2025-12-25T12:00:00Z,8,4,0,0,9.02,Middle Eastern crisis | Religious violence in Nigeria | Five people are killed when a rescue helicopter crashes on Mount Kilimanjaro in 
+2025-12-25,2025-12-26T12:00:00Z,6,5,0,0,7.014,"Israel–Hezbollah conflict, Iran–Israel relations | Russo-Ukrainian war | A woman is found dead and two other people are wounded in an attack in Boden, Sw"
+2025-12-26,2025-12-27T12:00:00Z,9,5,1,1.11,11.561,Palestinian political violence | Syrian conflict | Two people are killed and 26 others are injured in a 50-vehicle collision on the
+2025-12-27,2025-12-28T12:00:00Z,17,10,3,3.348,20.012,"Russo-Ukrainian war | At least nine people are killed and eight others are injured when a bus carrying | A earthquake, rated intensity four on the Central Weather Administration seismic"
+2025-12-28,2025-12-29T12:00:00Z,8,8,0,0,9.956,2025 Oaxaca train derailment | Ecuadorian security crisis | 2025 Richelieu stabbing
+2025-12-29,2025-12-30T12:00:00Z,11,7,0,0,12.121,War crimes in the Syrian civil war | Cross-strait relations | 2025 Iranian protests
+2025-12-30,2025-12-31T12:00:00Z,12,11,1,1.082,13.576,Yemeni civil war | 2025 Ollantaytambo District train collision | Gaza war
+2025-12-31,2026-01-01T12:00:00Z,9,8,1,1.057,10.084,Saudi Vision 2030 | Serbia–United States relations | Syrian conflict
+2026-01-01,2026-01-02T12:00:00Z,11,7,3,3.246,12.748,2026 Crans-Montana bar fire | 2025–2026 Iranian protests | Legality of cryptocurrency by country or territory
+2026-01-02,2026-01-03T12:00:00Z,10,7,1,1.599,11.793,"Yemeni civil war | BYD Company, based in China, surpasses the United States-based Tesla, Inc., as t | Eleven people are killed and eleven others are injured after a bus and a truck c"
+2026-01-03,2026-01-04T12:00:00Z,7,4,0,0,13.747,"Operation Southern Spear, War on drugs | 2025–2026 Iranian protests | Russo-Ukrainian war"
+2026-01-04,2026-01-05T12:00:00Z,8,3,0,0,11.474,2026 United States strikes in Venezuela | 31st Critics' Choice Awards | A technical failure in Greece's air traffic control communication systems forces
+2026-01-05,2026-01-06T12:00:00Z,7,4,1,1.474,8.92,2026 United States strikes in Venezuela | A bluefin tuna is sold for a record 510 million (US$3.2 million) at the Toyosu f | Censorship in Uganda
+2026-01-06,2026-01-07T12:00:00Z,7,4,0,0,7.717,Syrian conflict | 2026 United States strikes in Venezuela | Communications in Palestine
+2026-01-07,2026-01-08T12:00:00Z,13,10,0,0,17.062,Operation Southern Spear | Killing of Renee Good | Yemeni civil war
+2026-01-08,2026-01-09T12:00:00Z,15,9,1,1.144,20.815,2025–present Iranian protests | Yemeni civil war | SDF–Syrian transitional government clashes
+2026-01-09,2026-01-10T12:00:00Z,7,5,1,1.026,8.79,Russo-Ukrainian war | Operation Southern Spear | Yemeni civil war
+2026-01-10,2026-01-11T12:00:00Z,8,7,0,0,8.886,Syrian conflict (2024–present) | 2025–26 FA Cup | 2026 Paipa Piper PA-31 Navajo crash
+2026-01-11,2026-01-12T12:00:00Z,15,12,1,1.05,14.981,2025–2026 Iranian protests | Russo-Ukrainian war | Syrian conflict
+2026-01-12,2026-01-13T12:00:00Z,15,12,1,1.122,17.123,War on drugs | Somalia–United Arab Emirates relations | Corruption in Georgia
+2026-01-13,2026-01-14T12:00:00Z,9,7,1,1.093,10.362,"2026 Ugandan general election, Human rights in Uganda | 2025–2026 Iranian protests | Mexican drug war, Mexico–Venezuela relations"
+2026-01-14,2026-01-15T12:00:00Z,11,8,1,0.693,11.929,2026 Sikhio train disaster | The Copernicus Climate Change Service reports that 2025 ranks as the third-warme | Armenia–Azerbaijan relations
+2026-01-15,2026-01-16T12:00:00Z,12,5,1,1.193,13.907,"The members of NASA commercial Crew-11, who had been docked at the International | Two people are killed when a construction crane collapses onto the Rama II Road  | At least four people are injured and several buildings collapse following an exp"
+2026-01-16,2026-01-17T12:00:00Z,9,7,2,1.989,11.622,2026 Ugandan general election | Arrest of Yoon Suk Yeol | Insurgency in Balochistan
+2026-01-17,2026-01-18T12:00:00Z,16,10,1,0.693,17.272,2026 Indonesia Air Transport ATR 42 crash | Greenland crisis | 2026 Beninese parliamentary election
+2026-01-18,2026-01-19T12:00:00Z,15,11,0,0,16.634,Syrian conflict | Russo-Ukrainian war | 2025 Africa Cup of Nations
+2026-01-19,2026-01-20T12:00:00Z,17,13,1,0.993,22.063,"Syrian conflict | Greenland crisis | Aging of China, Aging of South Korea"
+2026-01-20,2026-01-21T12:00:00Z,9,5,0,0,9.566,"At least four people are killed in flooding in Monastir Governorate, Tunisia, th | China–United Kingdom relations | Gun laws of Australia"
+2026-01-21,2026-01-22T12:00:00Z,13,11,1,1.068,14.248,"Greenland crisis, Tariffs in the second Trump administration | 2024 South Korean martial law crisis | EU–Mercosur Partnership Agreement"
+2026-01-22,2026-01-23T12:00:00Z,18,13,1,1.068,20.708,"January 2026 New Zealand storms, 2026 Tauranga landslides | Terrorism in the Philippines | 98th Academy Awards"
+2026-01-23,2026-01-24T12:00:00Z,14,10,0,0,14.714,Haitian conflict | A Singapore-flagged cargo ship crewed by 21 Filipinos capsizes in the South Chin | 14th National Congress of the Communist Party of Vietnam
+2026-01-24,2026-01-25T12:00:00Z,12,8,0,0,13.63,"Operation Metro Surge, Shootings by U.S. immigration agents in the second Trump  | January 2026 North American winter storm | Eight people are killed and 82 others are missing after a landslide at West Band"
+2026-01-25,2026-01-26T12:00:00Z,13,7,0,0,15.1,"January 2026 North American winter storm | Skyscraper Live (2026) | The death toll from the recent landslide in West Java, Indonesia, increases to 2"
+2026-01-26,2026-01-27T12:00:00Z,15,11,0,0,16.537,"Five people are killed in a fire at a food factory near Trikala, Greece. | War on drugs | 2025–26 Ethiopian Marburg virus disease outbreak"
+2026-01-27,2026-01-28T12:00:00Z,12,6,0,0,13.248,Seven people are killed and three injured after a minibus carrying Greek PAOK FC | The Bulletin of the Atomic Scientists announces that the Doomsday Clock has been | Aftermath of the sinking of MV Trisha Kerstin 3
+2026-01-28,2026-01-29T12:00:00Z,11,9,0,0,12.567,2026 Baramati Learjet 45 crash | SATENA Flight 8895 | Sarah Mullally is confirmed as the first female archbishop of Canterbury and hea
+2026-01-29,2026-01-30T12:00:00Z,16,12,1,1.193,17.12,"Scam centers in Myanmar, Capital punishment in China | Russo-Ukrainian war | Panama's supreme court nullifies the concession held by CK Hutchison to operate "
+2026-01-30,2026-01-31T12:00:00Z,6,5,0,0,6.742,Israel–South Africa relations | Killing of Brian Thompson | Insurgency in Balochistan
+2026-01-31,2026-02-01T12:00:00Z,5,4,0,0,5.963,"2026 Iran explosions | A historic Dutch fort building in Siak Regency, Indonesia, collapsed, injuring 1 | 2026 Balochistan attacks"
+2026-02-01,2026-02-02T12:00:00Z,10,7,0,0,11.608,"2026 Australian Open | 2026 Costa Rican general election | Insurgency in Balochistan, India–Pakistan relations"
+2026-02-02,2026-02-03T12:00:00Z,7,4,0,0,7.597,"Gaza war | A South African separatist group, Boervolk of the Orange Free State, files a for | Kidnapping in Nigeria"
+2026-02-03,2026-02-04T12:00:00Z,14,9,0,0,17.041,Middle Eastern crisis | Russo-Ukrainian war | Criticism of X (formerly Twitter)
+2026-02-04,2026-02-05T12:00:00Z,14,12,1,1.193,16.656,Gaza war | Russo-Ukrainian war | Insurgency in Balochistan
+2026-02-05,2026-02-06T12:00:00Z,13,8,0,0,14.842,Russia–United States relations | SpaceX deactivates Starlink terminals in Russian-occupied territories of Ukraine | One person is killed and three others are injured when a double-decker bus strik
+2026-02-06,2026-02-07T12:00:00Z,19,16,0,0,21.458,The wreckage of an Embraer EMB 110 Bandeirante operating a cargo flight for Agap | Organized crime in France | Russo-Ukrainian war
+2026-02-07,2026-02-08T12:00:00Z,20,11,1,0.993,23.628,"2026 Winter Olympics | Israeli–Palestinian conflict | Two people killed, nine others are injured, and several are trapped, including s"
+2026-02-08,2026-02-09T12:00:00Z,19,14,1,1.12,21.214,"2026 Portuguese presidential election | Epstein files | 2026 Thai general election, 2026 Thai constitutional referendum"
+2026-02-09,2026-02-10T12:00:00Z,16,15,3,3.783,18.787,Russo-Ukrainian war | United States embargo against Cuba | HKSAR v Lai Chee Ying & Others
+2026-02-10,2026-02-11T12:00:00Z,21,16,3,4.326,25.413,United States embargo against Cuba | Russo-Ukrainian war | 2026 Tumbler Ridge shooting
+2026-02-11,2026-02-12T12:00:00Z,12,9,2,2.279,14.469,"Russo-Ukrainian war | 2026 Barbadian general election | Connections of Jeffrey Epstein, Epstein files"
+2026-02-12,2026-02-13T12:00:00Z,12,12,1,1.474,14.277,German economic crisis | 2026 Winter Olympics | Connections of Jeffrey Epstein
+2026-02-13,2026-02-14T12:00:00Z,11,6,1,1.15,11.616,2026 Bangladeshi general election | Epstein files | 2026 Liberal Party of Australia leadership spill
+2026-02-14,2026-02-15T12:00:00Z,5,5,1,1.222,5.523,2026 Winter Olympics | Ukraine and the International Monetary Fund | Communal conflicts in Nigeria
+2026-02-15,2026-02-16T12:00:00Z,15,10,0,0,16.764,Russo-Ukrainian war | Middle Eastern crisis | Somali Civil War
+2026-02-16,2026-02-17T12:00:00Z,9,4,1,1.068,8.935,"At least 42 people are injured, including 10 critically, in a fire at an industr | 2026 Pawtucket shooting | A Pikachu Illustrator Card, a Pokémon trading card, sells at auction for US$16,4"
+2026-02-17,2026-02-18T12:00:00Z,15,10,1,1.172,18.481,"Russo-Ukrainian war | Solar eclipse of February 17, 2026 | An 18-year-old is arrested after running towards the United States Capitol in Wa"
+2026-02-18,2026-02-19T12:00:00Z,10,8,0,0,10.419,Middle Eastern crisis | 2028 Philippine presidential election | Twelve people are killed in an explosion and fire at a fireworks shop in Xiangya
+2026-02-19,2026-02-20T12:00:00Z,10,4,0,0,12.001,United States president Donald Trump says he has ordered defense secretary Pete  | Connections of Jeffrey Epstein | Arrest of Yoon Suk Yeol
+2026-02-20,2026-02-21T12:00:00Z,17,9,0,0,20.988,"Tariffs in the second Trump administration, Learning Resources v. Trump | Middle Eastern crisis | Seven Chinese tourists are killed after their van sinks into a frozen-over secti"
+2026-02-21,2026-02-22T12:00:00Z,10,10,1,1.088,11.546,Russo-Ukrainian war | Afghanistan–Pakistan clashes | Terrorism in Ukraine
+2026-02-22,2026-02-23T12:00:00Z,11,8,0,0,14.42,Mexican drug war | 2026 Winter Olympics | Search and rescue operations begin for three individuals who have been reported 
+2026-02-23,2026-02-24T12:00:00Z,26,15,1,0.893,29.99,Insurgency in Khyber Pakhtunkhwa | Connections of Jeffrey Epstein | Mexican drug war
 2026-02-24,2026-02-25T12:00:00Z,14,7,1,1.193,16.718,"Russo-Ukrainian war | Thirty people are killed, 43 others are reported missing and at least 440 are di | Four people are killed and several others are injured when an Islamic Republic o"
 2026-02-25,2026-02-26T12:00:00Z,6,5,1,1.093,6.324,India–Israel relations | Assassination of Marielle Franco | Economy of South Korea
 2026-02-26,2026-02-27T12:00:00Z,4,4,0,0,4.138,2022 Greek surveillance scandal | 2026 Danish general election | 2026 Afghanistan–Pakistan war
 2026-02-27,2026-02-28T12:00:00Z,11,6,0,0,13.651,"AI boom | A Tunisian court sentences former prime minister Ali Laarayedh, who has been det | 2026 Afghanistan–Pakistan war"
-2026-02-28,2026-03-01T12:00:00Z,19,2,0,0,52.747,"2026 Israeli–United States strikes on Iran | Six people, including a legislator from Emurua Dikirr, are killed when an Airbus | Five people are killed when an ammunition and missile depot belonging to the Nat"
+2026-02-28,2026-03-01T12:00:00Z,19,2,0,0,52.551,"2026 Israeli–United States strikes on Iran | Six people, including a legislator from Emurua Dikirr, are killed when an Airbus | Five people are killed when an ammunition and missile depot belonging to the Nat"
 2026-03-01,2026-03-02T12:00:00Z,28,10,2,1.825,54.261,2026 Israeli–United States strikes on Iran | 2025–2026 Iran–United States negotiations | At least 17 people are killed and 18 others are critically injured in an explosi
 2026-03-02,2026-03-03T12:00:00Z,26,13,1,1.068,42.125,Middle Eastern crisis | France and weapons of mass destruction | 2026 Afghanistan–Pakistan war
 2026-03-03,2026-03-04T12:00:00Z,21,12,0,0,31.137,Middle Eastern crisis | Russo-Ukrainian war | 2026 Afghanistan–Pakistan war
@@ -3528,3 +3621,4 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2026-12-05,2026-12-06T12:00:00Z,7,3,0,0,7.577,"Ten people are killed and six others are seriously injured after a collision bet | Nauru introduces compulsory HIV screening for travellers from Fiji following Fij | The remains of six Amerindians of the Kalina and Arawak peoples, who died in 189"
 2026-12-06,2026-12-07T12:00:00Z,18,14,0,0,22.213,2026 Bangladesh political violence | 2026 Formula One World Championship | 2026–27 FIS Alpine Ski World Cup
 2026-12-07,2026-12-08T12:00:00Z,15,8,1,1.488,17.128,"2026 Ebola epidemic, Ebola in Nigeria | American mass media corporation The New York Times agrees to acquire the New Zea | Fourteen people are injured after an explosion at a coal mine in Amasra District"
+2026-12-08,2026-12-09T12:00:00Z,12,4,0,0,13.191,"Brazilian military police detain a man who threatened to blow up his car outside | Thousands of people, led by Indigenous groups, demonstrate in Ottawa, Canada, ag | 2026–2027 El Niño event"
