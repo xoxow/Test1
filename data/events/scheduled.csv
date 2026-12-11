@@ -1222,6 +1222,7 @@ CLAIMS:2026-12-03,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-12-03
 NFP:2026-12-04,NFP,미국 고용보고서,1,us_macro,2026-12-04T13:30:00Z,minute,rule,2026-11,,규칙: 조사 주간 뒤 셋째 금요일 08:30 ET
 FOMC:2026-12-09,FOMC,FOMC 금리 결정,1,us_macro,2026-12-09T19:00:00Z,minute,official,2026-12-09,,federalreserve.gov
 CLAIMS:2026-12-10,CLAIMS,미국 신규 실업수당 청구,2,us_macro,2026-12-10T13:30:00Z,minute,rule,2026-12-10,,규칙: 매주 목요일 08:30 ET
+CPI:2026-12-11,CPI,미국 CPI,1,us_macro,2026-12-11T13:30:00Z,minute,detected,2026-11,337.196,수집 감지(CPIAUCSL)
 FOMC:2027-01-27,FOMC,FOMC 금리 결정,1,us_macro,2027-01-27T19:00:00Z,minute,official,2027-01-27,,federalreserve.gov
 FOMC:2027-03-17,FOMC,FOMC 금리 결정,1,us_macro,2027-03-17T18:00:00Z,minute,official,2027-03-17,,federalreserve.gov
 FOMC:2027-04-28,FOMC,FOMC 금리 결정,1,us_macro,2027-04-28T18:00:00Z,minute,official,2027-04-28,,federalreserve.gov

@@ -1,1 +1,34 @@
-{}
+{
+"FOMC:2026-12-09": {
+"n": 30,
+"diffusion": 27,
+"first_seen": "2026-12-09T23:45:00Z",
+"titles": [
+"Live updates : Federal Reserve lifts key interest rate , signals more hikes despite Trump pressure | National & World",
+"Update : U . S . Fed hikes interest rate to tame persistent inflation",
+"US Fed raises interest rates by 25 bps to 4 - 4 . 25 per cent , says inflation remains elevated"
+],
+"domains": [
+"1011now.com",
+"borsaitaliana.it",
+"bryantimes.com",
+"commercialobserver.com",
+"dailyadvance.com",
+"foxla.com",
+"gazetadopovo.com.br",
+"gundemkibris.com",
+"heraldglobe.com",
+"homenewshere.com",
+"investors.com",
+"kasu.org",
+"kfyr.iheart.com",
+"ktxs.com",
+"lopezdoriga.com",
+"myanmarnews.net",
+"nbclosangeles.com",
+"newsradiori.iheart.com",
+"newstalk1230.iheart.com",
+"newzealandstar.com"
+]
+}
+}
