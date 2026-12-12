@@ -13,6 +13,7 @@ import android.os.Looper;
 import android.view.Gravity;
 import android.view.View;
 import android.view.WindowInsets;
+import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
@@ -35,6 +36,9 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.zip.GZIPInputStream;
@@ -55,7 +59,11 @@ public class MainActivity extends Activity {
     static final String PAGE = "https://" + HOST + "/assets/app.html";
     static final long RECHECK_MS = 3 * 3600 * 1000L;
 
+    // 화면이 앱을 거쳐 받을 수 있는 주소. 웹 페이지는 Yahoo·네이버 응답을 직접 못 읽어서(CORS) 앱이 대신 받는다
+    static final Set<String> BRIDGE_HOSTS = new HashSet<>(Arrays.asList("query1.finance.yahoo.com", "query2.finance.yahoo.com", "fchart.stock.naver.com"));
+
     final ExecutorService io = Executors.newSingleThreadExecutor();
+    final ExecutorService net = Executors.newFixedThreadPool(2);
     final Handler ui = new Handler(Looper.getMainLooper());
 
     WebView web;
@@ -119,6 +127,8 @@ public class MainActivity extends Activity {
                 pageLoaded = true;
             }
         });
+        // 이 WebView에는 앱 안의 페이지만 열린다(바깥 링크는 브라우저로 보냄). 그래서 다리를 열어도 남의 페이지가 쓰지 못한다
+        web.addJavascriptInterface(new Bridge(), "CandleNative");
         root.addView(web, new FrameLayout.LayoutParams(-1, -1));
 
         splash = new TextView(this);
@@ -176,8 +186,31 @@ public class MainActivity extends Activity {
     @Override
     protected void onDestroy() {
         io.shutdownNow();
+        net.shutdownNow();
         web.destroy();
         super.onDestroy();
+    }
+
+    /** 페이지가 CandleNative.get(id, url)로 부르면 받아서 window.__nativeDone(id, ok, text)로 돌려준다. */
+    class Bridge {
+        @JavascriptInterface
+        public void get(String id, String url) {
+            net.execute(() -> {
+                String js;
+                try {
+                    Uri u = Uri.parse(url);
+                    if (!"https".equals(u.getScheme()) || !BRIDGE_HOSTS.contains(u.getHost())) throw new IOException("허용되지 않은 주소");
+                    String body = new String(MainActivity.get(url, "Mozilla/5.0"), StandardCharsets.UTF_8);
+                    js = "window.__nativeDone(" + JSONObject.quote(id) + ",true," + JSONObject.quote(body) + ")";
+                } catch (Exception e) {
+                    js = "window.__nativeDone(" + JSONObject.quote(id) + ",false," + JSONObject.quote(String.valueOf(e.getMessage())) + ")";
+                }
+                final String fJs = js;
+                ui.post(() -> {
+                    if (!isDestroyed()) web.evaluateJavascript(fJs, null);
+                });
+            });
+        }
     }
 
     boolean haveData() {
@@ -270,12 +303,16 @@ public class MainActivity extends Activity {
     }
 
     static byte[] get(String url) throws IOException {
+        return get(url, "CandleLab-Android");
+    }
+
+    static byte[] get(String url, String ua) throws IOException {
         HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
         c.setConnectTimeout(15000);
         c.setReadTimeout(60000);
         c.setInstanceFollowRedirects(true);   // github.com → 릴리스 파일 저장소로 넘겨준다
         c.setUseCaches(false);
-        c.setRequestProperty("User-Agent", "CandleLab-Android");
+        c.setRequestProperty("User-Agent", ua);
         try {
             int code = c.getResponseCode();
             if (code != 200) throw new IOException("HTTP " + code + " " + url.substring(url.lastIndexOf('/') + 1));
