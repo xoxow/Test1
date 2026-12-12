@@ -1,0 +1,10 @@
+<resources>
+    <color name="page_bg">#0E1013</color>
+    <color name="ink">#E8EAED</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/page_bg</item>
+        <item name="android:statusBarColor">@color/page_bg</item>
+        <item name="android:navigationBarColor">@color/page_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

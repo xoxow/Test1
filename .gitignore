@@ -8,3 +8,9 @@ lab/lab-ev.js
 data/events/pairs.csv
 data/events/events_meta.json
 data/events/scores_oos.csv
+lab/dist/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/

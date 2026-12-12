@@ -1,0 +1,82 @@
+name: 안드로이드 앱 빌드
+
+# android/ 나 화면(lab/app.html)이 바뀌면 APK를 만든다.
+# main에서는 GitHub 릴리스(app-v1.N)로 올리고, 폰의 Obtainium이 이것을 보고 업데이트한다.
+# 다른 브랜치에서는 빌드만 확인하고 APK는 실행 결과물(artifact)로만 남긴다.
+on:
+  push:
+    paths:
+      - "android/**"
+      - "lab/app.html"
+      - ".github/workflows/android.yml"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: 화면 파일 준비 (lab/app.html → assets)
+        run: python3 android/prepare_assets.py
+
+      - name: 서명 키 풀기
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+        run: |
+          if [ -z "$KS_B64" ]; then
+            if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+              echo "::error::서명 키 비밀값(ANDROID_KEYSTORE_B64)이 없습니다. android/README.md의 '서명 키' 절을 보세요."
+              exit 1
+            fi
+            echo "::warning::서명 키가 없어 서명 안 된 APK로 빌드만 확인합니다(설치 불가)."
+            exit 0
+          fi
+          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          echo "KEYSTORE_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
+
+      - name: APK 빌드
+        working-directory: android
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          VERSION_CODE: ${{ github.run_number }}
+          VERSION_NAME: 1.${{ github.run_number }}
+        run: gradle --no-daemon --stacktrace assembleRelease
+
+      - name: 파일 이름 붙이기
+        run: cp android/app/build/outputs/apk/release/app-release*.apk "candlelab-1.${{ github.run_number }}.apk"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candlelab-apk
+          path: candlelab-*.apk
+          retention-days: 14
+
+      - name: 릴리스로 올리기 (main만)
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "app-v1.${{ github.run_number }}" candlelab-*.apk \
+            --title "Candle Lab 1.${{ github.run_number }}" \
+            --notes "커밋 ${GITHUB_SHA::7}: $(git log -1 --format=%s)" \
+            --target "$GITHUB_SHA" --latest

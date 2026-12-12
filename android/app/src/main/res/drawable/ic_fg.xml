@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 캔들 세 개. 108dp 캔버스의 가운데 66dp 안전 영역(21~87) 안에 그린다 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#2FC28E" android:pathData="M39,36h2v34h-2z M36,46h8v16h-8z" />
+    <path android:fillColor="#FF6B5E" android:pathData="M53,32h2v44h-2z M50,40h8v26h-8z" />
+    <path android:fillColor="#2FC28E" android:pathData="M67,34h2v32h-2z M64,40h8v18h-8z" />
+</vector>
