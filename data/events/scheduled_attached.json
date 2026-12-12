@@ -1,19 +1,25 @@
 {
 "FOMC:2026-12-09": {
-"n": 30,
-"diffusion": 27,
+"n": 48,
+"diffusion": 40,
 "first_seen": "2026-12-09T23:45:00Z",
 "titles": [
+"U . S . stocks volatile but end flat to slightly higher on FOMC interest rates move",
 "Live updates : Federal Reserve lifts key interest rate , signals more hikes despite Trump pressure | National & World",
-"Update : U . S . Fed hikes interest rate to tame persistent inflation",
-"US Fed raises interest rates by 25 bps to 4 - 4 . 25 per cent , says inflation remains elevated"
+"Update : U . S . Fed hikes interest rate to tame persistent inflation"
 ],
 "domains": [
 "1011now.com",
+"1360kktx.iheart.com",
+"590kqnt.iheart.com",
+"aol.com",
+"apr.org",
 "borsaitaliana.it",
 "bryantimes.com",
+"clevelandstar.com",
 "commercialobserver.com",
 "dailyadvance.com",
+"eldictamen.mx",
 "foxla.com",
 "gazetadopovo.com.br",
 "gundemkibris.com",
@@ -21,14 +27,8 @@
 "homenewshere.com",
 "investors.com",
 "kasu.org",
-"kfyr.iheart.com",
-"ktxs.com",
-"lopezdoriga.com",
-"myanmarnews.net",
-"nbclosangeles.com",
-"newsradiori.iheart.com",
-"newstalk1230.iheart.com",
-"newzealandstar.com"
+"kfab.iheart.com",
+"kfyr.iheart.com"
 ]
 }
 }
