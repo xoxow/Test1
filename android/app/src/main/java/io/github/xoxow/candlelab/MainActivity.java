@@ -152,8 +152,16 @@ public class MainActivity extends Activity {
     }
 
     @Override
+    protected void onPause() {
+        // 화면이 가려지면 페이지에 알려 실시간 연결(바이낸스)을 끊게 한다
+        web.onPause();
+        super.onPause();
+    }
+
+    @Override
     protected void onResume() {
         super.onResume();
+        web.onResume();
         // 앱을 며칠씩 켜 둔 채로 써도 데이터가 갱신되도록 돌아올 때마다 확인한다
         if (lastCheck > 0 && System.currentTimeMillis() - lastCheck > RECHECK_MS) check();
     }
