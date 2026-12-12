@@ -537,7 +537,12 @@ const charts = [];
 function theme() { const cs = getComputedStyle(document.body); const v = n => cs.getPropertyValue(n).trim(); return { bg: v('--bg'), ink: v('--ink'), mute: v('--mute'), line: v('--line'), acc: v('--acc'), up: v('--up'), dn: v('--dn') }; }
 function resolve(c) { const p = document.createElement('i'); p.style.color = c; document.body.append(p); const r = getComputedStyle(p).color; p.remove(); return r; }
 function T() { const t = theme(); for (const k in t) t[k] = resolve(t[k]); return t; }
-function chartOpts() { const t = T(); return { autoSize: true, layout: { background: { type: 'solid', color: t.bg }, textColor: t.mute, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 12 }, grid: { vertLines: { color: t.line }, horzLines: { color: t.line } }, rightPriceScale: { borderColor: t.line, minimumWidth: 84 }, timeScale: { borderColor: t.line, rightOffset: 6, minBarSpacing: 0.02 }, crosshair: { mode: 0, vertLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line }, horzLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line } }, localization: { dateFormat: 'yyyy-MM-dd' } }; }
+function chartOpts() { const t = T(); return { autoSize: true, layout: { background: { type: 'solid', color: t.bg }, textColor: t.mute, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 12 }, grid: { vertLines: { color: t.line }, horzLines: { color: t.line } }, rightPriceScale: { borderColor: t.line, minimumWidth: 84 }, timeScale: { borderColor: t.line, rightOffset: 6, minBarSpacing: 0.02 }, crosshair: { mode: 0, vertLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line }, horzLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line } }, localization: { dateFormat: 'yyyy-MM-dd' },
+  // 터치: 위아래로 끌면 화면 스크롤, 옆으로 끌면 차트 이동, 두 손가락으로 확대. 십자선은 길게 눌러서(다음 탭에 해제)
+  handleScroll: { mouseWheel: true, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: false },
+  handleScale: { mouseWheel: true, pinch: true, axisDoubleClickReset: true, axisPressedMouseMove: { time: true, price: !COARSE } },
+  kineticScroll: { touch: true, mouse: false }, trackingMode: { exitMode: 1 } }; }
+const COARSE = matchMedia('(pointer: coarse)').matches;   // 터치 기기에서는 가격축 끌기(세로 배율)를 끈다
 function newChart(el, extra = {}) { const c = LightweightCharts.createChart(el, { ...chartOpts(), ...extra }); charts.push(c); return c; }
 function retheme() { for (const c of charts) c.applyOptions(chartOpts()); renderChart(); if (state.tab === 'cmp') renderCmp(); if (lastBT) drawBT(lastBT); }
 new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -593,6 +598,7 @@ function initChart() {
   cV = newChart($('cVolEl'), { timeScale: { visible: false } });
   cL = newChart($('cLowEl'), { timeScale: { visible: true } });
   sync(cM, cV); sync(cM, cL);
+  window.__labCharts = { main: cM, vol: cV, low: cL };
   cM.subscribeClick(p => { if (p.time) showDayNews(Math.floor(p.time / 86400)); });
   for (const c of [cM, cV, cL]) c.subscribeCrosshairMove(p => { live.hover = !!(p && p.time); legend(p); });
   $('cSym').onchange = () => { state.sym = $('cSym').value; save(); live.obj = null; renderChart(true); startLive(); };
