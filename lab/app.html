@@ -10,7 +10,7 @@
    TYPE Inter throughout, tabular figures in tables
    LAYOUT laptop: 300px control column + chart area filling the screen; phone: tabs, controls, then chart stacked */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1013);--panel:light-dark(#f6f7f9,#16191e);--ink:light-dark(#111418,#e8eaed);--mute:light-dark(#5d6570,#9aa1ab);--line:light-dark(#e3e6ea,#262b32);--acc:light-dark(#2457ff,#6d8cff);--up:light-dark(#0b8f65,#2fc28e);--dn:light-dark(#d33a2c,#ff6b5e);--warn:light-dark(#9a6200,#f0b44a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#181A20;--panel:#1E2329;--ink:#EAECEF;--mute:#848E9C;--line:#2B3139;--acc:#F0B90B;--up:#0ECB81;--dn:#F6465D;--warn:#F7A600}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -24,14 +24,35 @@ button,select,input{font:inherit;color:inherit}
 .tabs button:hover{background:var(--panel)}
 .tabs button[aria-selected=true]{background:var(--ink);color:var(--bg)}
 .tabs .ts{display:none}
-.chead{flex:none;display:flex;flex-direction:column;gap:6px}
-.cpick{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
-.cpick select{font-weight:600}
-.quote{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px}
-.qpx{font-size:28px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
-.qch{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums}
-.qd{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
-.qline{font-size:12.5px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chead{flex:none;display:flex;flex-direction:column;gap:4px}
+.qtop{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:start}
+.qleft{display:flex;flex-direction:column;gap:2px;min-width:0}
+#qHead>select{align-self:flex-start;border:0;padding:0 18px 0 0;min-height:32px;font-size:17px;font-weight:700;background:transparent;width:auto;max-width:100%}
+.qpx{font-size:28px;font-weight:600;letter-spacing:-.01em;font-variant-numeric:tabular-nums;line-height:1.2}
+.qpx.pos{color:var(--up)}.qpx.neg{color:var(--dn)}
+.quote2{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.qch{font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
+.qd{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.qstats{display:grid;grid-template-columns:auto auto;gap:3px 10px;margin:4px 0 0;font-size:11.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.qstats dt{color:var(--mute)}.qstats dd{margin:0;text-align:right;color:var(--ink)}
+.qline{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tfbar,.indbar{flex:none;display:flex;align-items:center;gap:2px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+.tfbar button,.indbar button{flex:none;border:0;background:none;color:var(--mute);font-size:13px;font-weight:500;padding:0 9px;min-height:40px;cursor:pointer;border-bottom:2px solid transparent}
+.tfbar button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--acc)}
+.indbar button[aria-pressed=true]{color:var(--acc)}
+.tfbar button[hidden],.indbar button[hidden]{display:none}
+.tfbar .note{margin-left:auto;padding:0 6px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.indbar .sep{flex:none;width:1px;height:16px;background:var(--line);margin:0 4px}
+.indbar select{flex:none;width:auto;min-height:32px;padding:2px 8px;font-size:13px;margin-left:4px;border-color:var(--line);background:var(--bg);color:var(--mute)}
+.indbar select.on{color:var(--acc)}
+.chart.bn{border:0;border-radius:0}
+body[data-tab=chart] .view{gap:0}
+.chead{padding-bottom:8px}
+.chart.bn+.chart.bn{border-top:1px solid var(--line)}
+.ch-vol{flex:0 0 90px;min-height:90px}
+#pane-chart-gap{display:none}
+.legend span{white-space:nowrap}
+.row3e{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .cside{display:flex;flex-direction:column;gap:12px}
 .fold>summary{cursor:pointer;font-weight:600;padding:8px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px}
 .fold>summary::-webkit-details-marker{display:none}
@@ -49,7 +70,7 @@ select:focus,input:focus,button:focus-visible{outline:2px solid var(--acc);outli
 .row3{display:grid;grid-template-columns:1.3fr .7fr 1fr;gap:8px}
 .checks{display:flex;flex-wrap:wrap;gap:6px 14px}
 .checks label{display:flex;align-items:center;gap:6px;cursor:pointer}
-.btn{border:0;background:var(--acc);color:#fff;font-weight:600;padding:10px 14px;border-radius:8px;cursor:pointer;min-height:42px}
+.btn{border:0;background:var(--acc);color:#181A20;font-weight:600;padding:10px 14px;border-radius:8px;cursor:pointer;min-height:42px}
 .btn:hover{filter:brightness(1.08)}
 .ghost{border:1px solid var(--line);background:var(--bg);padding:6px 10px;border-radius:8px;cursor:pointer}
 h2{font-size:15px;margin:0;font-weight:600}
@@ -61,7 +82,7 @@ h3{font-size:13px;margin:0;color:var(--mute);font-weight:600}
 .ch-low{flex:0 0 150px;min-height:150px}
 .ch-eq{flex:1 1 0;min-height:260px}
 .ch-px{flex:0 0 220px;min-height:220px}
-.legend{position:absolute;left:10px;top:8px;z-index:3;font-size:13px;pointer-events:none;display:flex;flex-wrap:wrap;gap:2px 12px;padding-right:70px}
+.legend{position:absolute;left:8px;top:4px;z-index:3;font-size:11.5px;font-variant-numeric:tabular-nums;pointer-events:none;display:flex;flex-wrap:wrap;gap:2px 12px;padding-right:70px}
 .legend b{font-weight:600}
 .note.live::before{content:"● ";color:var(--up)}
 .note.delayed::before{content:"● ";color:var(--mute)}
@@ -109,9 +130,10 @@ aside{border-right:0;border-bottom:1px solid var(--line);padding:14px max(16px,e
 body[data-tab=chart] .view,body[data-tab=cmp] .view,body[data-tab=ev] .view{order:-1}
 body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{border-bottom:0;border-top:1px solid var(--line)}
 .daybox{order:-1}
+.ch-main{flex:none;height:clamp(256px,calc(100vh - 330px),520px);height:clamp(256px,calc(100svh - 330px),520px)}
+.ch-vol{flex:none;height:84px;min-height:84px}
+.ch-low{flex:none;height:120px;min-height:120px}
 .qpx{font-size:26px}
-.ch-main{flex:none;height:clamp(280px,calc(100vh - 300px),560px);height:clamp(280px,calc(100svh - 300px),560px)}
-.ch-low{flex:none;height:130px;min-height:130px}
 .ch-eq{flex:none;height:300px}
 }
 </style>
@@ -133,23 +155,19 @@ body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{bord
       <!-- 차트 -->
       <section data-pane="chart" class="pane">
         <div class="cside">
-          <details class="fold" id="cFold" open><summary>지표·이벤트 설정</summary><div class="foldin">
-          <div><h3>지표</h3><div class="checks" style="margin-top:6px">
-            <label><input type="checkbox" id="iS20" checked>이평 20</label>
-            <label><input type="checkbox" id="iS60" checked>이평 60</label>
-            <label><input type="checkbox" id="iS200">이평 200</label>
-            <label><input type="checkbox" id="iBB">볼린저</label>
-            <label><input type="checkbox" id="iVol" checked>거래량</label>
+          <details class="fold" id="cFold" open><summary>차트 설정</summary><div class="foldin">
+          <div><h3>이동평균 기간</h3><div class="row3e" style="margin-top:6px">
+            <label class="f">MA 1<input type="number" id="maP1" min="2" max="400" step="1" inputmode="numeric"></label>
+            <label class="f">MA 2<input type="number" id="maP2" min="2" max="400" step="1" inputmode="numeric"></label>
+            <label class="f">MA 3<input type="number" id="maP3" min="2" max="400" step="1" inputmode="numeric"></label>
           </div></div>
-          <label class="f">아래 창<select id="cLow"></select></label>
-          <p class="note" id="lowNote"></p>
-          <label class="f">차트 위 이벤트<select id="cEv">
+          <label class="f">차트 위 이벤트 종류<select id="cEv">
             <option value="t1">주요 예정 지표 (FOMC·고용·CPI)</option>
             <option value="pre">사전 점수 상위 (그때 알 수 있던 정보만)</option>
             <option value="post">사후 반응이 컸던 것 (|z| ≥ 2)</option>
-            <option value="off">표시 안 함</option>
           </select></label>
           <p class="note" id="evNote"></p>
+          <p class="note" id="lowNote"></p>
           </div></details>
           <div class="box daybox"><h2 id="dayTitle">그날의 뉴스</h2><p class="note" id="dayHint" style="margin-top:4px">차트에서 날짜를 누르면 그날 수집된 뉴스가 여기에 나옵니다.</p><ul class="news" id="dayNews"></ul></div>
         </div>
@@ -216,20 +234,29 @@ body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{bord
 
     <main class="view">
       <section data-pane="chart" class="pane" style="display:contents">
-        <div class="chead">
-          <div class="cpick">
-            <select id="cSym" aria-label="종목"></select>
-            <span id="cIvWrap" hidden><select id="cIv" aria-label="봉 (코인 실시간 · 그 외 최신 지연 시세)">
-              <option value="1d">일봉</option><option value="4h">4시간</option><option value="1h">1시간</option>
-              <option value="15m">15분</option><option value="5m">5분</option><option value="1m">1분</option>
-            </select></span>
+        <div class="chead" id="qHead">
+          <select id="cSym" aria-label="종목"></select>
+          <div class="qtop">
+            <div class="qleft">
+              <div class="qpx" id="qPx"></div>
+              <div class="quote2"><span class="qch" id="qCh"></span><span class="qd" id="qDate"></span></div>
+            </div>
+            <dl class="qstats" id="qStats"></dl>
           </div>
-          <div class="quote"><span class="qpx" id="qPx"></span><span class="qch" id="qCh"></span><span class="qd" id="qDate"></span></div>
           <div class="qline" id="qOhlc"></div>
-          <p class="note" id="liveNote" aria-live="polite"></p>
         </div>
-        <div class="chart ch-main"><div id="cMain" style="position:absolute;inset:0"></div></div>
-        <div class="chart ch-low"><div class="legend" id="lLeg"></div><div id="cLowEl" style="position:absolute;inset:0"></div></div>
+        <div class="tfbar" id="tfBar" role="group" aria-label="봉">
+          <button data-iv="1m">1분</button><button data-iv="5m">5분</button><button data-iv="15m">15분</button><button data-iv="1h">1시간</button><button data-iv="4h">4시간</button><button data-iv="1d">1일</button>
+          <span class="note" id="liveNote" aria-live="polite"></span>
+        </div>
+        <div class="chart bn ch-main"><div class="legend" id="maLeg"></div><div id="cMain" style="position:absolute;inset:0"></div></div>
+        <div class="chart bn ch-vol"><div class="legend" id="volLeg"></div><div id="cVolEl" style="position:absolute;inset:0"></div></div>
+        <div class="chart bn ch-low"><div class="legend" id="lLeg"></div><div id="cLowEl" style="position:absolute;inset:0"></div></div>
+        <div class="indbar" id="indBar" role="group" aria-label="지표">
+          <button data-main="ma">MA</button><button data-main="boll">BOLL</button><button data-main="ev">이벤트</button><span class="sep" aria-hidden="true"></span>
+          <button data-sub="MACD">MACD</button><button data-sub="RSI">RSI</button><button data-sub="KDJ">KDJ</button><button data-sub="WR">WR</button>
+          <select id="cMacro" aria-label="거시 지표"><option value="">거시 지표</option></select>
+        </div>
       </section>
       <section data-pane="cmp" class="pane" hidden style="display:contents">
         <p class="find" id="mFind"></p>
@@ -344,7 +371,7 @@ function macroAsOf(m, days) {
    분봉: 바이낸스에서 최근 1000개를 받아 그린 뒤 같은 방식으로 실시간 갱신한다.
    연결이 끊기면 처음부터 다시 받아(빠진 봉 메우기) 다시 연결한다. 화면이 가려지면 끊는다. */
 const BN_REST = ['https://data-api.binance.vision/api/v3/klines', 'https://api.binance.com/api/v3/klines'];
-const BN_WS = ['wss://data-stream.binance.vision/ws/', 'wss://stream.binance.com:9443/ws/'];
+const BN_WS = ['wss://data-stream.binance.vision/stream?streams=', 'wss://stream.binance.com:9443/stream?streams='];
 const TZ = -new Date().getTimezoneOffset() * 60;   // 분봉은 차트가 현지 시각으로 보이도록 옮긴다
 const fmtT = t => new Date(t * 1000).toISOString().slice(0, 16).replace('T', ' ');
 const live = { gen: 0, ws: null, obj: null, timer: null, retry: 0, hover: false, rerender: 0, t: null };
@@ -369,6 +396,12 @@ function putBar(s, ms, o, h, l, c, v, daily) {
   s.time.push(t); s.d.push(Math.floor(t / 86400)); s.o.push(o); s.h.push(h); s.l.push(l); s.c.push(c); s.v.push(v);
   return true;
 }
+// 24시간 통계(고가·저가·거래량·거래대금): 처음 한 번 REST로 받고, 이후는 웹소켓 @ticker로 갱신
+async function bnTicker(sym, gen) {
+  for (const u of BN_REST) {
+    try { const r = await fetch(u.replace('/klines', '/ticker/24hr') + '?symbol=' + sym); if (!r.ok) continue; const d = await r.json(); if (gen !== live.gen) return; live.stats = { sym, h: +d.highPrice, l: +d.lowPrice, v: +d.volume, q: +d.quoteVolume }; renderStats(); return; } catch (e) {}
+  }
+}
 function stopLive() {
   live.gen++; clearTimeout(live.timer);
   if (live.ws) { live.ws.onclose = null; live.ws.close(); live.ws = null; }
@@ -376,15 +409,14 @@ function stopLive() {
 function newIntra(base) { return { s: base.s, n: base.n, g: base.g, src: base.src, af: base.af, intraday: true, d: [], time: [], o: [], h: [], l: [], c: [], v: [] }; }
 function startLive() {
   stopLive();
-  const sym = state.sym, base = S[sym], crypto = base.src === 'binance', sel = $('cIv');
+  const sym = state.sym, base = S[sym], crypto = base.src === 'binance', sel = ivSel;
   if (!crypto && !window.CandleNative) {   // 앱 밖에서는 Yahoo·네이버를 읽을 수 없다(CORS)
-    $('cIvWrap').hidden = true; live.obj = null;
+    tfLimit('day'); live.obj = null;
     if (sel.value !== '1d') { sel.value = '1d'; renderChart(true); }
     setLive('코인 외 종목의 최신 시세는 안드로이드 앱에서만 받습니다. 여기서는 저장된 일봉을 보여 줍니다.', false, true);
     return;
   }
-  $('cIvWrap').hidden = false;
-  sel.querySelector('[value="4h"]').hidden = !crypto;   // Yahoo에는 4시간봉이 없다
+  tfLimit(crypto ? 'all' : 'no4h');   // Yahoo에는 4시간봉이 없다
   if (!crypto && sel.value === '4h') { sel.value = '1d'; live.obj = null; }
   const iv = sel.value, daily = iv === '1d', gen = live.gen;
   if (!crypto) return delayedLoop(gen, base, iv, daily);
@@ -409,12 +441,15 @@ function startLive() {
     if (gen !== live.gen) return;
     live.obj = daily ? null : s;
     renderChart(!daily);
-    const ws = new WebSocket(BN_WS[live.retry % BN_WS.length] + sym.toLowerCase() + '@kline_' + iv);
+    bnTicker(sym, gen);
+    const ws = new WebSocket(BN_WS[live.retry % BN_WS.length] + sym.toLowerCase() + '@kline_' + iv + '/' + sym.toLowerCase() + '@ticker');
     live.ws = ws;
     ws.onopen = () => { live.retry = 0; setLive('실시간 · 바이낸스 · 연결됨'); };
     ws.onmessage = ev => {
       if (gen !== live.gen) return;
-      const k = JSON.parse(ev.data).k; if (!k) return;
+      const msg = JSON.parse(ev.data), dt = msg.data || msg;
+      if (dt.e === '24hrTicker') { live.stats = { sym, h: +dt.h, l: +dt.l, v: +dt.v, q: +dt.q }; renderStats(); return; }
+      const k = dt.k; if (!k) return;
       const added = putBar(s, k.t, +k.o, +k.h, +k.l, +k.c, +k.v, daily);
       // 새 봉이 생기거나 30초가 지나면 지표까지 다시 그리고, 그 사이에는 마지막 봉만 움직인다
       if (added || Date.now() - live.rerender > 30000) { live.rerender = Date.now(); renderChart(false); }
@@ -488,7 +523,7 @@ function delayedLoop(gen, base, iv, daily) {
       setLive(`지연 시세 · ${from} · ${mt ? '시세 시각 ' + hm(mt) : '마지막 봉 ' + (daily ? fmtD(lastT / 86400) : fmtT(lastT))} · 1분마다 확인`, false, true);
     } catch (e) {
       if (gen !== live.gen) return;
-      if (first && !daily) { $('cIv').value = '1d'; live.obj = null; renderChart(true); startLive(); return; }
+      if (first && !daily) { ivSel.value = '1d'; live.obj = null; renderChart(true); startLive(); return; }
       setLive(`최신 시세를 받지 못했습니다 (${e.message || e}). 저장된 일봉을 보여 줍니다.`, true);
     }
     if (gen === live.gen) live.timer = setTimeout(() => { if (gen === live.gen && !document.hidden) step(false); }, 60000);
@@ -502,7 +537,7 @@ const charts = [];
 function theme() { const cs = getComputedStyle(document.body); const v = n => cs.getPropertyValue(n).trim(); return { bg: v('--bg'), ink: v('--ink'), mute: v('--mute'), line: v('--line'), acc: v('--acc'), up: v('--up'), dn: v('--dn') }; }
 function resolve(c) { const p = document.createElement('i'); p.style.color = c; document.body.append(p); const r = getComputedStyle(p).color; p.remove(); return r; }
 function T() { const t = theme(); for (const k in t) t[k] = resolve(t[k]); return t; }
-function chartOpts() { const t = T(); return { autoSize: true, layout: { background: { type: 'solid', color: t.bg }, textColor: t.mute, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 12 }, grid: { vertLines: { color: 'transparent' }, horzLines: { color: t.line } }, rightPriceScale: { borderColor: t.line, minimumWidth: 84 }, timeScale: { borderColor: t.line, rightOffset: 4, minBarSpacing: 0.02 }, crosshair: { mode: 0 }, localization: { dateFormat: 'yyyy-MM-dd' } }; }
+function chartOpts() { const t = T(); return { autoSize: true, layout: { background: { type: 'solid', color: t.bg }, textColor: t.mute, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 12 }, grid: { vertLines: { color: t.line }, horzLines: { color: t.line } }, rightPriceScale: { borderColor: t.line, minimumWidth: 84 }, timeScale: { borderColor: t.line, rightOffset: 6, minBarSpacing: 0.02 }, crosshair: { mode: 0, vertLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line }, horzLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line } }, localization: { dateFormat: 'yyyy-MM-dd' } }; }
 function newChart(el, extra = {}) { const c = LightweightCharts.createChart(el, { ...chartOpts(), ...extra }); charts.push(c); return c; }
 function retheme() { for (const c of charts) c.applyOptions(chartOpts()); renderChart(); if (state.tab === 'cmp') renderCmp(); if (lastBT) drawBT(lastBT); }
 new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -514,7 +549,8 @@ const pts = (time, arr) => time.map((t, i) => arr[i] == null ? { time: t } : { t
 let prefs = {}; try { prefs = JSON.parse(localStorage.getItem('lab.prefs') || '{}'); } catch (e) {}
 const state = { tab: 'chart', sym: prefs.sym && S[prefs.sym] ? prefs.sym : 'BTCUSDT', cmp: (prefs.cmp || ['^GSPC', '^NDX', 'BTCUSDT', '^KS11']).filter(x => S[x]) };
 if (!S[state.sym]) state.sym = L.symbols[0].s;
-const save = () => { try { localStorage.setItem('lab.prefs', JSON.stringify({ sym: state.sym, cmp: state.cmp })); } catch (e) {} };
+const save = () => { prefs.sym = state.sym; prefs.cmp = state.cmp; try { localStorage.setItem('lab.prefs', JSON.stringify(prefs)); } catch (e) {} };
+const savePref = (k, v) => { prefs[k] = v; save(); };
 
 /* 휴대폰에서는 지표·이벤트 설정을 접어 두고, 넓은 화면에서는 늘 펼친다 */
 const mqPhone = matchMedia('(max-width:820px)');
@@ -533,68 +569,120 @@ function showTab(tab) {
 }
 document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
 
-/* ---------- 1. 차트 ---------- */
-let cM, cL, ser = {};
+/* ---------- 1. 차트 (바이낸스식: 봉 막대 · 메인/거래량/지표 3단 · 지표 막대) ---------- */
+let cM, cV, cL, ser = {}, IND = {};
+const MAC = ['#F0B90B', '#EB40B5', '#B385F8'];          // 이동평균 1·2·3번 색
+const ivSel = { _v: '1d', get value() { return this._v; }, set value(v) { this._v = v; tfSync(); } };
+const tfBtns = () => [...document.querySelectorAll('#tfBar [data-iv]')];
+function tfSync() { for (const b of tfBtns()) b.setAttribute('aria-pressed', b.dataset.iv === ivSel._v); }
+// mode: all(코인) · no4h(앱 안 코인 외) · day(앱 밖 코인 외: 1일만)
+function tfLimit(mode) { for (const b of tfBtns()) b.hidden = mode === 'day' ? b.dataset.iv !== '1d' : (mode === 'no4h' && b.dataset.iv === '4h'); }
+const maPer = () => [1, 2, 3].map(k => { const v = Math.round(+prefs['ma' + k]); return v >= 2 && v <= 400 ? v : [7, 25, 99][k - 1]; });
+const subNow = () => prefs.sub || 'MACD';
+const onMain = k => k === 'ma' ? prefs.ma !== false : k === 'boll' ? !!prefs.boll : prefs.evOn !== false;
+function indSync() {
+  for (const b of document.querySelectorAll('#indBar [data-main]')) b.setAttribute('aria-pressed', onMain(b.dataset.main));
+  for (const b of document.querySelectorAll('#indBar [data-sub]')) b.setAttribute('aria-pressed', subNow() === b.dataset.sub);
+  const m = $('cMacro'); m.value = subNow().startsWith('M:') ? subNow().slice(2) : ''; m.classList.toggle('on', !!m.value);
+}
 function initChart() {
   fillSymSelect($('cSym'), state.sym);
-  const low = $('cLow'); low.append(mk('option', { value: 'rsi', text: 'RSI (14)' }));
-  if (L.macro.length) { const og = mk('optgroup', { label: '거시 지표 (그날 알 수 있던 값)' }); for (const m of L.macro) og.append(mk('option', { value: m.id, text: m.n })); low.append(og); }
-  cM = newChart($('cMain')); cL = newChart($('cLowEl'), { timeScale: { visible: true } });
-  sync(cM, cL);
+  for (const m of L.macro) $('cMacro').append(mk('option', { value: m.id, text: m.n }));
+  maPer().forEach((v, k) => $('maP' + (k + 1)).value = v);
+  cM = newChart($('cMain'), { timeScale: { visible: false } });
+  cV = newChart($('cVolEl'), { timeScale: { visible: false } });
+  cL = newChart($('cLowEl'), { timeScale: { visible: true } });
+  sync(cM, cV); sync(cM, cL);
   cM.subscribeClick(p => { if (p.time) showDayNews(Math.floor(p.time / 86400)); });
-  cM.subscribeCrosshairMove(p => { live.hover = !!(p && p.time); legend(p); });
+  for (const c of [cM, cV, cL]) c.subscribeCrosshairMove(p => { live.hover = !!(p && p.time); legend(p); });
   $('cSym').onchange = () => { state.sym = $('cSym').value; save(); live.obj = null; renderChart(true); startLive(); };
-  $('cIv').onchange = () => { live.obj = null; renderChart(true); startLive(); };
-  ['iS20', 'iS60', 'iS200', 'iBB', 'iVol'].forEach(id => $(id).onchange = () => renderChart());
-  low.onchange = () => renderChart();
-  if (prefs.ev) $('cEv').value = prefs.ev;
-  $('cEv').onchange = () => { prefs.ev = $('cEv').value; try { localStorage.setItem('lab.prefs', JSON.stringify({ ...JSON.parse(localStorage.getItem('lab.prefs') || '{}'), ev: prefs.ev })); } catch (e) {} renderChart(); };
+  for (const b of tfBtns()) b.onclick = () => { if (ivSel.value === b.dataset.iv) return; ivSel.value = b.dataset.iv; live.obj = null; renderChart(true); startLive(); };
+  for (const b of document.querySelectorAll('#indBar [data-main]')) b.onclick = () => { const k = b.dataset.main; savePref(k === 'ev' ? 'evOn' : k, !onMain(k)); indSync(); renderChart(); };
+  for (const b of document.querySelectorAll('#indBar [data-sub]')) b.onclick = () => { savePref('sub', b.dataset.sub); indSync(); renderChart(); };
+  $('cMacro').onchange = () => { savePref('sub', $('cMacro').value ? 'M:' + $('cMacro').value : 'MACD'); indSync(); renderChart(); };
+  [1, 2, 3].forEach(k => $('maP' + k).onchange = () => { const v = Math.round(+$('maP' + k).value); if (v >= 2 && v <= 400) savePref('ma' + k, v); $('maP' + k).value = maPer()[k - 1]; renderChart(); });
+  if (prefs.ev && prefs.ev !== 'off') $('cEv').value = prefs.ev;
+  $('cEv').onchange = () => { savePref('ev', $('cEv').value); renderChart(); };
+  tfSync(); indSync();
   renderChart(true);
   startLive();
 }
 function clearSeries(chart, keep) { for (const k in ser) if (ser[k].c === chart && !(keep || []).includes(k)) { chart.removeSeries(ser[k].s); delete ser[k]; } }
 function add(key, chart, kind, opts, data) { const s = chart['add' + kind + 'Series'](opts); s.setData(data); ser[key] = { s, c: chart }; return s; }
+// 보조 지표
+const emaN = (a, n) => { const o = Array(a.length).fill(null), k = 2 / (n + 1); let e = null, sum = 0, c = 0; for (let i = 0; i < a.length; i++) { const x = a[i]; if (x == null) continue; if (e == null) { sum += x; if (++c === n) o[i] = e = sum / n; } else o[i] = e = x * k + e * (1 - k); } return o; };
+function macdOf(c) { const f = emaN(c, 12), sl = emaN(c, 26), dif = c.map((_, i) => f[i] != null && sl[i] != null ? f[i] - sl[i] : null), dea = emaN(dif, 9); return { dif, dea, hist: dif.map((d, i) => d != null && dea[i] != null ? d - dea[i] : null) }; }
+function hhllv(s, n, i) { let hi = -Infinity, lo = Infinity; for (let j = Math.max(0, i - n + 1); j <= i; j++) { if (s.h[j] > hi) hi = s.h[j]; if (s.l[j] < lo) lo = s.l[j]; } return [hi, lo]; }
+function kdjOf(s) { const K = [], D = [], J = []; let k = 50, d = 50; for (let i = 0; i < s.c.length; i++) { if (i < 8) { K.push(null); D.push(null); J.push(null); continue; } const [hi, lo] = hhllv(s, 9, i), rsv = hi > lo ? (s.c[i] - lo) / (hi - lo) * 100 : 50; k = 2 / 3 * k + rsv / 3; d = 2 / 3 * d + k / 3; K.push(k); D.push(d); J.push(3 * k - 2 * d); } return { K, D, J }; }
+function wrOf(s, n = 14) { return s.c.map((c, i) => { if (i < n - 1) return null; const [hi, lo] = hhllv(s, n, i); return hi > lo ? (hi - c) / (hi - lo) * 100 : 50; }); }
+const fmtV = x => x == null || !isFinite(x) ? '–' : x >= 1e9 ? (x / 1e9).toFixed(2) + 'B' : x >= 1e6 ? (x / 1e6).toFixed(2) + 'M' : x >= 1e3 ? (x / 1e3).toFixed(2) + 'K' : x.toFixed(2);
 function renderChart(fit) {
   if (!cM) return; const s = cur(), t = T(); live.t = t;
-  for (const c of [cM, cL]) c.applyOptions({ timeScale: { timeVisible: !!s.intraday, secondsVisible: false } });
-  clearSeries(cM); clearSeries(cL);
-  const candles = s.time.map((tm, i) => ({ time: tm, open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] }));
+  for (const c of [cM, cV, cL]) c.applyOptions({ timeScale: { timeVisible: !!s.intraday, secondsVisible: false } });
+  clearSeries(cM); clearSeries(cV); clearSeries(cL); IND = {};
   const prec = precOf(s); window.__pxPrecision = prec;
-  add('px', cM, 'Candlestick', { upColor: t.up, downColor: t.dn, borderVisible: false, wickUpColor: t.up, wickDownColor: t.dn, priceLineVisible: false, priceFormat: { type: 'price', precision: prec, minMove: 10 ** -prec } }, candles);
-  if ($('iVol').checked && s.v.some(x => x > 0)) { add('vol', cM, 'Histogram', { priceScaleId: 'vol', priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false }, s.time.map((tm, i) => volBar(s, i, t))); cM.priceScale('vol').applyOptions({ scaleMargins: { top: .8, bottom: 0 } }); }
-  const line = (k, arr, color, w = 1.5) => add(k, cM, 'Line', { color, lineWidth: w, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false }, pts(s.time, arr));
-  if ($('iS20').checked) line('s20', sma(s.c, 20), '#e0a100');
-  if ($('iS60').checked) line('s60', sma(s.c, 60), t.acc);
-  if ($('iS200').checked) line('s200', sma(s.c, 200), '#9b4dd6');
-  if ($('iBB').checked) { const m = sma(s.c, 20), d = sd(s.c, 20); line('bu', m.map((x, i) => x == null ? null : x + 2 * d[i]), t.mute, 1); line('bl', m.map((x, i) => x == null ? null : x - 2 * d[i]), t.mute, 1); }
-  const lowK = $('cLow').value;
-  if (lowK === 'rsi') {
-    const r = add('low', cL, 'Line', { color: t.acc, lineWidth: 1.5, priceLineVisible: false }, pts(s.time, rsi(s.c)));
-    r.createPriceLine({ price: 70, color: t.dn, lineStyle: 2, lineWidth: 1, axisLabelVisible: false }); r.createPriceLine({ price: 30, color: t.up, lineStyle: 2, lineWidth: 1, axisLabelVisible: false });
-    $('lLeg').textContent = 'RSI 14 · 70 위 과열, 30 아래 침체'; $('lowNote').textContent = '';
+  add('px', cM, 'Candlestick', { upColor: t.up, downColor: t.dn, borderVisible: false, wickUpColor: t.up, wickDownColor: t.dn, priceLineVisible: true, priceLineStyle: 2, priceLineWidth: 1, priceFormat: { type: 'price', precision: prec, minMove: 10 ** -prec } },
+    s.time.map((tm, i) => ({ time: tm, open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] })));
+  const line = (k, chart, arr, color, w = 1) => add(k, chart, 'Line', { color, lineWidth: w, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false }, pts(s.time, arr));
+  if (onMain('ma')) { IND.ma = maPer().map((n, k) => { const a = sma(s.c, n); line('ma' + k, cM, a, MAC[k]); return [n, a]; }); }
+  if (onMain('boll')) { const m = sma(s.c, 20), d = sd(s.c, 20), up = m.map((x, i) => x == null ? null : x + 2 * d[i]), dn = m.map((x, i) => x == null ? null : x - 2 * d[i]); line('bm', cM, m, MAC[0]); line('bu', cM, up, MAC[1]); line('bl', cM, dn, MAC[2]); IND.boll = [m, up, dn]; }
+  // 거래량 창
+  if (s.v.some(x => x > 0)) { add('vol', cV, 'Histogram', { priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false }, s.time.map((tm, i) => volBar(s, i, t))); IND.vol = [sma(s.v, 5), sma(s.v, 10)]; line('v5', cV, IND.vol[0], MAC[0]); line('v10', cV, IND.vol[1], MAC[1]); }
+  // 지표 창
+  const sub = subNow(); $('lowNote').textContent = '';
+  if (sub.startsWith('M:') && M[sub.slice(2)]) {
+    const m = M[sub.slice(2)], a = macroAsOf(m, s.d);
+    add('low', cL, 'Line', { color: MAC[0], lineWidth: 1.5, priceLineVisible: false, lineType: 1 }, pts(s.time, a.vals)); IND.low = { kind: 'M', m, a: a.vals };
+    $('lowNote').textContent = `${m.n}: 각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
+  } else if (sub === 'RSI') {
+    const r = [6, 12, 24].map(n => rsi(s.c, n)); r.forEach((a, k) => line('r' + k, cL, a, MAC[k])); IND.low = { kind: 'RSI', r };
+  } else if (sub === 'KDJ') {
+    const q = kdjOf(s); line('k', cL, q.K, MAC[0]); line('d', cL, q.D, MAC[1]); line('j', cL, q.J, MAC[2]); IND.low = { kind: 'KDJ', q };
+  } else if (sub === 'WR') {
+    const w = wrOf(s); line('wr', cL, w, MAC[0]); IND.low = { kind: 'WR', w };
   } else {
-    const m = M[lowK], a = macroAsOf(m, s.d);
-    add('low', cL, 'Line', { color: '#e0663a', lineWidth: 1.5, priceLineVisible: false, lineType: 1 }, pts(s.time, a.vals));
-    $('lLeg').textContent = `${m.n} · ${m.id}`;
-    $('lowNote').textContent = `각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
+    const q = macdOf(s.c);
+    add('mh', cL, 'Histogram', { priceLineVisible: false, lastValueVisible: false }, s.time.map((tm, i) => q.hist[i] == null ? { time: tm } : { time: tm, value: q.hist[i], color: q.hist[i] >= 0 ? t.up : t.dn }));
+    line('dif', cL, q.dif, MAC[0]); line('dea', cL, q.dea, MAC[1]); IND.low = { kind: 'MACD', q };
   }
   if (s.intraday) { ser.px.s.setMarkers([]); $('evNote').textContent = '이벤트 표시는 일봉에서만 합니다.'; }
+  else if (!onMain('ev')) { ser.px.s.setMarkers([]); $('evNote').textContent = '이벤트 표시가 꺼져 있습니다. 아래 지표 막대의 "이벤트"로 켭니다.'; }
   else ser.px.s.setMarkers(evMarkers(s, t));
-  if (fit) { const n = s.time.length; cM.timeScale().setVisibleLogicalRange({ from: n - 260, to: n + 4 }); }
-  legend({});
+  if (fit) { const n = s.time.length; cM.timeScale().setVisibleLogicalRange({ from: n - 120, to: n + 4 }); }
+  legend({}); renderStats();
 }
 // 가격 자릿수: 종목 가격대에 맞춘다 (머리 가격과 가격축이 같은 자릿수)
 const precOf = s => { const c = Math.abs(s.c[s.c.length - 1]); return c >= 10000 ? 0 : c >= 10 ? 2 : c >= 0.01 ? 4 : 6; };
 const NF = {};
 const fmtP = p => { const nf = NF[p] || (NF[p] = new Intl.NumberFormat('en-US', { minimumFractionDigits: p, maximumFractionDigits: p })); return x => x == null || !isFinite(x) ? '–' : nf.format(x); };
+const legItems = items => items.map(([k, v, c]) => mk('span', c ? { style: `color:${c}` } : {}, [document.createTextNode(`${k}: ${v}`)]));
 function legend(p) {
   const s = cur(); let i = s.time.length - 1;
   if (p && p.time) { const k = s.time.indexOf(p.time); if (k >= 0) i = k; }
   const f = fmtP(precOf(s)), d = i > 0 ? s.c[i] - s.c[i - 1] : 0, ch = i > 0 ? s.c[i] / s.c[i - 1] - 1 : 0;
-  $('qPx').textContent = f(s.c[i]);
-  const q = $('qCh'); q.textContent = (i > 0 ? (d >= 0 ? '+' : '') + f(d) + ' ' : '') + '(' + pct(ch, 2) + ')'; q.className = 'qch ' + cls(ch);
+  const px = $('qPx'); px.textContent = f(s.c[i]); px.className = 'qpx ' + cls(ch);
+  const q = $('qCh'); q.textContent = (i > 0 ? (d >= 0 ? '+' : '') + f(d) + ' ' : '') + pct(ch, 2); q.className = 'qch ' + cls(ch);
   $('qDate').textContent = s.intraday ? fmtT(s.time[i]) : fmtD(s.d[i]);
   $('qOhlc').textContent = `시 ${f(s.o[i])} · 고 ${f(s.h[i])} · 저 ${f(s.l[i])} · 종 ${f(s.c[i])}`;
+  const g = x => f(x);
+  $('maLeg').replaceChildren(...legItems([...(IND.ma || []).map(([n, a], k) => [`MA(${n})`, g(a[i]), MAC[k]]),
+    ...(IND.boll ? [['BOLL(20,2) MB', g(IND.boll[0][i]), MAC[0]], ['UP', g(IND.boll[1][i]), MAC[1]], ['DN', g(IND.boll[2][i]), MAC[2]]] : [])]));
+  $('volLeg').replaceChildren(...legItems(IND.vol ? [['VOL', fmtV(s.v[i])], ['MA(5)', fmtV(IND.vol[0][i]), MAC[0]], ['MA(10)', fmtV(IND.vol[1][i]), MAC[1]]] : [['VOL', '거래량 없음']]));
+  const lo = IND.low || {}, n2 = x => x == null ? '–' : x.toFixed(2);
+  const items = lo.kind === 'MACD' ? [['MACD(12,26,9) DIF', g(lo.q.dif[i]), MAC[0]], ['DEA', g(lo.q.dea[i]), MAC[1]], ['MACD', g(lo.q.hist[i])]]
+    : lo.kind === 'RSI' ? lo.r.map((a, k) => [`RSI(${[6, 12, 24][k]})`, n2(a[i]), MAC[k]])
+    : lo.kind === 'KDJ' ? [['KDJ(9,3,3) K', n2(lo.q.K[i]), MAC[0]], ['D', n2(lo.q.D[i]), MAC[1]], ['J', n2(lo.q.J[i]), MAC[2]]]
+    : lo.kind === 'WR' ? [['WR(14)', n2(lo.w[i]), MAC[0]]]
+    : lo.kind === 'M' ? [[`${lo.m.n} · ${lo.m.id}`, lo.a[i] == null ? '–' : (+lo.a[i]).toLocaleString('en-US', { maximumFractionDigits: 3 }), MAC[0]]] : [];
+  $('lLeg').replaceChildren(...legItems(items));
+}
+// 머리 오른쪽 통계: 코인은 바이낸스 24시간 통계, 그 외는 마지막 봉
+function renderStats() {
+  const s = cur(), f = fmtP(precOf(s)), i = s.time.length - 1, st = live.stats, base = s.s.replace(/USDT$/, '');
+  const rows = s.src === 'binance'
+    ? [['24h 고가', st && st.sym === s.s ? f(st.h) : '–'], ['24h 저가', st && st.sym === s.s ? f(st.l) : '–'], [`24h 거래량(${base})`, st && st.sym === s.s ? fmtV(st.v) : '–'], ['24h 거래대금(USDT)', st && st.sym === s.s ? fmtV(st.q) : '–']]
+    : [['고가', f(s.h[i])], ['저가', f(s.l[i])], ['거래량', fmtV(s.v[i])]];
+  $('qStats').replaceChildren(...rows.flatMap(([k, v]) => [mk('dt', { text: k }), mk('dd', { text: v })]));
 }
 function newsOn(day) { const key = fmtD(day).replaceAll('-', ''); return L.news.filter(n => n[0].startsWith(key)); }
 function newsItem(n) {
@@ -640,7 +728,7 @@ function evMarkers(s, t) {
   const byDay = new Map();
   for (const p of pick) { const d = snapDay(s, p[0]); if (d == null) continue; const cur = byDay.get(d); const key = mode === 'post' ? Math.abs(p[6]) : (p[2] || 0); if (!cur || key > cur.k) byDay.set(d, { p, k: key, n: (cur ? cur.n : 0) + 1 }); else cur.n++; }
   const out = [...byDay.entries()].sort((a, b) => a[0] - b[0]).map(([d, o]) => { const e = EVE[o.p[1]], big = o.p[6] != null && Math.abs(o.p[6]) >= 2;
-    return { time: d * 86400, position: 'aboveBar', shape: e[0] === 'scheduled' ? 'circle' : 'square', color: big ? warn : t.acc, text: evShort(e) + (o.n > 1 ? ` +${o.n - 1}` : ''), size: 0.6 }; });
+    return { time: d * 86400, position: 'aboveBar', shape: e[0] === 'scheduled' ? 'circle' : 'square', color: big ? warn : '#5EA3F7', text: evShort(e) + (o.n > 1 ? ` +${o.n - 1}` : ''), size: 0.6 }; });
   $('evNote').textContent = `${out.length}일 표시. 주황 = 그날 1일 반응 |z| ≥ 2. 날짜를 누르면 점수가 나옵니다.` + (mode === 'pre' ? ' 사전 점수는 학습 전 손 설정 가중치(B2)입니다.' : '');
   return out;
 }

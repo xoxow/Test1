@@ -1,6 +1,7 @@
 <resources>
-    <color name="page_bg">#0E1013</color>
-    <color name="ink">#E8EAED</color>
+    <!-- 화면이 늘 어두운 테마라 시스템 설정과 상관없이 어둡게 둔다 -->
+    <color name="page_bg">#181A20</color>
+    <color name="ink">#EAECEF</color>
     <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/page_bg</item>
         <item name="android:statusBarColor">@color/page_bg</item>
