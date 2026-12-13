@@ -46,6 +46,8 @@ button,select,input{font:inherit;color:inherit}
 .indbar select{flex:none;width:auto;min-height:32px;padding:2px 8px;font-size:13px;margin-left:4px;border-color:var(--line);background:var(--bg);color:var(--mute)}
 .indbar select.on{color:var(--acc)}
 .chart.bn{border:0;border-radius:0}
+/* 차트 표의 셋째 칸 = 오른쪽 가격축. 여기서는 손가락 끌기를 차트가 받아 세로 배율을 바꾼다 */
+.tv-lightweight-charts td:nth-child(3){touch-action:none}
 body[data-tab=chart] .view{gap:0}
 .chead{padding-bottom:8px}
 .chart.bn+.chart.bn{border-top:1px solid var(--line)}
@@ -538,11 +540,11 @@ function theme() { const cs = getComputedStyle(document.body); const v = n => cs
 function resolve(c) { const p = document.createElement('i'); p.style.color = c; document.body.append(p); const r = getComputedStyle(p).color; p.remove(); return r; }
 function T() { const t = theme(); for (const k in t) t[k] = resolve(t[k]); return t; }
 function chartOpts() { const t = T(); return { autoSize: true, layout: { background: { type: 'solid', color: t.bg }, textColor: t.mute, fontFamily: 'Inter, system-ui, sans-serif', fontSize: 12 }, grid: { vertLines: { color: t.line }, horzLines: { color: t.line } }, rightPriceScale: { borderColor: t.line, minimumWidth: 84 }, timeScale: { borderColor: t.line, rightOffset: 6, minBarSpacing: 0.02 }, crosshair: { mode: 0, vertLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line }, horzLine: { color: t.mute, style: 2, width: 1, labelBackgroundColor: t.line } }, localization: { dateFormat: 'yyyy-MM-dd' },
-  // 터치: 위아래로 끌면 화면 스크롤, 옆으로 끌면 차트 이동, 두 손가락으로 확대. 십자선은 길게 눌러서(다음 탭에 해제)
+  // 터치: 차트 영역은 위아래로 끌면 화면 스크롤, 옆으로 끌면 차트 이동, 두 손가락으로 확대. 십자선은 길게 눌러서(다음 탭에 해제)
+  // 오른쪽 가격축을 위아래로 끌면 세로 확대·축소(CSS로 그 칸만 브라우저 스크롤을 막는다). 가격축 두 번 누르면 자동 배율로 복귀
   handleScroll: { mouseWheel: true, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: false },
-  handleScale: { mouseWheel: true, pinch: true, axisDoubleClickReset: true, axisPressedMouseMove: { time: true, price: !COARSE } },
+  handleScale: { mouseWheel: true, pinch: true, axisDoubleClickReset: true, axisPressedMouseMove: { time: true, price: true } },
   kineticScroll: { touch: true, mouse: false }, trackingMode: { exitMode: 1 } }; }
-const COARSE = matchMedia('(pointer: coarse)').matches;   // 터치 기기에서는 가격축 끌기(세로 배율)를 끈다
 function newChart(el, extra = {}) { const c = LightweightCharts.createChart(el, { ...chartOpts(), ...extra }); charts.push(c); return c; }
 function retheme() { for (const c of charts) c.applyOptions(chartOpts()); renderChart(); if (state.tab === 'cmp') renderCmp(); if (lastBT) drawBT(lastBT); }
 new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -599,6 +601,13 @@ function initChart() {
   cL = newChart($('cLowEl'), { timeScale: { visible: true } });
   sync(cM, cV); sync(cM, cL);
   window.__labCharts = { main: cM, vol: cV, low: cL };
+  // 가격축 칸에 손가락이 닿아 있는 동안만 세로 끌기를 차트가 받게 한다(라이브러리는 이 값이 꺼져 있으면 가격축 세로 끌기도 화면 스크롤로 넘긴다)
+  for (const [c, id] of [[cM, 'cMain'], [cV, 'cVolEl'], [cL, 'cLowEl']]) {
+    const el = document.getElementById(id), off = () => c.applyOptions({ handleScroll: { vertTouchDrag: false } });
+    el.addEventListener('touchstart', e => { if (e.touches.length === 1 && e.target.closest('td:nth-child(3)')) c.applyOptions({ handleScroll: { vertTouchDrag: true } }); }, { capture: true, passive: true });
+    el.addEventListener('touchend', off, { passive: true }); el.addEventListener('touchcancel', off, { passive: true });
+  }
+  window.__labSeriesOf = k => ({ main: ser.px, vol: ser.vol, low: Object.values(ser).find(x => x.c === cL) })[k].s;   // 시험용
   cM.subscribeClick(p => { if (p.time) showDayNews(Math.floor(p.time / 86400)); });
   for (const c of [cM, cV, cL]) c.subscribeCrosshairMove(p => { live.hover = !!(p && p.time); legend(p); });
   $('cSym').onchange = () => { state.sym = $('cSym').value; save(); live.obj = null; renderChart(true); startLive(); };
@@ -626,6 +635,7 @@ function renderChart(fit) {
   if (!cM) return; const s = cur(), t = T(); live.t = t;
   for (const c of [cM, cV, cL]) c.applyOptions({ timeScale: { timeVisible: !!s.intraday, secondsVisible: false } });
   clearSeries(cM); clearSeries(cV); clearSeries(cL); IND = {};
+  for (const c of [cM, cV, cL]) c.priceScale('right').applyOptions({ autoScale: true });   // 가격축을 끌어 바꾼 배율은 다시 그릴 때 풀린다
   const prec = precOf(s); window.__pxPrecision = prec;
   add('px', cM, 'Candlestick', { upColor: t.up, downColor: t.dn, borderVisible: false, wickUpColor: t.up, wickDownColor: t.dn, priceLineVisible: true, priceLineStyle: 2, priceLineWidth: 1, priceFormat: { type: 'price', precision: prec, minMove: 10 ** -prec } },
     s.time.map((tm, i) => ({ time: tm, open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] })));
