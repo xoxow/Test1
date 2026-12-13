@@ -81,7 +81,16 @@ h3{font-size:13px;margin:0;color:var(--mute);font-weight:600}
 .warn{color:var(--warn)}
 .chart{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .ch-main{flex:1 1 0;min-height:300px}
-.ch-low{flex:0 0 150px;min-height:150px}
+.ch-low{flex:0 0 140px;min-height:140px}
+.ch-low[hidden]{display:none}
+/* 십자선 정보 창: 십자선 봉의 시고저종·등락·진폭·변동성. 손가락 반대쪽 위에 뜬다 */
+.xtip{position:absolute;top:44px;z-index:4;pointer-events:none;background:color-mix(in srgb,var(--panel) 92%,transparent);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:11.5px;line-height:1.55;font-variant-numeric:tabular-nums;display:grid;grid-template-columns:auto auto;gap:0 12px;min-width:150px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.xtip[hidden]{display:none}
+/* 봉마감 카운트다운: 가격축의 현재가 표시 바로 아래 */
+.cdown{position:absolute;z-index:3;padding:0 6px;border-radius:2px;pointer-events:none;color:#fff;font-size:11px;line-height:16px;text-align:center;font-variant-numeric:tabular-nums}
+.cdown[hidden]{display:none}
+.xtip dt{color:var(--mute)}.xtip dd{margin:0;text-align:right}
+.xtip .hd{grid-column:1/-1;color:var(--mute);margin-bottom:2px}
 .ch-eq{flex:1 1 0;min-height:260px}
 .ch-px{flex:0 0 220px;min-height:220px}
 .legend{position:absolute;left:8px;top:4px;z-index:3;font-size:11.5px;font-variant-numeric:tabular-nums;pointer-events:none;display:flex;flex-wrap:wrap;gap:2px 12px;padding-right:70px}
@@ -251,13 +260,12 @@ body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{bord
           <button data-iv="1m">1분</button><button data-iv="5m">5분</button><button data-iv="15m">15분</button><button data-iv="1h">1시간</button><button data-iv="4h">4시간</button><button data-iv="1d">1일</button>
           <span class="note" id="liveNote" aria-live="polite"></span>
         </div>
-        <div class="chart bn ch-main"><div class="legend" id="maLeg"></div><div id="cMain" style="position:absolute;inset:0"></div></div>
+        <div class="chart bn ch-main"><div class="legend" id="maLeg"></div><div class="xtip" id="xTip" hidden></div><div class="cdown" id="cDown" hidden></div><div id="cMain" style="position:absolute;inset:0"></div></div>
         <div class="chart bn ch-vol"><div class="legend" id="volLeg"></div><div id="cVolEl" style="position:absolute;inset:0"></div></div>
-        <div class="chart bn ch-low"><div class="legend" id="lLeg"></div><div id="cLowEl" style="position:absolute;inset:0"></div></div>
         <div class="indbar" id="indBar" role="group" aria-label="지표">
           <button data-main="ma">MA</button><button data-main="boll">BOLL</button><button data-main="ev">이벤트</button><span class="sep" aria-hidden="true"></span>
           <button data-sub="MACD">MACD</button><button data-sub="RSI">RSI</button><button data-sub="KDJ">KDJ</button><button data-sub="WR">WR</button>
-          <select id="cMacro" aria-label="거시 지표"><option value="">거시 지표</option></select>
+          <select id="cMacro" aria-label="거시 지표"><option value="" id="cMacroOff">거시 지표</option></select>
         </div>
       </section>
       <section data-pane="cmp" class="pane" hidden style="display:contents">
@@ -376,7 +384,8 @@ const BN_REST = ['https://data-api.binance.vision/api/v3/klines', 'https://api.b
 const BN_WS = ['wss://data-stream.binance.vision/stream?streams=', 'wss://stream.binance.com:9443/stream?streams='];
 const TZ = -new Date().getTimezoneOffset() * 60;   // 분봉은 차트가 현지 시각으로 보이도록 옮긴다
 const fmtT = t => new Date(t * 1000).toISOString().slice(0, 16).replace('T', ' ');
-const live = { gen: 0, ws: null, obj: null, timer: null, retry: 0, hover: false, rerender: 0, t: null };
+const live = { gen: 0, ws: null, obj: null, timer: null, retry: 0, hover: false, rerender: 0, t: null, raf: 0, full: false, cd: null };
+const IVMS = { '1m': 6e4, '5m': 3e5, '15m': 9e5, '1h': 36e5, '4h': 144e5, '1d': 864e5 };   // 바이낸스 봉은 UTC 기준으로 이 길이마다 끊긴다
 const cur = () => live.obj && live.obj.s === state.sym ? live.obj : S[state.sym];
 function volBar(s, i, t) { return { time: s.time[i], value: s.v[i], color: (s.c[i] >= s.o[i] ? t.up : t.dn).replace('rgb', 'rgba').replace(')', ',.25)') }; }
 function setLive(msg, warn, delayed) { const n = $('liveNote'); n.textContent = msg; n.className = 'note' + (msg && !warn ? (delayed ? ' delayed' : ' live') : '') + (warn ? ' livewarn' : ''); }
@@ -405,7 +414,7 @@ async function bnTicker(sym, gen) {
   }
 }
 function stopLive() {
-  live.gen++; clearTimeout(live.timer);
+  live.gen++; clearTimeout(live.timer); cancelAnimationFrame(live.raf); live.raf = 0; live.full = false; live.cd = null;
   if (live.ws) { live.ws.onclose = null; live.ws.close(); live.ws = null; }
 }
 function newIntra(base) { return { s: base.s, n: base.n, g: base.g, src: base.src, af: base.af, intraday: true, d: [], time: [], o: [], h: [], l: [], c: [], v: [] }; }
@@ -426,14 +435,14 @@ function startLive() {
   (async () => {
     let s;
     try {
+      let ks;
       if (daily) {
         s = base;
         const gap = Math.floor(Date.now() / DAY) - s.d[s.d.length - 1] + 2;
-        for (const k of await bnKlines(sym, '1d', Math.min(1000, Math.max(3, gap)))) putBar(s, k[0], +k[1], +k[2], +k[3], +k[4], +k[5], true);
-      } else {
-        s = newIntra(base);
-        for (const k of await bnKlines(sym, iv, 1000)) putBar(s, k[0], +k[1], +k[2], +k[3], +k[4], +k[5], false);
-      }
+        ks = await bnKlines(sym, '1d', Math.min(1000, Math.max(3, gap)));
+      } else { s = newIntra(base); ks = await bnKlines(sym, iv, 1000); }
+      for (const k of ks) putBar(s, k[0], +k[1], +k[2], +k[3], +k[4], +k[5], daily);
+      if (gen === live.gen && ks.length) live.cd = { sym, iv, end: ks[ks.length - 1][6] + 1 };   // 마지막 봉이 닫히는 시각(봉마감 카운트다운)
     } catch (e) {
       if (gen !== live.gen) return;
       setLive(`바이낸스에 연결하지 못했습니다 (${e.message || e}). 저장된 일봉만 보여 줍니다.`, true);
@@ -444,25 +453,40 @@ function startLive() {
     live.obj = daily ? null : s;
     renderChart(!daily);
     bnTicker(sym, gen);
-    const ws = new WebSocket(BN_WS[live.retry % BN_WS.length] + sym.toLowerCase() + '@kline_' + iv + '/' + sym.toLowerCase() + '@ticker');
+    const ws = new WebSocket(BN_WS[live.retry % BN_WS.length] + ['@kline_' + iv, '@ticker', '@aggTrade'].map(x => sym.toLowerCase() + x).join('/'));
     live.ws = ws;
     ws.onopen = () => { live.retry = 0; setLive('실시간 · 바이낸스 · 연결됨'); };
     ws.onmessage = ev => {
       if (gen !== live.gen) return;
       const msg = JSON.parse(ev.data), dt = msg.data || msg;
       if (dt.e === '24hrTicker') { live.stats = { sym, h: +dt.h, l: +dt.l, v: +dt.v, q: +dt.q }; renderStats(); return; }
+      if (dt.e === 'aggTrade') {
+        // 체결 하나하나로 마지막 봉을 움직인다(봉 스트림은 2초마다라 그 사이를 메운다). 봉 스트림이 오면 그 값이 기준
+        const px = +dt.p, q = +dt.q, ms = IVMS[iv], st = Math.floor(dt.T / ms) * ms, t = daily ? st / 1000 : st / 1000 + TZ, i = s.time.length - 1;
+        if (!(px > 0) || i < 0) return;
+        if (t > s.time[i]) { putBar(s, st, px, px, px, px, q, daily); live.cd = { sym, iv, end: st + ms }; live.full = true; }
+        else if (t === s.time[i]) { s.c[i] = px; if (px > s.h[i]) s.h[i] = px; if (px < s.l[i]) s.l[i] = px; s.v[i] += q; }
+        else return;
+        return paint();
+      }
       const k = dt.k; if (!k) return;
-      const added = putBar(s, k.t, +k.o, +k.h, +k.l, +k.c, +k.v, daily);
-      // 새 봉이 생기거나 30초가 지나면 지표까지 다시 그리고, 그 사이에는 마지막 봉만 움직인다
-      if (added || Date.now() - live.rerender > 30000) { live.rerender = Date.now(); renderChart(false); }
-      else {
+      if (putBar(s, k.t, +k.o, +k.h, +k.l, +k.c, +k.v, daily)) live.full = true;
+      live.cd = { sym, iv, end: k.T + 1 };
+      paint();
+      setLive(`실시간 · 바이낸스 · ${new Date().toTimeString().slice(0, 8)} 갱신`);
+    };
+    // 화면 한 장(약 1/60초)에 한 번만 그린다. 새 봉이 생기거나 30초가 지나면 지표까지, 그 사이에는 마지막 봉만
+    function paint() {
+      if (live.raf) return;
+      live.raf = requestAnimationFrame(() => {
+        live.raf = 0; if (gen !== live.gen) return;
+        if (live.full || Date.now() - live.rerender > 30000) { live.full = false; live.rerender = Date.now(); renderChart(false); return; }
         const i = s.time.length - 1;
         if (ser.px) ser.px.s.update({ time: s.time[i], open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] });
         if (ser.vol && live.t) ser.vol.s.update(volBar(s, i, live.t));
         if (!live.hover) legend({});
-      }
-      setLive(`실시간 · 바이낸스 · ${new Date().toTimeString().slice(0, 8)} 갱신`);
-    };
+      });
+    }
     ws.onclose = () => {
       if (gen !== live.gen) return;
       live.ws = null;
@@ -577,7 +601,9 @@ function showTab(tab) {
 document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab(b.dataset.tab));
 
 /* ---------- 1. 차트 (바이낸스식: 봉 막대 · 메인/거래량/지표 3단 · 지표 막대) ---------- */
-let cM, cV, cL, ser = {}, IND = {};
+let cM, cV, ser = {}, IND = {};
+// 지표 창: 정해진 순서로 쌓고, 켜진 것만 보인다. M = 거시 지표
+const SUBS = ['MACD', 'RSI', 'KDJ', 'WR', 'M'], LOW = {};
 const MAC = ['#F0B90B', '#EB40B5', '#B385F8'];          // 이동평균 1·2·3번 색
 const ivSel = { _v: '1d', get value() { return this._v; }, set value(v) { this._v = v; tfSync(); } };
 const tfBtns = () => [...document.querySelectorAll('#tfBar [data-iv]')];
@@ -585,12 +611,23 @@ function tfSync() { for (const b of tfBtns()) b.setAttribute('aria-pressed', b.d
 // mode: all(코인) · no4h(앱 안 코인 외) · day(앱 밖 코인 외: 1일만)
 function tfLimit(mode) { for (const b of tfBtns()) b.hidden = mode === 'day' ? b.dataset.iv !== '1d' : (mode === 'no4h' && b.dataset.iv === '4h'); }
 const maPer = () => [1, 2, 3].map(k => { const v = Math.round(+prefs['ma' + k]); return v >= 2 && v <= 400 ? v : [7, 25, 99][k - 1]; });
-const subNow = () => prefs.sub || 'MACD';
+// 켜진 지표 창 목록. 예전 저장값(prefs.sub 하나)은 목록으로 옮긴다
+function subsOn() {
+  if (!Array.isArray(prefs.subs)) { const o = prefs.sub || 'MACD'; prefs.subs = [o.startsWith('M:') ? 'M' : o]; if (o.startsWith('M:')) prefs.macro = o.slice(2); }
+  return SUBS.filter(k => prefs.subs.includes(k) && (k !== 'M' || M[prefs.macro]));
+}
+function toggleSub(k, on) { const a = subsOn().filter(x => x !== k); if (on ?? !subsOn().includes(k)) a.push(k); savePref('subs', a); indSync(); renderChart(); }
 const onMain = k => k === 'ma' ? prefs.ma !== false : k === 'boll' ? !!prefs.boll : prefs.evOn !== false;
 function indSync() {
   for (const b of document.querySelectorAll('#indBar [data-main]')) b.setAttribute('aria-pressed', onMain(b.dataset.main));
-  for (const b of document.querySelectorAll('#indBar [data-sub]')) b.setAttribute('aria-pressed', subNow() === b.dataset.sub);
-  const m = $('cMacro'); m.value = subNow().startsWith('M:') ? subNow().slice(2) : ''; m.classList.toggle('on', !!m.value);
+  const on = subsOn();
+  for (const b of document.querySelectorAll('#indBar [data-sub]')) b.setAttribute('aria-pressed', on.includes(b.dataset.sub));
+  const m = $('cMacro'); m.value = on.includes('M') ? prefs.macro : ''; m.classList.toggle('on', !!m.value);
+  $('cMacroOff').textContent = m.value ? '거시 지표 끄기' : '거시 지표';
+  for (const k of SUBS) if (LOW[k]) LOW[k].box.hidden = !on.includes(k);
+  // 시간축은 보이는 창 중 맨 아래 하나에만
+  const last = on[on.length - 1];
+  if (cV) { cV.applyOptions({ timeScale: { visible: !last } }); for (const k of SUBS) LOW[k].c.applyOptions({ timeScale: { visible: k === last } }); }
 }
 function initChart() {
   fillSymSelect($('cSym'), state.sym);
@@ -598,29 +635,51 @@ function initChart() {
   maPer().forEach((v, k) => $('maP' + (k + 1)).value = v);
   cM = newChart($('cMain'), { timeScale: { visible: false } });
   cV = newChart($('cVolEl'), { timeScale: { visible: false } });
-  cL = newChart($('cLowEl'), { timeScale: { visible: true } });
-  sync(cM, cV); sync(cM, cL);
-  window.__labCharts = { main: cM, vol: cV, low: cL };
+  const bar = $('indBar');
+  for (const k of SUBS) {
+    const leg = mk('div', { cls: 'legend' }), el = mk('div', { style: 'position:absolute;inset:0' }), box = mk('div', { cls: 'chart bn ch-low' }, [leg, el]);
+    box.dataset.low = k; el.id = 'cLow-' + k; box.hidden = true; bar.before(box);
+    LOW[k] = { box, leg, el, c: newChart(el, { timeScale: { visible: false } }) };
+  }
+  sync(cM, cV); for (const k of SUBS) sync(cM, LOW[k].c);
+  const lows = () => Object.fromEntries(subsOn().map(k => [k, LOW[k].c]));
+  window.__labCharts = { main: cM, vol: cV, get low() { return Object.values(lows())[0]; }, get lows() { return lows(); } };
   // 가격축 칸에 손가락이 닿아 있는 동안만 세로 끌기를 차트가 받게 한다(라이브러리는 이 값이 꺼져 있으면 가격축 세로 끌기도 화면 스크롤로 넘긴다)
-  for (const [c, id] of [[cM, 'cMain'], [cV, 'cVolEl'], [cL, 'cLowEl']]) {
-    const el = document.getElementById(id), off = () => c.applyOptions({ handleScroll: { vertTouchDrag: false } });
+  for (const [c, el] of [[cM, $('cMain')], [cV, $('cVolEl')], ...SUBS.map(k => [LOW[k].c, LOW[k].el])]) {
+    const off = () => c.applyOptions({ handleScroll: { vertTouchDrag: false } });
     el.addEventListener('touchstart', e => { if (e.touches.length === 1 && e.target.closest('td:nth-child(3)')) c.applyOptions({ handleScroll: { vertTouchDrag: true } }); }, { capture: true, passive: true });
     el.addEventListener('touchend', off, { passive: true }); el.addEventListener('touchcancel', off, { passive: true });
   }
-  window.__labSeriesOf = k => ({ main: ser.px, vol: ser.vol, low: Object.values(ser).find(x => x.c === cL) })[k].s;   // 시험용
+  window.__labSeriesOf = k => ({ main: ser.px, vol: ser.vol, low: Object.values(ser).find(x => x.c === window.__labCharts.low) })[k].s;   // 시험용
   cM.subscribeClick(p => { if (p.time) showDayNews(Math.floor(p.time / 86400)); });
-  for (const c of [cM, cV, cL]) c.subscribeCrosshairMove(p => { live.hover = !!(p && p.time); legend(p); });
+  for (const c of [cM, cV, ...SUBS.map(k => LOW[k].c)]) c.subscribeCrosshairMove(p => { live.hover = !!(p && p.time); legend(p); xTip(p); });
   $('cSym').onchange = () => { state.sym = $('cSym').value; save(); live.obj = null; renderChart(true); startLive(); };
   for (const b of tfBtns()) b.onclick = () => { if (ivSel.value === b.dataset.iv) return; ivSel.value = b.dataset.iv; live.obj = null; renderChart(true); startLive(); };
   for (const b of document.querySelectorAll('#indBar [data-main]')) b.onclick = () => { const k = b.dataset.main; savePref(k === 'ev' ? 'evOn' : k, !onMain(k)); indSync(); renderChart(); };
-  for (const b of document.querySelectorAll('#indBar [data-sub]')) b.onclick = () => { savePref('sub', b.dataset.sub); indSync(); renderChart(); };
-  $('cMacro').onchange = () => { savePref('sub', $('cMacro').value ? 'M:' + $('cMacro').value : 'MACD'); indSync(); renderChart(); };
+  for (const b of document.querySelectorAll('#indBar [data-sub]')) b.onclick = () => toggleSub(b.dataset.sub);   // 누르면 켜고, 다시 누르면 끈다
+  $('cMacro').onchange = () => { const v = $('cMacro').value; if (v) prefs.macro = v; toggleSub('M', !!v); };
   [1, 2, 3].forEach(k => $('maP' + k).onchange = () => { const v = Math.round(+$('maP' + k).value); if (v >= 2 && v <= 400) savePref('ma' + k, v); $('maP' + k).value = maPer()[k - 1]; renderChart(); });
   if (prefs.ev && prefs.ev !== 'off') $('cEv').value = prefs.ev;
   $('cEv').onchange = () => { savePref('ev', $('cEv').value); renderChart(); };
   tfSync(); indSync();
   renderChart(true);
   startLive();
+  requestAnimationFrame(cdTick);
+}
+// 봉마감 카운트다운: 매 화면마다 현재가 위치를 따라가고, 글자는 초가 바뀔 때만 바꾼다(코인 실시간일 때만)
+function cdTick() {
+  requestAnimationFrame(cdTick);
+  const el = $('cDown'), cd = live.cd, s = cur();
+  const show = cd && cd.sym === state.sym && cd.iv === ivSel.value && s.src === 'binance' && ser.px && state.tab === 'chart';
+  if (!show) { if (!el.hidden) el.hidden = true; return; }
+  const i = s.time.length - 1, y = ser.px.s.priceToCoordinate(s.c[i]), H = $('cMain').clientHeight, w = cM.priceScale('right').width();
+  if (y == null || y < 0 || y > H - 30) { if (!el.hidden) el.hidden = true; return; }
+  const rem = Math.max(0, Math.floor((cd.end - Date.now()) / 1000)), hh = Math.floor(rem / 3600), mm = Math.floor(rem / 60) % 60, ss = rem % 60, p2 = x => String(x).padStart(2, '0');
+  const txt = hh ? `${hh}:${p2(mm)}:${p2(ss)}` : `${p2(mm)}:${p2(ss)}`;
+  if (el.textContent !== txt) el.textContent = txt;
+  el.style.top = (y + 10) + 'px'; el.style.left = ($('cMain').clientWidth - w) + 'px';   // 현재가 표시처럼 가격축 왼쪽 끝에 붙인다
+  el.style.background = s.c[i] >= s.o[i] ? 'var(--up)' : 'var(--dn)';
+  el.hidden = false;
 }
 function clearSeries(chart, keep) { for (const k in ser) if (ser[k].c === chart && !(keep || []).includes(k)) { chart.removeSeries(ser[k].s); delete ser[k]; } }
 function add(key, chart, kind, opts, data) { const s = chart['add' + kind + 'Series'](opts); s.setData(data); ser[key] = { s, c: chart }; return s; }
@@ -633,9 +692,10 @@ function wrOf(s, n = 14) { return s.c.map((c, i) => { if (i < n - 1) return null
 const fmtV = x => x == null || !isFinite(x) ? '–' : x >= 1e9 ? (x / 1e9).toFixed(2) + 'B' : x >= 1e6 ? (x / 1e6).toFixed(2) + 'M' : x >= 1e3 ? (x / 1e3).toFixed(2) + 'K' : x.toFixed(2);
 function renderChart(fit) {
   if (!cM) return; const s = cur(), t = T(); live.t = t;
-  for (const c of [cM, cV, cL]) c.applyOptions({ timeScale: { timeVisible: !!s.intraday, secondsVisible: false } });
-  clearSeries(cM); clearSeries(cV); clearSeries(cL); IND = {};
-  for (const c of [cM, cV, cL]) c.priceScale('right').applyOptions({ autoScale: true });   // 가격축을 끌어 바꾼 배율은 다시 그릴 때 풀린다
+  const all = [cM, cV, ...SUBS.map(k => LOW[k].c)];
+  for (const c of all) c.applyOptions({ timeScale: { timeVisible: !!s.intraday, secondsVisible: false } });
+  for (const c of all) clearSeries(c); IND = { low: {} };
+  for (const c of all) c.priceScale('right').applyOptions({ autoScale: true });   // 가격축을 끌어 바꾼 배율은 다시 그릴 때 풀린다
   const prec = precOf(s); window.__pxPrecision = prec;
   add('px', cM, 'Candlestick', { upColor: t.up, downColor: t.dn, borderVisible: false, wickUpColor: t.up, wickDownColor: t.dn, priceLineVisible: true, priceLineStyle: 2, priceLineWidth: 1, priceFormat: { type: 'price', precision: prec, minMove: 10 ** -prec } },
     s.time.map((tm, i) => ({ time: tm, open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] })));
@@ -644,22 +704,25 @@ function renderChart(fit) {
   if (onMain('boll')) { const m = sma(s.c, 20), d = sd(s.c, 20), up = m.map((x, i) => x == null ? null : x + 2 * d[i]), dn = m.map((x, i) => x == null ? null : x - 2 * d[i]); line('bm', cM, m, MAC[0]); line('bu', cM, up, MAC[1]); line('bl', cM, dn, MAC[2]); IND.boll = [m, up, dn]; }
   // 거래량 창
   if (s.v.some(x => x > 0)) { add('vol', cV, 'Histogram', { priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false }, s.time.map((tm, i) => volBar(s, i, t))); IND.vol = [sma(s.v, 5), sma(s.v, 10)]; line('v5', cV, IND.vol[0], MAC[0]); line('v10', cV, IND.vol[1], MAC[1]); }
-  // 지표 창
-  const sub = subNow(); $('lowNote').textContent = '';
-  if (sub.startsWith('M:') && M[sub.slice(2)]) {
-    const m = M[sub.slice(2)], a = macroAsOf(m, s.d);
-    add('low', cL, 'Line', { color: MAC[0], lineWidth: 1.5, priceLineVisible: false, lineType: 1 }, pts(s.time, a.vals)); IND.low = { kind: 'M', m, a: a.vals };
-    $('lowNote').textContent = `${m.n}: 각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
-  } else if (sub === 'RSI') {
-    const r = [6, 12, 24].map(n => rsi(s.c, n)); r.forEach((a, k) => line('r' + k, cL, a, MAC[k])); IND.low = { kind: 'RSI', r };
-  } else if (sub === 'KDJ') {
-    const q = kdjOf(s); line('k', cL, q.K, MAC[0]); line('d', cL, q.D, MAC[1]); line('j', cL, q.J, MAC[2]); IND.low = { kind: 'KDJ', q };
-  } else if (sub === 'WR') {
-    const w = wrOf(s); line('wr', cL, w, MAC[0]); IND.low = { kind: 'WR', w };
-  } else {
-    const q = macdOf(s.c);
-    add('mh', cL, 'Histogram', { priceLineVisible: false, lastValueVisible: false }, s.time.map((tm, i) => q.hist[i] == null ? { time: tm } : { time: tm, value: q.hist[i], color: q.hist[i] >= 0 ? t.up : t.dn }));
-    line('dif', cL, q.dif, MAC[0]); line('dea', cL, q.dea, MAC[1]); IND.low = { kind: 'MACD', q };
+  // 지표 창: 켜진 것마다 따로 그린다
+  const on = subsOn(); $('lowNote').textContent = '';
+  for (const k of on) {
+    const c = LOW[k].c;
+    if (k === 'M') {
+      const m = M[prefs.macro], a = macroAsOf(m, s.d);
+      add('low', c, 'Line', { color: MAC[0], lineWidth: 1.5, priceLineVisible: false, lineType: 1 }, pts(s.time, a.vals)); IND.low.M = { m, a: a.vals };
+      $('lowNote').textContent = `${m.n}: 각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
+    } else if (k === 'RSI') {
+      const r = [6, 12, 24].map(n => rsi(s.c, n)); r.forEach((a, j) => line('r' + j, c, a, MAC[j])); IND.low.RSI = { r };
+    } else if (k === 'KDJ') {
+      const q = kdjOf(s); line('k', c, q.K, MAC[0]); line('d', c, q.D, MAC[1]); line('j', c, q.J, MAC[2]); IND.low.KDJ = { q };
+    } else if (k === 'WR') {
+      const w = wrOf(s); line('wr', c, w, MAC[0]); IND.low.WR = { w };
+    } else {
+      const q = macdOf(s.c);
+      add('mh', c, 'Histogram', { priceLineVisible: false, lastValueVisible: false }, s.time.map((tm, i) => q.hist[i] == null ? { time: tm } : { time: tm, value: q.hist[i], color: q.hist[i] >= 0 ? t.up : t.dn }));
+      line('dif', c, q.dif, MAC[0]); line('dea', c, q.dea, MAC[1]); IND.low.MACD = { q };
+    }
   }
   if (s.intraday) { ser.px.s.setMarkers([]); $('evNote').textContent = '이벤트 표시는 일봉에서만 합니다.'; }
   else if (!onMain('ev')) { ser.px.s.setMarkers([]); $('evNote').textContent = '이벤트 표시가 꺼져 있습니다. 아래 지표 막대의 "이벤트"로 켭니다.'; }
@@ -684,13 +747,31 @@ function legend(p) {
   $('maLeg').replaceChildren(...legItems([...(IND.ma || []).map(([n, a], k) => [`MA(${n})`, g(a[i]), MAC[k]]),
     ...(IND.boll ? [['BOLL(20,2) MB', g(IND.boll[0][i]), MAC[0]], ['UP', g(IND.boll[1][i]), MAC[1]], ['DN', g(IND.boll[2][i]), MAC[2]]] : [])]));
   $('volLeg').replaceChildren(...legItems(IND.vol ? [['VOL', fmtV(s.v[i])], ['MA(5)', fmtV(IND.vol[0][i]), MAC[0]], ['MA(10)', fmtV(IND.vol[1][i]), MAC[1]]] : [['VOL', '거래량 없음']]));
-  const lo = IND.low || {}, n2 = x => x == null ? '–' : x.toFixed(2);
-  const items = lo.kind === 'MACD' ? [['MACD(12,26,9) DIF', g(lo.q.dif[i]), MAC[0]], ['DEA', g(lo.q.dea[i]), MAC[1]], ['MACD', g(lo.q.hist[i])]]
-    : lo.kind === 'RSI' ? lo.r.map((a, k) => [`RSI(${[6, 12, 24][k]})`, n2(a[i]), MAC[k]])
-    : lo.kind === 'KDJ' ? [['KDJ(9,3,3) K', n2(lo.q.K[i]), MAC[0]], ['D', n2(lo.q.D[i]), MAC[1]], ['J', n2(lo.q.J[i]), MAC[2]]]
-    : lo.kind === 'WR' ? [['WR(14)', n2(lo.w[i]), MAC[0]]]
-    : lo.kind === 'M' ? [[`${lo.m.n} · ${lo.m.id}`, lo.a[i] == null ? '–' : (+lo.a[i]).toLocaleString('en-US', { maximumFractionDigits: 3 }), MAC[0]]] : [];
-  $('lLeg').replaceChildren(...legItems(items));
+  const n2 = x => x == null ? '–' : x.toFixed(2);
+  for (const k of SUBS) {
+    const lo = (IND.low || {})[k]; if (!lo) { LOW[k] && LOW[k].leg.replaceChildren(); continue; }
+    const items = k === 'MACD' ? [['MACD(12,26,9) DIF', g(lo.q.dif[i]), MAC[0]], ['DEA', g(lo.q.dea[i]), MAC[1]], ['MACD', g(lo.q.hist[i])]]
+      : k === 'RSI' ? lo.r.map((a, j) => [`RSI(${[6, 12, 24][j]})`, n2(a[i]), MAC[j]])
+      : k === 'KDJ' ? [['KDJ(9,3,3) K', n2(lo.q.K[i]), MAC[0]], ['D', n2(lo.q.D[i]), MAC[1]], ['J', n2(lo.q.J[i]), MAC[2]]]
+      : k === 'WR' ? [['WR(14)', n2(lo.w[i]), MAC[0]]]
+      : [[`${lo.m.n} · ${lo.m.id}`, lo.a[i] == null ? '–' : (+lo.a[i]).toLocaleString('en-US', { maximumFractionDigits: 3 }), MAC[0]]];
+    LOW[k].leg.replaceChildren(...legItems(items));
+  }
+}
+// 십자선 정보 창. 진폭 = (고가-저가)/전 봉 종가, 변동성 = 최근 20봉 로그수익률 표준편차(봉 하나당)
+function xTip(p) {
+  const box = $('xTip'), s = cur(), i = p && p.time ? s.time.indexOf(p.time) : -1;
+  if (i < 0 || !p.point) { box.hidden = true; return; }
+  const f = fmtP(precOf(s)), pc = i > 0 ? s.c[i - 1] : s.o[i], d = s.c[i] - pc, ch = d / pc;
+  let vol = null; if (i >= 20) { const r = []; for (let j = i - 19; j <= i; j++) r.push(Math.log(s.c[j] / s.c[j - 1])); const m = r.reduce((a, b) => a + b, 0) / r.length; vol = Math.sqrt(r.reduce((a, b) => a + (b - m) ** 2, 0) / (r.length - 1)); }
+  const col = ch > 0 ? 'var(--up)' : ch < 0 ? 'var(--dn)' : '';
+  const rows = [['시가', f(s.o[i])], ['고가', f(s.h[i])], ['저가', f(s.l[i])], ['종가', f(s.c[i]), col], ['등락', (d >= 0 ? '+' : '') + f(d), col], ['등락률', pct(ch, 2), col],
+    ['진폭', ((s.h[i] - s.l[i]) / pc * 100).toFixed(2) + '%'], ['변동성(20봉)', vol == null ? '–' : (vol * 100).toFixed(2) + '%'], ['거래량', fmtV(s.v[i])]];
+  box.replaceChildren(mk('div', { cls: 'hd', text: s.intraday ? fmtT(s.time[i]) : fmtD(s.d[i]) }), ...rows.flatMap(([k, v, c]) => [mk('dt', { text: k }), mk('dd', c ? { text: v, style: 'color:' + c } : { text: v })]));
+  box.hidden = false;
+  // 십자선이 왼쪽 절반이면 오른쪽(가격축 앞)에, 오른쪽 절반이면 왼쪽에 띄운다
+  const W = $('cMain').clientWidth, ax = cM.priceScale('right').width();
+  if (p.point.x < (W - ax) / 2) { box.style.left = 'auto'; box.style.right = (ax + 8) + 'px'; } else { box.style.right = 'auto'; box.style.left = '8px'; }
 }
 // 머리 오른쪽 통계: 코인은 바이낸스 24시간 통계, 그 외는 마지막 봉
 function renderStats() {
