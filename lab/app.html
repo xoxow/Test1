@@ -323,7 +323,7 @@ body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{bord
         <div class="subs" id="subPanes"><div class="chart bn ch-vol"><div class="legend" id="volLeg"></div><div id="cVolEl" style="position:absolute;inset:0"></div></div></div>
         <div class="indbar" id="indBar" role="group" aria-label="지표">
           <button data-main="ma">MA</button><button data-main="ema">EMA</button><button data-main="boll">BOLL</button><button data-main="sar">SAR</button><button data-main="vwap">VWAP</button><button data-main="ev">이벤트</button><span class="sep" aria-hidden="true"></span>
-          <button data-sub="MACD">MACD</button><button data-sub="RSI">RSI</button><button data-sub="KDJ">KDJ</button><button data-sub="WR">WR</button><button data-sub="ATR">ATR</button><button data-sub="OBV">OBV</button>
+          <button data-sub="MACD">MACD</button><button data-sub="RSI">RSI</button><button data-sub="KDJ">KDJ</button><button data-sub="WR">WR</button><button data-sub="ATR">ATR</button><button data-sub="OBV">OBV</button><button data-sub="U" title="시장 불안 지수: 다음 봉이 크게 움직일 가능성(방향은 아님)">불안U</button>
           <select id="cMacro" aria-label="거시 지표"><option value="" id="cMacroOff">거시 지표</option></select>
         </div>
       </section>
@@ -667,7 +667,7 @@ let xsync = false;   // 십자선 동기화 중에는 다른 창에서 오는 �
 // 모든 창의 십자선 지우기: 다시 그리기 전에 부른다(남은 위치 때문에 지난 봉 범례가 뜨지 않게)
 function xClear() { if (!cM) return; xsync = true; try { for (const c of [cM, cV, ...SUBS.map(k => LOW[k].c)]) try { c.clearCrosshairPosition(); } catch (e) {} } finally { xsync = false; } live.hover = false; $('xTip').hidden = true; }
 // 지표 창: 정해진 순서로 쌓고, 켜진 것만 보인다. M = 거시 지표
-const SUBS = ['MACD', 'RSI', 'KDJ', 'WR', 'ATR', 'OBV', 'M'], LOW = {};
+const SUBS = ['MACD', 'RSI', 'KDJ', 'WR', 'ATR', 'OBV', 'U', 'M'], LOW = {};
 const MAC = ['#F0B90B', '#EB40B5', '#B385F8'];          // 이동평균 1·2·3번 색
 const EMAC = ['#26C6DA', '#FF7043', '#9CCC65'];         // EMA 1·2·3번 색 (MA와 구별)
 const SARC = '#C9CDD4', VWAPC = '#E040FB', LINEC = '#2962FF';
@@ -753,6 +753,7 @@ function initChart() {
     el.addEventListener('touchstart', e => { if (e.touches.length === 1 && e.target.closest('td:nth-child(3)')) c.applyOptions({ handleScroll: { vertTouchDrag: true } }); }, { capture: true, passive: true });
     el.addEventListener('touchend', off, { passive: true }); el.addEventListener('touchcancel', off, { passive: true });
   }
+  window.__labU = () => IND.low && IND.low.U;   // 시험용
   window.__labSeriesOf = k => ({ main: ser.px, vol: ser.vol, low: Object.values(ser).find(x => x.c === window.__labCharts.low) })[k].s;   // 시험용
   cM.subscribeClick(p => { if (DR.tool || Date.now() - DR.ate < 600) return; if (p.time) showDayNews(Math.floor(p.time / 86400)); });
   // 그리기 입력은 직접 탭을 잡는다(라이브러리 클릭은 빠른 두 번째 클릭을 삼킨다). 10px·0.5초 안에 떼면 탭
@@ -897,6 +898,47 @@ function wrOf(s, n = 14) { return s.c.map((c, i) => { if (i < n - 1) return null
 // ATR: 참범위(TR)의 와일더 평균, 첫 값은 n개 TR의 단순평균
 function atrOf(s, n = 14) { const o = Array(s.c.length).fill(null); let a = 0; for (let i = 0; i < s.c.length; i++) { const tr = i ? Math.max(s.h[i] - s.l[i], Math.abs(s.h[i] - s.c[i - 1]), Math.abs(s.l[i] - s.c[i - 1])) : s.h[i] - s.l[i]; if (i < n) { a += tr; if (i === n - 1) o[i] = a = a / n; } else o[i] = a = (a * (n - 1) + tr) / n; } return o; }
 // OBV: 오른 봉은 거래량을 더하고 내린 봉은 뺀다(첫 봉 0)
+// 시장 불안 지수 U ('시장 읽는 법' 검증 7·8). 정보일 j의 다섯 값: 20봉·5봉 변동성(단순수익률 모표준편차), 장중 폭(고-저)/전 봉 종가,
+// 그날까지 알려진 VIX(미국 주식·지수 일봉만), 50봉 평균 아래 거리. 각 값을 기준 분포의 백분위(중간 순위)로 바꿔 평균한다.
+// 기준: 일봉이고 2016~2022년 봉이 500개 이상이면 그 기간 고정(검증과 같은 방식), 아니면 직전 최대 1260봉의 자기 값(250개 이상일 때).
+// 봉 i에 그리는 값은 j=i-1까지로 계산한 U(그 봉을 미리 본 값). next = 마지막 봉까지로 계산한 다음 봉용 값.
+const U_REF = [Date.UTC(2016, 0, 1) / 864e5, Date.UTC(2022, 11, 31) / 864e5], U_VIX = ['^GSPC', '^IXIC', '^NDX', '^DJI', 'ES=F'];
+function unrestOf(s) {
+  const n = s.c.length, vix = !s.intraday && (s.g === 'us' || U_VIX.includes(s.s)) && S['^VIX'], C = Array(n).fill(null);
+  const pstd = (a, b) => { let m = 0; for (let k = a; k <= b; k++) m += s.c[k] / s.c[k - 1] - 1; m /= b - a + 1; let v = 0; for (let k = a; k <= b; k++) v += (s.c[k] / s.c[k - 1] - 1 - m) ** 2; return Math.sqrt(v / (b - a + 1)); };
+  let vk = 0;
+  for (let j = 50; j < n; j++) {
+    let ma = 0; for (let k = j - 49; k <= j; k++) ma += s.c[k]; ma /= 50;
+    const row = [pstd(j - 19, j), pstd(j - 4, j), (s.h[j] - s.l[j]) / s.c[j - 1]];
+    if (vix) { while (vk + 1 < vix.d.length && vix.d[vk + 1] <= s.d[j]) vk++; if (!(vix.d[vk] <= s.d[j])) continue; row.push(vix.c[vk]); }
+    row.push((ma - s.c[j]) / ma); if (row.every(Number.isFinite)) C[j] = row;
+  }
+  const K = vix ? 5 : 4, inRef = j => !s.intraday && s.d[j] >= U_REF[0] && s.d[j] <= U_REF[1];
+  const lb = (a, x) => { let lo = 0, hi = a.length; while (lo < hi) { const m = (lo + hi) >> 1; if (a[m] < x) lo = m + 1; else hi = m; } return lo; };
+  const ub = (a, x) => { let lo = 0, hi = a.length; while (lo < hi) { const m = (lo + hi) >> 1; if (a[m] <= x) lo = m + 1; else hi = m; } return lo; };
+  const rank = (a, x) => (lb(a, x) + ub(a, x)) / 2 / a.length * 100;
+  const Uj = Array(n).fill(null), P = Array(n).fill(null), fixed = C.filter((r, j) => r && inRef(j)).length >= 500;
+  if (fixed) {
+    const dist = [...Array(K)].map((_, k) => C.filter((r, j) => r && inRef(j)).map(r => r[k]).sort((a, b) => a - b));
+    for (let j = 0; j < n; j++) if (C[j]) { P[j] = C[j].map((x, k) => rank(dist[k], x)); Uj[j] = P[j].reduce((a, b) => a + b, 0) / K; }
+  } else {
+    const win = [...Array(K)].map(() => []), q = [];   // 정렬된 창(항목별)과 넣은 순서
+    for (let j = 0; j < n; j++) {
+      if (!C[j]) continue;
+      if (q.length >= 250) { P[j] = C[j].map((x, k) => rank(win[k], x)); Uj[j] = P[j].reduce((a, b) => a + b, 0) / K; }
+      q.push(C[j]); C[j].forEach((x, k) => win[k].splice(ub(win[k], x), 0, x));
+      if (q.length > 1260) { const o = q.shift(); o.forEach((x, k) => win[k].splice(lb(win[k], x), 1)); }
+    }
+  }
+  const u = Uj.map((_, i) => i ? Uj[i - 1] : null);
+  // 구간 경계(20·40·60·80%)와 구간별 '큰 봉'(|수익률| 상위 10%) 비율: 기준 기간(고정) 또는 값이 있는 전체 봉
+  const T = []; for (let i = 1; i < n; i++) if (u[i] != null && (!fixed || inRef(i))) T.push(i);
+  const qt = (a, p) => { const b = [...a].sort((x, y) => x - y), h = (b.length - 1) * p, f = Math.floor(h); return b.length ? b[f] + (b[Math.min(f + 1, b.length - 1)] - b[f]) * (h - f) : null; };
+  const cuts = [0.2, 0.4, 0.6, 0.8].map(p => qt(T.map(i => u[i]), p)), zone = x => x == null ? null : cuts.filter(c => x >= c).length;
+  const ar = i => Math.abs(s.c[i] / s.c[i - 1] - 1), thr = qt(T.map(ar), 0.9), cnt = [0, 0, 0, 0, 0], big = [0, 0, 0, 0, 0];
+  for (const i of T) { const z = zone(u[i]); cnt[z]++; if (ar(i) >= thr) big[z]++; }
+  return { u, next: Uj[n - 1], comps: P[n - 1] || [], K, mode: fixed ? 'fixed' : 'trailing', cuts, rates: cnt.map((c, z) => c ? big[z] / c : null), thr, zone };
+}
 function obvOf(s) { const o = [0]; for (let i = 1; i < s.c.length; i++) o.push(o[i - 1] + (s.c[i] > s.c[i - 1] ? s.v[i] : s.c[i] < s.c[i - 1] ? -s.v[i] : 0)); return o; }
 // 파라볼릭 SAR (와일더, 가속 0.02씩 최대 0.2)
 function sarOf(s, step = 0.02, max = 0.2) {
@@ -952,7 +994,7 @@ function renderChart(fit) {
     if (k === 'M') {
       const m = M[prefs.macro], a = macroAsOf(m, s.d);
       add('low', c, 'Line', { color: MAC[0], lineWidth: 1.5, priceLineVisible: false, lineType: 1 }, pts(s.time, a.vals)); IND.low.M = { m, a: a.vals };
-      $('lowNote').textContent = `${m.n}: 각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
+      $('lowNote').textContent = ($('lowNote').textContent + ' ' + `${m.n}: 각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`).trim();
     } else if (k === 'RSI') {
       const ps = prm('RSI'), r = ps.map(n => rsi(s.c, n)); r.forEach((a, j) => line('r' + j, c, a, MAC[j])); IND.low.RSI = { r, ps };
     } else if (k === 'KDJ') {
@@ -961,6 +1003,11 @@ function renderChart(fit) {
       const [n] = prm('WR'), w = wrOf(s, n); line('wr', c, w, MAC[0]); IND.low.WR = { w, n };
     } else if (k === 'ATR') {
       const [n] = prm('ATR'), a = atrOf(s, n); line('atr', c, a, MAC[0], 1, { priceFormat: { type: 'price', precision: Math.max(2, prec), minMove: 10 ** -Math.max(2, prec) } }); IND.low.ATR = { a, n };
+    } else if (k === 'U') {
+      const q = unrestOf(s); line('u', c, q.u, MAC[0], 1.5, { priceFormat: { type: 'price', precision: 1, minMove: 0.1 } }); IND.low.U = q;
+      if (ser.u) for (const v of q.cuts) if (v != null) ser.u.s.createPriceLine({ price: v, color: 'rgba(132,142,156,.45)', lineStyle: 2, lineWidth: 1, axisLabelVisible: false });
+      const nt = `불안 지수 U: 다음 봉이 크게 움직일 가능성을 0~100으로 잽니다(방향은 알려 주지 않음). 점선은 5구간 경계, ${q.mode === 'fixed' ? '기준은 2016~2022년 분포' : '기준은 직전 최대 1260봉'}${q.K === 4 ? ', VIX 없이 4항목' : ''}.`;
+      $('lowNote').textContent = ($('lowNote').textContent + ' ' + nt).trim();
     } else if (k === 'OBV') {
       const a = obvOf(s); line('obv', c, a, MAC[0], 1, { priceFormat: { type: 'volume' } }); IND.low.OBV = { a };
     } else {
@@ -981,6 +1028,13 @@ const precOf = s => { const c = Math.abs(s.c[s.c.length - 1]); return c >= 10000
 const NF = {};
 const fmtP = p => { const nf = NF[p] || (NF[p] = new Intl.NumberFormat('en-US', { minimumFractionDigits: p, maximumFractionDigits: p })); return x => x == null || !isFinite(x) ? '–' : nf.format(x); };
 const legItems = items => items.map(([k, v, c]) => mk('span', c ? { style: `color:${c}` } : {}, [document.createTextNode(`${k}: ${v}`)]));
+// 불안 지수 범례: 그 봉 값·구간·그 구간의 과거 큰 봉 비율. 마지막 봉이면 다음 봉용 값도
+function uLeg(q, i, last) {
+  const r = z => z == null || q.rates[z] == null ? '' : ` · 과거 큰 봉 ${(q.rates[z] * 100).toFixed(1)}%`, f1 = x => x == null ? '–' : x.toFixed(1);
+  const it = [[`불안 U${q.K === 4 ? '(VIX 없음)' : ''}`, f1(q.u[i]) + (q.u[i] == null ? '' : ` · ${q.zone(q.u[i]) + 1}구간` + r(q.zone(q.u[i]))), MAC[0]]];
+  if (i === last && q.next != null) it.push(['다음 봉', `${f1(q.next)} · ${q.zone(q.next) + 1}구간` + r(q.zone(q.next)), MAC[1]]);
+  return it;
+}
 function legend(p) {
   const s = cur(); let i = s.time.length - 1;
   if (p && p.time) { const k = s.time.indexOf(p.time); if (k >= 0) i = k; }
@@ -1005,6 +1059,7 @@ function legend(p) {
       : k === 'WR' ? [[`WR(${lo.n})`, n2(lo.w[i]), MAC[0]]]
       : k === 'ATR' ? [[`ATR(${lo.n})`, fmtP(Math.max(2, precOf(s)))(lo.a[i]), MAC[0]]]
       : k === 'OBV' ? [['OBV', fmtV(lo.a[i]), MAC[0]]]
+      : k === 'U' ? uLeg(lo, i, s.c.length - 1)
       : [[`${lo.m.n} · ${lo.m.id}`, lo.a[i] == null ? '–' : (+lo.a[i]).toLocaleString('en-US', { maximumFractionDigits: 3 }), MAC[0]]];
     LOW[k].leg.replaceChildren(...legItems(items));
   }
