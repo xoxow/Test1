@@ -13,6 +13,7 @@ import android.os.Looper;
 import android.view.Gravity;
 import android.view.View;
 import android.view.WindowInsets;
+import android.view.WindowInsetsController;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -193,6 +194,21 @@ public class MainActivity extends Activity {
 
     /** 페이지가 CandleNative.get(id, url)로 부르면 받아서 window.__nativeDone(id, ok, text)로 돌려준다. */
     class Bridge {
+        // 차트 전체화면: 상태 표시줄·내비게이션 바를 숨긴다(가장자리에서 밀면 잠깐 나타남)
+        @JavascriptInterface
+        public void immersive(boolean on) {
+            runOnUiThread(() -> {
+                if (Build.VERSION.SDK_INT >= 30) {
+                    WindowInsetsController c = getWindow().getInsetsController();
+                    if (c == null) return;
+                    if (on) { c.hide(WindowInsets.Type.systemBars()); c.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE); }
+                    else c.show(WindowInsets.Type.systemBars());
+                } else {
+                    getWindow().getDecorView().setSystemUiVisibility(on ? (View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_LAYOUT_STABLE) : 0);
+                }
+            });
+        }
+
         @JavascriptInterface
         public void get(String id, String url) {
             net.execute(() -> {

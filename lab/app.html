@@ -51,7 +51,7 @@ button,select,input{font:inherit;color:inherit}
 body[data-tab=chart] .view{gap:0}
 .chead{padding-bottom:8px}
 .chart.bn+.chart.bn{border-top:1px solid var(--line)}
-.ch-vol{flex:0 0 90px;min-height:90px}
+.ch-vol{flex:0 0 var(--ph,90px);min-height:var(--ph,90px)}
 #pane-chart-gap{display:none}
 .legend span{white-space:nowrap}
 .row3e{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -81,7 +81,7 @@ h3{font-size:13px;margin:0;color:var(--mute);font-weight:600}
 .warn{color:var(--warn)}
 .chart{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .ch-main{flex:1 1 0;min-height:300px}
-.ch-low{flex:0 0 140px;min-height:140px}
+.ch-low{flex:0 0 var(--ph,140px);min-height:var(--ph,140px)}
 .ch-low[hidden]{display:none}
 /* 십자선 정보 창: 십자선 봉의 시고저종·등락·진폭·변동성. 손가락 반대쪽 위에 뜬다 */
 .xtip{position:absolute;top:44px;z-index:4;pointer-events:none;background:color-mix(in srgb,var(--panel) 92%,transparent);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:11.5px;line-height:1.55;font-variant-numeric:tabular-nums;display:grid;grid-template-columns:auto auto;gap:0 12px;min-width:150px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
@@ -89,6 +89,44 @@ h3{font-size:13px;margin:0;color:var(--mute);font-weight:600}
 /* 봉마감 카운트다운: 가격축의 현재가 표시 바로 아래 */
 .cdown{position:absolute;z-index:3;padding:0 6px;border-radius:2px;pointer-events:none;color:#fff;font-size:11px;line-height:16px;text-align:center;font-variant-numeric:tabular-nums}
 .cdown[hidden]{display:none}
+/* 봉 막대: 왼쪽은 봉 간격(넘치면 옆으로 밀기), 오른쪽 끝은 도구 묶음(늘 보임) */
+.tfbar{overflow:visible}
+.tfs{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tfs::-webkit-scrollbar{display:none}
+.tools{flex:none;display:flex;align-items:center;padding-left:4px;border-left:1px solid var(--line)}
+.tools select{width:auto;min-height:30px;padding:2px 2px;font-size:12px;border:0;background:transparent;color:var(--mute)}
+.tfbar .tools button{padding:0 6px;display:flex;align-items:center}
+#drawBtn[aria-pressed=true],#fsBtn[aria-pressed=true]{color:var(--acc)}
+/* 지표 창 묶음: 평소에는 없는 것처럼(display:contents), 전체화면에서는 넘치면 이 묶음만 스크롤 */
+.subs{display:contents}
+.subs>.chart.bn:first-child{border-top:1px solid var(--line)}
+.grip{position:absolute;top:0;right:92px;width:64px;height:14px;z-index:4;cursor:ns-resize;touch-action:none}
+.grip::after{content:"";position:absolute;left:18px;right:18px;top:3px;height:3px;border-radius:2px;background:var(--line)}
+.grip:hover::after,.grip.on::after{background:var(--acc)}
+/* 메인 창 위 덧그림: 그리기 · 화면 최고/최저 · 최신으로 */
+.drawsvg{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:hidden}
+.drawsvg text{font:11px Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.hl{position:absolute;z-index:2;pointer-events:none;font-size:11px;color:var(--ink);opacity:.8;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:14px}
+.hl[hidden]{display:none}
+.golive{position:absolute;bottom:10px;z-index:4;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:17px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.golive[hidden]{display:none}
+.drawbar{position:absolute;left:6px;top:48px;z-index:5;display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:2px}
+.drawbar[hidden]{display:none}
+.drawbar button{width:34px;height:34px;border:0;border-radius:4px;background:none;color:var(--mute);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.drawbar button[aria-pressed=true]{color:var(--acc);background:var(--line)}
+.prgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;margin-top:6px}
+/* 전체화면: 차트 묶음만 화면 가득 */
+body.fs{overflow:hidden}
+body.fs header.top,body.fs nav.tabs,body.fs aside{display:none!important}
+body.fs main.view>section[data-pane=chart]{display:flex!important;flex-direction:column;position:fixed;inset:0;z-index:60;background:var(--bg);overflow:hidden;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+body.fs #qHead{flex-direction:row;align-items:center;gap:10px;padding:4px 8px}
+body.fs .qtop{display:flex;align-items:center}
+body.fs #qStats,body.fs #qOhlc,body.fs #qDate{display:none}
+body.fs .qleft{flex-direction:row;align-items:baseline;gap:8px}
+body.fs .qpx{font-size:18px}
+body.fs .ch-main{flex:1 1 0!important;height:auto!important;min-height:50%!important}
+body.fs .subs{display:flex;flex-direction:column;flex:0 1 auto;min-height:0;overflow-y:auto}
+body.fs .subs>.chart{flex:none}
 .xtip dt{color:var(--mute)}.xtip dd{margin:0;text-align:right}
 .xtip .hd{grid-column:1/-1;color:var(--mute);margin-bottom:2px}
 .ch-eq{flex:1 1 0;min-height:260px}
@@ -142,8 +180,8 @@ body[data-tab=chart] .view,body[data-tab=cmp] .view,body[data-tab=ev] .view{orde
 body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{border-bottom:0;border-top:1px solid var(--line)}
 .daybox{order:-1}
 .ch-main{flex:none;height:clamp(256px,calc(100vh - 330px),520px);height:clamp(256px,calc(100svh - 330px),520px)}
-.ch-vol{flex:none;height:84px;min-height:84px}
-.ch-low{flex:none;height:120px;min-height:120px}
+.ch-vol{flex:none;height:var(--ph,84px);min-height:var(--ph,84px)}
+.ch-low{flex:none;height:var(--ph,120px);min-height:var(--ph,120px)}
 .qpx{font-size:26px}
 .ch-eq{flex:none;height:300px}
 }
@@ -172,6 +210,12 @@ body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{bord
             <label class="f">MA 2<input type="number" id="maP2" min="2" max="400" step="1" inputmode="numeric"></label>
             <label class="f">MA 3<input type="number" id="maP3" min="2" max="400" step="1" inputmode="numeric"></label>
           </div></div>
+          <div><h3>지표 값</h3><div class="prgrid">
+            <label class="f">EMA<input id="pr-EMA" autocomplete="off"></label><label class="f">BOLL<input id="pr-BOLL" autocomplete="off"></label>
+            <label class="f">MACD<input id="pr-MACD" autocomplete="off"></label><label class="f">RSI<input id="pr-RSI" autocomplete="off"></label>
+            <label class="f">KDJ<input id="pr-KDJ" autocomplete="off"></label><label class="f">WR<input id="pr-WR" autocomplete="off"></label>
+            <label class="f">ATR<input id="pr-ATR" autocomplete="off"></label>
+          </div><p class="note" style="margin-top:4px">쉼표로 구분 · 기간 2~400 · BOLL 두 번째 값(배수) 0.1~5 · EMA·RSI는 1~3개</p></div>
           <label class="f">차트 위 이벤트 종류<select id="cEv">
             <option value="t1">주요 예정 지표 (FOMC·고용·CPI)</option>
             <option value="pre">사전 점수 상위 (그때 알 수 있던 정보만)</option>
@@ -257,14 +301,29 @@ body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{bord
           <div class="qline" id="qOhlc"></div>
         </div>
         <div class="tfbar" id="tfBar" role="group" aria-label="봉">
-          <button data-iv="1m">1분</button><button data-iv="5m">5분</button><button data-iv="15m">15분</button><button data-iv="1h">1시간</button><button data-iv="4h">4시간</button><button data-iv="1d">1일</button>
-          <span class="note" id="liveNote" aria-live="polite"></span>
+          <div class="tfs"><button data-iv="1m">1분</button><button data-iv="5m">5분</button><button data-iv="15m">15분</button><button data-iv="1h">1시간</button><button data-iv="4h">4시간</button><button data-iv="1d">1일</button>
+          <span class="note" id="liveNote" aria-live="polite"></span></div>
+          <div class="tools">
+            <select id="cType" aria-label="차트 종류"><option value="candle">캔들</option><option value="ha">HA</option><option value="bar">바</option><option value="line">선</option><option value="area">영역</option></select>
+            <select id="cScale" aria-label="가격 눈금"><option value="normal">일반</option><option value="log">로그</option><option value="pct">%</option></select>
+            <button id="drawBtn" aria-label="그리기 도구" title="그리기 도구" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></button>
+            <button id="fsBtn" aria-label="전체화면" title="전체화면" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+          </div>
         </div>
-        <div class="chart bn ch-main"><div class="legend" id="maLeg"></div><div class="xtip" id="xTip" hidden></div><div class="cdown" id="cDown" hidden></div><div id="cMain" style="position:absolute;inset:0"></div></div>
-        <div class="chart bn ch-vol"><div class="legend" id="volLeg"></div><div id="cVolEl" style="position:absolute;inset:0"></div></div>
+        <div class="chart bn ch-main"><div class="legend" id="maLeg"></div><div class="xtip" id="xTip" hidden></div><div class="cdown" id="cDown" hidden></div><div id="cMain" style="position:absolute;inset:0"></div>
+          <svg class="drawsvg" id="drawSvg" aria-hidden="true"></svg><div class="hl" id="hlHi" hidden></div><div class="hl" id="hlLo" hidden></div>
+          <button class="golive" id="goLive" hidden aria-label="최신 봉으로" title="최신 봉으로">»</button>
+          <div class="drawbar" id="drawBar" hidden role="toolbar" aria-label="그리기">
+            <button data-draw="h" aria-pressed="false" aria-label="수평선" title="수평선"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/></svg></button>
+            <button data-draw="t" aria-pressed="false" aria-label="추세선" title="추세선"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="5" r="1.6"/></svg></button>
+            <button data-draw="r" aria-pressed="false" aria-label="측정" title="측정(가격 범위)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4"/></svg></button>
+            <button id="drUndo" aria-label="되돌리기" title="되돌리기"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-3"/></svg></button>
+            <button id="drClear" aria-label="모두 지우기" title="모두 지우기"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
+          </div></div>
+        <div class="subs" id="subPanes"><div class="chart bn ch-vol"><div class="legend" id="volLeg"></div><div id="cVolEl" style="position:absolute;inset:0"></div></div></div>
         <div class="indbar" id="indBar" role="group" aria-label="지표">
-          <button data-main="ma">MA</button><button data-main="boll">BOLL</button><button data-main="ev">이벤트</button><span class="sep" aria-hidden="true"></span>
-          <button data-sub="MACD">MACD</button><button data-sub="RSI">RSI</button><button data-sub="KDJ">KDJ</button><button data-sub="WR">WR</button>
+          <button data-main="ma">MA</button><button data-main="ema">EMA</button><button data-main="boll">BOLL</button><button data-main="sar">SAR</button><button data-main="vwap">VWAP</button><button data-main="ev">이벤트</button><span class="sep" aria-hidden="true"></span>
+          <button data-sub="MACD">MACD</button><button data-sub="RSI">RSI</button><button data-sub="KDJ">KDJ</button><button data-sub="WR">WR</button><button data-sub="ATR">ATR</button><button data-sub="OBV">OBV</button>
           <select id="cMacro" aria-label="거시 지표"><option value="" id="cMacroOff">거시 지표</option></select>
         </div>
       </section>
@@ -482,7 +541,8 @@ function startLive() {
         live.raf = 0; if (gen !== live.gen) return;
         if (live.full || Date.now() - live.rerender > 30000) { live.full = false; live.rerender = Date.now(); renderChart(false); return; }
         const i = s.time.length - 1;
-        if (ser.px) ser.px.s.update({ time: s.time[i], open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] });
+        if (ser.px) ser.px.s.update(pxPoint(s, i));
+        if (live.pxLine && live.t) live.pxLine.applyOptions({ price: s.c[i], color: s.c[i] >= s.o[i] ? live.t.up : live.t.dn });   // 헤이킨아시의 실제 현재가 선
         if (ser.vol && live.t) ser.vol.s.update(volBar(s, i, live.t));
         if (!live.hover) legend({});
       });
@@ -569,11 +629,12 @@ function chartOpts() { const t = T(); return { autoSize: true, layout: { backgro
   handleScroll: { mouseWheel: true, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: false },
   handleScale: { mouseWheel: true, pinch: true, axisDoubleClickReset: true, axisPressedMouseMove: { time: true, price: true } },
   kineticScroll: { touch: true, mouse: false }, trackingMode: { exitMode: 1 } }; }
-function newChart(el, extra = {}) { const c = LightweightCharts.createChart(el, { ...chartOpts(), ...extra }); charts.push(c); return c; }
+function newChart(el, extra = {}) { const o = chartOpts(); const c = LightweightCharts.createChart(el, { ...o, ...extra, timeScale: { ...o.timeScale, ...(extra.timeScale || {}) } }); charts.push(c); return c; }   // timeScale은 합쳐야 오른쪽 여백·최소 간격이 남는다
 function retheme() { for (const c of charts) c.applyOptions(chartOpts()); renderChart(); if (state.tab === 'cmp') renderCmp(); if (lastBT) drawBT(lastBT); }
 new MutationObserver(retheme).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', retheme);
-function sync(a, b) { let busy = false; const link = (x, y) => x.timeScale().subscribeVisibleLogicalRangeChange(r => { if (busy || !r) return; busy = true; y.timeScale().setVisibleLogicalRange(r); busy = false; }); link(a, b); link(b, a); }
+// 시간 맞추기: 보이는 창끼리만(숨은 창은 폭이 0이라 범위를 못 담고, 엉뚱한 범위를 되돌려 보낸다)
+function sync(a, b) { let busy = false; const vis = c => c.chartElement().clientWidth > 0; const link = (x, y) => x.timeScale().subscribeVisibleLogicalRangeChange(r => { if (busy || !r || !vis(x) || !vis(y) || (x.__quiet || 0) > performance.now()) return; busy = true; y.timeScale().setVisibleLogicalRange(r); busy = false; }); link(a, b); link(b, a); }
 const pts = (time, arr) => time.map((t, i) => arr[i] == null ? { time: t } : { time: t, value: arr[i] });
 
 /* ---------- 상태 ---------- */
@@ -602,45 +663,87 @@ document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => showTab
 
 /* ---------- 1. 차트 (바이낸스식: 봉 막대 · 메인/거래량/지표 3단 · 지표 막대) ---------- */
 let cM, cV, ser = {}, IND = {};
+let xsync = false;   // 십자선 동기화 중에는 다른 창에서 오는 이벤트를 무시한다
+// 모든 창의 십자선 지우기: 다시 그리기 전에 부른다(남은 위치 때문에 지난 봉 범례가 뜨지 않게)
+function xClear() { if (!cM) return; xsync = true; try { for (const c of [cM, cV, ...SUBS.map(k => LOW[k].c)]) try { c.clearCrosshairPosition(); } catch (e) {} } finally { xsync = false; } live.hover = false; $('xTip').hidden = true; }
 // 지표 창: 정해진 순서로 쌓고, 켜진 것만 보인다. M = 거시 지표
-const SUBS = ['MACD', 'RSI', 'KDJ', 'WR', 'M'], LOW = {};
+const SUBS = ['MACD', 'RSI', 'KDJ', 'WR', 'ATR', 'OBV', 'M'], LOW = {};
 const MAC = ['#F0B90B', '#EB40B5', '#B385F8'];          // 이동평균 1·2·3번 색
+const EMAC = ['#26C6DA', '#FF7043', '#9CCC65'];         // EMA 1·2·3번 색 (MA와 구별)
+const SARC = '#C9CDD4', VWAPC = '#E040FB', LINEC = '#2962FF';
 const ivSel = { _v: '1d', get value() { return this._v; }, set value(v) { this._v = v; tfSync(); } };
 const tfBtns = () => [...document.querySelectorAll('#tfBar [data-iv]')];
 function tfSync() { for (const b of tfBtns()) b.setAttribute('aria-pressed', b.dataset.iv === ivSel._v); }
 // mode: all(코인) · no4h(앱 안 코인 외) · day(앱 밖 코인 외: 1일만)
 function tfLimit(mode) { for (const b of tfBtns()) b.hidden = mode === 'day' ? b.dataset.iv !== '1d' : (mode === 'no4h' && b.dataset.iv === '4h'); }
 const maPer = () => [1, 2, 3].map(k => { const v = Math.round(+prefs['ma' + k]); return v >= 2 && v <= 400 ? v : [7, 25, 99][k - 1]; });
+// 지표 값(차트 설정의 입력칸). n = 값 개수 [최소, 최대]. 기간은 정수 2~400, BOLL 배수는 0.1~5
+const PR = { EMA: { d: [7, 25, 99], n: [1, 3] }, BOLL: { d: [20, 2], n: [2, 2] }, MACD: { d: [12, 26, 9], n: [3, 3] }, RSI: { d: [6, 12, 24], n: [1, 3] }, KDJ: { d: [9, 3, 3], n: [3, 3] }, WR: { d: [14], n: [1, 1] }, ATR: { d: [14], n: [1, 1] } };
+function prParse(k, txt) {
+  const a = String(txt).split(/[,\s]+/).filter(Boolean).map(Number), r = PR[k];
+  if (a.length < r.n[0] || a.length > r.n[1]) return null;
+  for (let j = 0; j < a.length; j++) { const x = a[j]; if (k === 'BOLL' && j === 1) { if (!(x >= 0.1 && x <= 5)) return null; } else if (!(Number.isInteger(x) && x >= 2 && x <= 400)) return null; }
+  return a;
+}
+const prm = k => (prefs.pr && Array.isArray(prefs.pr[k]) && prParse(k, prefs.pr[k].join(','))) || PR[k].d;
+const ctype = () => ['candle', 'ha', 'bar', 'line', 'area'].includes(prefs.ctype) ? prefs.ctype : 'candle';
+const cscale = () => ({ normal: 0, log: 1, pct: 2 })[prefs.cscale] ?? 0;
 // 켜진 지표 창 목록. 예전 저장값(prefs.sub 하나)은 목록으로 옮긴다
 function subsOn() {
   if (!Array.isArray(prefs.subs)) { const o = prefs.sub || 'MACD'; prefs.subs = [o.startsWith('M:') ? 'M' : o]; if (o.startsWith('M:')) prefs.macro = o.slice(2); }
   return SUBS.filter(k => prefs.subs.includes(k) && (k !== 'M' || M[prefs.macro]));
 }
 function toggleSub(k, on) { const a = subsOn().filter(x => x !== k); if (on ?? !subsOn().includes(k)) a.push(k); savePref('subs', a); indSync(); renderChart(); }
-const onMain = k => k === 'ma' ? prefs.ma !== false : k === 'boll' ? !!prefs.boll : prefs.evOn !== false;
+const onMain = k => k === 'ma' ? prefs.ma !== false : k === 'ev' ? prefs.evOn !== false : !!prefs[k];
 function indSync() {
   for (const b of document.querySelectorAll('#indBar [data-main]')) b.setAttribute('aria-pressed', onMain(b.dataset.main));
+  document.querySelector('#indBar [data-main="vwap"]').hidden = !cur().intraday;   // VWAP은 분봉에서만
   const on = subsOn();
   for (const b of document.querySelectorAll('#indBar [data-sub]')) b.setAttribute('aria-pressed', on.includes(b.dataset.sub));
   const m = $('cMacro'); m.value = on.includes('M') ? prefs.macro : ''; m.classList.toggle('on', !!m.value);
   $('cMacroOff').textContent = m.value ? '거시 지표 끄기' : '거시 지표';
-  for (const k of SUBS) if (LOW[k]) LOW[k].box.hidden = !on.includes(k);
+  // 새로 보이게 된 창: 크기가 잡히는 동안(0.5초) 그 창의 범위 변화는 메인으로 넘기지 않고, 그 뒤 메인 창 범위로 맞춘다
+  const fresh = [];
+  for (const k of SUBS) if (LOW[k]) { const show = on.includes(k); if (show && LOW[k].box.hidden) { LOW[k].c.__quiet = performance.now() + 500; fresh.push(k); } LOW[k].box.hidden = !show; }
+  if (cM && fresh.length) { const end = performance.now() + 520, fit = () => { const r = cM.timeScale().getVisibleLogicalRange(); if (r) for (const k of fresh) LOW[k].c.timeScale().setVisibleLogicalRange(r); if (performance.now() < end) requestAnimationFrame(fit); }; fit(); setTimeout(fit, 540); }   // 그동안 매 화면 메인 범위로
   // 시간축은 보이는 창 중 맨 아래 하나에만
   const last = on[on.length - 1];
   if (cV) { cV.applyOptions({ timeScale: { visible: !last } }); for (const k of SUBS) LOW[k].c.applyOptions({ timeScale: { visible: k === last } }); }
 }
+// 창 높이 조절 손잡이: 창 위 경계를 위로 끌면 그 창이 커진다. 창별로 저장
+function addGrip(box, key) {
+  const g = mk('div', { cls: 'grip', role: 'separator', 'aria-label': '창 높이 조절', title: '끌어서 창 높이 조절' }); box.prepend(g);
+  const ph = (prefs.ph || {})[key]; if (ph >= 60 && ph <= 400) box.style.setProperty('--ph', ph + 'px');
+  g.addEventListener('pointerdown', e => {
+    e.preventDefault(); g.setPointerCapture(e.pointerId); g.classList.add('on');
+    const y0 = e.clientY, h0 = box.getBoundingClientRect().height; let h = h0;
+    const mv = ev => { h = Math.max(60, Math.min(400, Math.round(h0 - (ev.clientY - y0)))); box.style.setProperty('--ph', h + 'px'); };
+    const up = () => { g.classList.remove('on'); g.removeEventListener('pointermove', mv); g.removeEventListener('pointerup', up); g.removeEventListener('pointercancel', up); prefs.ph = { ...(prefs.ph || {}), [key]: h }; save(); };
+    g.addEventListener('pointermove', mv); g.addEventListener('pointerup', up); g.addEventListener('pointercancel', up);
+  });
+}
+// 전체화면: 차트 묶음만 화면 가득. 뒤로 가기로 나오도록 기록을 하나 쌓는다
+function setFs(on, fromPop) {
+  if (on === document.body.classList.contains('fs')) return;
+  document.body.classList.toggle('fs', on); $('fsBtn').setAttribute('aria-pressed', on);
+  try { if (window.CandleNative && CandleNative.immersive) CandleNative.immersive(on); } catch (e) {}
+  if (on) history.pushState({ fs: 1 }, '', location.hash);
+  else if (!fromPop && history.state && history.state.fs) history.back();
+}
+addEventListener('popstate', () => setFs(false, true));
 function initChart() {
   fillSymSelect($('cSym'), state.sym);
   for (const m of L.macro) $('cMacro').append(mk('option', { value: m.id, text: m.n }));
   maPer().forEach((v, k) => $('maP' + (k + 1)).value = v);
   cM = newChart($('cMain'), { timeScale: { visible: false } });
   cV = newChart($('cVolEl'), { timeScale: { visible: false } });
-  const bar = $('indBar');
+  addGrip($('cVolEl').closest('.chart'), 'vol');
   for (const k of SUBS) {
     const leg = mk('div', { cls: 'legend' }), el = mk('div', { style: 'position:absolute;inset:0' }), box = mk('div', { cls: 'chart bn ch-low' }, [leg, el]);
-    box.dataset.low = k; el.id = 'cLow-' + k; box.hidden = true; bar.before(box);
+    box.dataset.low = k; el.id = 'cLow-' + k; box.hidden = true; $('subPanes').append(box); addGrip(box, k);
     LOW[k] = { box, leg, el, c: newChart(el, { timeScale: { visible: false } }) };
   }
+  const allC = () => [cM, cV, ...SUBS.map(k => LOW[k].c)];
   sync(cM, cV); for (const k of SUBS) sync(cM, LOW[k].c);
   const lows = () => Object.fromEntries(subsOn().map(k => [k, LOW[k].c]));
   window.__labCharts = { main: cM, vol: cV, get low() { return Object.values(lows())[0]; }, get lows() { return lows(); } };
@@ -651,57 +754,195 @@ function initChart() {
     el.addEventListener('touchend', off, { passive: true }); el.addEventListener('touchcancel', off, { passive: true });
   }
   window.__labSeriesOf = k => ({ main: ser.px, vol: ser.vol, low: Object.values(ser).find(x => x.c === window.__labCharts.low) })[k].s;   // 시험용
-  cM.subscribeClick(p => { if (p.time) showDayNews(Math.floor(p.time / 86400)); });
-  for (const c of [cM, cV, ...SUBS.map(k => LOW[k].c)]) c.subscribeCrosshairMove(p => { live.hover = !!(p && p.time); legend(p); xTip(p); });
-  $('cSym').onchange = () => { state.sym = $('cSym').value; save(); live.obj = null; renderChart(true); startLive(); };
-  for (const b of tfBtns()) b.onclick = () => { if (ivSel.value === b.dataset.iv) return; ivSel.value = b.dataset.iv; live.obj = null; renderChart(true); startLive(); };
+  cM.subscribeClick(p => { if (DR.tool || Date.now() - DR.ate < 600) return; if (p.time) showDayNews(Math.floor(p.time / 86400)); });
+  // 그리기 입력은 직접 탭을 잡는다(라이브러리 클릭은 빠른 두 번째 클릭을 삼킨다). 10px·0.5초 안에 떼면 탭
+  { const el = $('cMain'); let d = null;
+    el.addEventListener('pointerdown', e => { d = DR.tool ? { x: e.clientX, y: e.clientY, t: Date.now() } : null; }, true);
+    el.addEventListener('pointerup', e => { if (!d || !DR.tool) return; const ok = Math.hypot(e.clientX - d.x, e.clientY - d.y) < 10 && Date.now() - d.t < 500; d = null; if (!ok) return;
+      const r = el.getBoundingClientRect(); DR.ate = Date.now(); drawClick({ point: { x: e.clientX - r.left, y: e.clientY - r.top } }); }, true); }
+  // 십자선: 한 창에서 뜨면 다른 창에도 같은 시각에 세로선(가격 위치는 NaN이라 가로선은 안 그린다)
+  for (const c of allC()) c.subscribeCrosshairMove(p => {
+    if (xsync) return;
+    live.hover = !!(p && p.time); legend(p); xTip(p);
+    xsync = true;
+    try { for (const o of allC()) { if (o === c) continue; const sr = Object.values(ser).find(x => x.c === o); try { if (p && p.time && sr) o.setCrosshairPosition(NaN, p.time, sr.s); else o.clearCrosshairPosition(); } catch (e) {} } }
+    finally { xsync = false; }
+  });
+  $('cSym').onchange = () => { state.sym = $('cSym').value; save(); live.obj = null; drawTool(null); renderChart(true); startLive(); };
+  for (const b of tfBtns()) b.onclick = () => { if (ivSel.value === b.dataset.iv) return; ivSel.value = b.dataset.iv; live.obj = null; drawTool(null); renderChart(true); startLive(); };
   for (const b of document.querySelectorAll('#indBar [data-main]')) b.onclick = () => { const k = b.dataset.main; savePref(k === 'ev' ? 'evOn' : k, !onMain(k)); indSync(); renderChart(); };
   for (const b of document.querySelectorAll('#indBar [data-sub]')) b.onclick = () => toggleSub(b.dataset.sub);   // 누르면 켜고, 다시 누르면 끈다
   $('cMacro').onchange = () => { const v = $('cMacro').value; if (v) prefs.macro = v; toggleSub('M', !!v); };
   [1, 2, 3].forEach(k => $('maP' + k).onchange = () => { const v = Math.round(+$('maP' + k).value); if (v >= 2 && v <= 400) savePref('ma' + k, v); $('maP' + k).value = maPer()[k - 1]; renderChart(); });
+  for (const k in PR) { const el = $('pr-' + k); el.value = prm(k).join(','); el.onchange = () => { const a = prParse(k, el.value); if (a) { prefs.pr = { ...(prefs.pr || {}), [k]: a }; save(); renderChart(); } el.value = prm(k).join(','); }; }
+  $('cType').value = ctype(); $('cType').onchange = () => { savePref('ctype', $('cType').value); renderChart(); };
+  $('cScale').value = prefs.cscale in { normal: 1, log: 1, pct: 1 } ? prefs.cscale : 'normal';
+  $('cScale').onchange = () => { savePref('cscale', $('cScale').value); cM.priceScale('right').applyOptions({ mode: cscale() }); };
+  $('drawBtn').onclick = () => { const b = $('drawBar'); b.hidden = !b.hidden; $('drawBtn').setAttribute('aria-pressed', !b.hidden); if (b.hidden) drawTool(null); };
+  for (const b of document.querySelectorAll('#drawBar [data-draw]')) b.onclick = () => drawTool(DR.tool === b.dataset.draw ? null : b.dataset.draw);
+  $('drUndo').onclick = () => { drawTool(null); drawSave(drawList().slice(0, -1)); };
+  $('drClear').onclick = () => { drawTool(null); drawSave([]); };
+  $('goLive').onclick = () => cM.timeScale().scrollToPosition(6, false);
+  $('fsBtn').onclick = () => setFs(!document.body.classList.contains('fs'));
   if (prefs.ev && prefs.ev !== 'off') $('cEv').value = prefs.ev;
   $('cEv').onchange = () => { savePref('ev', $('cEv').value); renderChart(); };
   tfSync(); indSync();
   renderChart(true);
   startLive();
-  requestAnimationFrame(cdTick);
+  requestAnimationFrame(frameTick);
 }
-// 봉마감 카운트다운: 매 화면마다 현재가 위치를 따라가고, 글자는 초가 바뀔 때만 바꾼다(코인 실시간일 때만)
-function cdTick() {
-  requestAnimationFrame(cdTick);
-  const el = $('cDown'), cd = live.cd, s = cur();
-  const show = cd && cd.sym === state.sym && cd.iv === ivSel.value && s.src === 'binance' && ser.px && state.tab === 'chart';
+/* ---------- 그리기 (종목별 저장, 시각은 UTC 초) ---------- */
+const DR = { tool: null, pend: null, ver: 0, els: [], built: -1, sym: null, ate: 0 };
+const drawList = () => ((prefs.draw || {})[state.sym]) || [];
+function drawSave(list) { prefs.draw = { ...(prefs.draw || {}), [state.sym]: list }; save(); DR.ver++; }
+function drawTool(k) { DR.tool = k; DR.pend = null; DR.ver++; for (const b of document.querySelectorAll('#drawBar [data-draw]')) b.setAttribute('aria-pressed', b.dataset.draw === k); }
+const toU = (s, t) => s.intraday ? t - TZ : t;          // 차트 시각 → UTC 초 (분봉 차트는 현지 시각으로 밀려 있다)
+function idxOfU(s, u) {                                // UTC 초 → 그 시각을 담은 봉 번호
+  const t = s.intraday ? u + TZ : Math.floor(u / 86400) * 86400, T = s.time; let lo = 0, hi = T.length - 1;
+  if (hi < 0 || t <= T[0]) return 0;
+  while (lo < hi) { const m = (lo + hi + 1) >> 1; if (T[m] <= t) lo = m; else hi = m - 1; }
+  return lo;
+}
+function drawClick(p) {
+  if (!DR.tool || !p || !p.point || !ser.px) return false;
+  const s = cur(), n = s.time.length, lg = cM.timeScale().coordinateToLogical(p.point.x), i = Math.max(0, Math.min(n - 1, Math.round(lg == null ? n - 1 : lg))), pr = ser.px.s.coordinateToPrice(p.point.y);
+  if (pr == null) return true;
+  const pt = { u: toU(s, s.time[i]), p: pr }, tool = DR.tool;
+  if (tool === 'h') { drawTool(null); drawSave([...drawList(), { k: 'h', p: pr }]); }
+  else if (!DR.pend) { DR.pend = pt; DR.ver++; }
+  else { const a = DR.pend; drawTool(null); drawSave([...drawList(), { k: tool, a, b: pt }]); }
+  return true;
+}
+const SVGN = 'http://www.w3.org/2000/svg';
+const sv = (tag, at = {}) => { const e = document.createElementNS(SVGN, tag); for (const k in at) e.setAttribute(k, at[k]); return e; };
+function drawFrame(s, f, W, ax) {
+  const svg = $('drawSvg');
+  if (DR.built !== DR.ver || DR.sym !== state.sym) {   // 목록이 바뀌었을 때만 요소를 새로 만든다
+    DR.built = DR.ver; DR.sym = state.sym; DR.els = []; svg.replaceChildren();
+    for (const it of drawList()) {
+      const g = sv('g', { 'data-k': it.k }), e = { it, g };
+      if (it.k === 'h') { e.ln = sv('line', { stroke: '#F0B90B', 'stroke-width': 1, 'stroke-dasharray': '6 4' }); e.tx = sv('text', { fill: '#F0B90B', 'text-anchor': 'end' }); g.append(e.ln, e.tx); }
+      else if (it.k === 't') { e.ln = sv('line', { stroke: '#5EA3F7', 'stroke-width': 1.5 }); e.c1 = sv('circle', { r: 3, fill: '#5EA3F7' }); e.c2 = sv('circle', { r: 3, fill: '#5EA3F7' }); g.append(e.ln, e.c1, e.c2); }
+      else { e.rc = sv('rect', { 'stroke-width': 1 }); e.tx = sv('text', { 'text-anchor': 'middle' }); g.append(e.rc, e.tx); }
+      svg.append(g); DR.els.push(e);
+    }
+    if (DR.pend) { DR.pendEl = sv('circle', { r: 4, fill: 'none', stroke: '#F0B90B', 'stroke-width': 1.5, class: 'pend' }); svg.append(DR.pendEl); } else DR.pendEl = null;
+  }
+  const ts = cM.timeScale(), Y = p => ser.px.s.priceToCoordinate(p), X = u => ts.logicalToCoordinate(idxOfU(s, u)), plot = W - ax;
+  const set = (el, at) => { for (const k in at) { const v = String(at[k]); if (el.getAttribute(k) !== v) el.setAttribute(k, v); } };
+  for (const e of DR.els) {
+    const it = e.it;
+    if (it.k === 'h') { const y = Y(it.p); e.g.style.display = y == null ? 'none' : ''; if (y == null) continue; set(e.ln, { x1: 0, x2: plot, y1: y, y2: y }); set(e.tx, { x: plot - 4, y: y - 4 }); const t = f(it.p); if (e.tx.textContent !== t) e.tx.textContent = t; continue; }
+    const xa = X(it.a.u), xb = X(it.b.u), ya = Y(it.a.p), yb = Y(it.b.p), okc = [xa, xb, ya, yb].every(v => v != null);
+    e.g.style.display = okc ? '' : 'none'; if (!okc) continue;
+    if (it.k === 't') { set(e.ln, { x1: xa, y1: ya, x2: xb, y2: yb }); set(e.c1, { cx: xa, cy: ya }); set(e.c2, { cx: xb, cy: yb }); continue; }
+    const upc = it.b.p >= it.a.p, col = upc ? live.t.up : live.t.dn, nb = Math.abs(idxOfU(s, it.b.u) - idxOfU(s, it.a.u));
+    set(e.rc, { x: Math.min(xa, xb), y: Math.min(ya, yb), width: Math.max(1, Math.abs(xb - xa)), height: Math.max(1, Math.abs(yb - ya)), fill: col, 'fill-opacity': 0.15, stroke: col });
+    const t = `${pct(it.b.p / it.a.p - 1, 2)} · ${(upc ? '+' : '') + f(it.b.p - it.a.p)} · ${nb}봉`;
+    set(e.tx, { x: (xa + xb) / 2, y: Math.min(ya, yb) - 5, fill: col }); if (e.tx.textContent !== t) e.tx.textContent = t;
+  }
+  if (DR.pendEl && DR.pend) { const x = X(DR.pend.u), y = Y(DR.pend.p); if (x != null && y != null) set(DR.pendEl, { cx: x, cy: y }); }
+}
+// 매 화면: 봉마감 카운트다운 · 화면 최고/최저 · 최신으로 버튼 · 그림 위치
+function frameTick() {
+  requestAnimationFrame(frameTick);
+  if (state.tab !== 'chart' || !cM || !ser.px) return;
+  const s = cur(), n = s.time.length, W = $('cMain').clientWidth, ax = cM.priceScale('right').width(), f = fmtP(precOf(s)), ts = cM.timeScale(), r = ts.getVisibleLogicalRange();
+  cdTick(s, W, ax);
+  // 화면 최고·최저
+  const hiE = $('hlHi'), loE = $('hlLo');
+  const a = r ? Math.max(0, Math.ceil(r.from)) : 0, z = r ? Math.min(n - 1, Math.floor(r.to)) : -1;
+  if (z >= a) {
+    let hi = a, lo = a; for (let i = a; i <= z; i++) { if (s.h[i] > s.h[hi]) hi = i; if (s.l[i] < s.l[lo]) lo = i; }
+    const place = (el, i, price, above) => {
+      const x = ts.logicalToCoordinate(i), y = ser.px.s.priceToCoordinate(price);
+      if (x == null || y == null) { el.hidden = true; return; }
+      const left = x < (W - ax) / 2, t = left ? `← ${f(price)}` : `${f(price)} →`;
+      if (el.textContent !== t) el.textContent = t;
+      el.style.top = (above ? y - 15 : y + 1) + 'px';
+      if (left) { el.style.left = (x + 3) + 'px'; el.style.right = 'auto'; } else { el.style.left = 'auto'; el.style.right = (W - x + 3) + 'px'; }
+      el.hidden = false;
+    };
+    place(hiE, hi, s.h[hi], true); place(loE, lo, s.l[lo], false);
+  } else hiE.hidden = loE.hidden = true;
+  // 최신으로: 마지막 봉이 화면 오른쪽 밖이면
+  const gl = $('goLive'), away = !!r && r.to < n - 1;
+  if (gl.hidden === away) gl.hidden = !away;
+  if (away) gl.style.right = (ax + 8) + 'px';
+  drawFrame(s, f, W, ax);
+  const db = $('drawBar'); if (!db.hidden) { const top = $('maLeg').offsetHeight + 8 + 'px'; if (db.style.top !== top) db.style.top = top; }   // 범례가 여러 줄이면 그 아래로
+}
+// 봉마감 카운트다운: 현재가 위치를 따라가고, 글자는 초가 바뀔 때만 바꾼다(코인 실시간일 때만)
+function cdTick(s, W, ax) {
+  const el = $('cDown'), cd = live.cd;
+  const show = cd && cd.sym === state.sym && cd.iv === ivSel.value && s.src === 'binance';
   if (!show) { if (!el.hidden) el.hidden = true; return; }
-  const i = s.time.length - 1, y = ser.px.s.priceToCoordinate(s.c[i]), H = $('cMain').clientHeight, w = cM.priceScale('right').width();
+  const i = s.time.length - 1, y = ser.px.s.priceToCoordinate(s.c[i]), H = $('cMain').clientHeight;
   if (y == null || y < 0 || y > H - 30) { if (!el.hidden) el.hidden = true; return; }
   const rem = Math.max(0, Math.floor((cd.end - Date.now()) / 1000)), hh = Math.floor(rem / 3600), mm = Math.floor(rem / 60) % 60, ss = rem % 60, p2 = x => String(x).padStart(2, '0');
   const txt = hh ? `${hh}:${p2(mm)}:${p2(ss)}` : `${p2(mm)}:${p2(ss)}`;
   if (el.textContent !== txt) el.textContent = txt;
-  el.style.top = (y + 10) + 'px'; el.style.left = ($('cMain').clientWidth - w) + 'px';   // 현재가 표시처럼 가격축 왼쪽 끝에 붙인다
-  el.style.background = s.c[i] >= s.o[i] ? 'var(--up)' : 'var(--dn)';
+  el.style.top = (y + 10) + 'px'; el.style.left = (W - ax) + 'px';   // 현재가 표시처럼 가격축 왼쪽 끝에 붙인다
+  el.style.background = ['line', 'area'].includes(ctype()) ? LINEC : s.c[i] >= s.o[i] ? 'var(--up)' : 'var(--dn)';
   el.hidden = false;
 }
 function clearSeries(chart, keep) { for (const k in ser) if (ser[k].c === chart && !(keep || []).includes(k)) { chart.removeSeries(ser[k].s); delete ser[k]; } }
 function add(key, chart, kind, opts, data) { const s = chart['add' + kind + 'Series'](opts); s.setData(data); ser[key] = { s, c: chart }; return s; }
 // 보조 지표
 const emaN = (a, n) => { const o = Array(a.length).fill(null), k = 2 / (n + 1); let e = null, sum = 0, c = 0; for (let i = 0; i < a.length; i++) { const x = a[i]; if (x == null) continue; if (e == null) { sum += x; if (++c === n) o[i] = e = sum / n; } else o[i] = e = x * k + e * (1 - k); } return o; };
-function macdOf(c) { const f = emaN(c, 12), sl = emaN(c, 26), dif = c.map((_, i) => f[i] != null && sl[i] != null ? f[i] - sl[i] : null), dea = emaN(dif, 9); return { dif, dea, hist: dif.map((d, i) => d != null && dea[i] != null ? d - dea[i] : null) }; }
+function macdOf(c, fa = 12, sl = 26, sg = 9) { const f = emaN(c, fa), s = emaN(c, sl), dif = c.map((_, i) => f[i] != null && s[i] != null ? f[i] - s[i] : null), dea = emaN(dif, sg); return { dif, dea, hist: dif.map((d, i) => d != null && dea[i] != null ? d - dea[i] : null) }; }
 function hhllv(s, n, i) { let hi = -Infinity, lo = Infinity; for (let j = Math.max(0, i - n + 1); j <= i; j++) { if (s.h[j] > hi) hi = s.h[j]; if (s.l[j] < lo) lo = s.l[j]; } return [hi, lo]; }
-function kdjOf(s) { const K = [], D = [], J = []; let k = 50, d = 50; for (let i = 0; i < s.c.length; i++) { if (i < 8) { K.push(null); D.push(null); J.push(null); continue; } const [hi, lo] = hhllv(s, 9, i), rsv = hi > lo ? (s.c[i] - lo) / (hi - lo) * 100 : 50; k = 2 / 3 * k + rsv / 3; d = 2 / 3 * d + k / 3; K.push(k); D.push(d); J.push(3 * k - 2 * d); } return { K, D, J }; }
+function kdjOf(s, n = 9, m1 = 3, m2 = 3) { const K = [], D = [], J = []; let k = 50, d = 50; for (let i = 0; i < s.c.length; i++) { if (i < n - 1) { K.push(null); D.push(null); J.push(null); continue; } const [hi, lo] = hhllv(s, n, i), rsv = hi > lo ? (s.c[i] - lo) / (hi - lo) * 100 : 50; k = (m1 - 1) / m1 * k + rsv / m1; d = (m2 - 1) / m2 * d + k / m2; K.push(k); D.push(d); J.push(3 * k - 2 * d); } return { K, D, J }; }
 function wrOf(s, n = 14) { return s.c.map((c, i) => { if (i < n - 1) return null; const [hi, lo] = hhllv(s, n, i); return hi > lo ? (hi - c) / (hi - lo) * 100 : 50; }); }
-const fmtV = x => x == null || !isFinite(x) ? '–' : x >= 1e9 ? (x / 1e9).toFixed(2) + 'B' : x >= 1e6 ? (x / 1e6).toFixed(2) + 'M' : x >= 1e3 ? (x / 1e3).toFixed(2) + 'K' : x.toFixed(2);
+// ATR: 참범위(TR)의 와일더 평균, 첫 값은 n개 TR의 단순평균
+function atrOf(s, n = 14) { const o = Array(s.c.length).fill(null); let a = 0; for (let i = 0; i < s.c.length; i++) { const tr = i ? Math.max(s.h[i] - s.l[i], Math.abs(s.h[i] - s.c[i - 1]), Math.abs(s.l[i] - s.c[i - 1])) : s.h[i] - s.l[i]; if (i < n) { a += tr; if (i === n - 1) o[i] = a = a / n; } else o[i] = a = (a * (n - 1) + tr) / n; } return o; }
+// OBV: 오른 봉은 거래량을 더하고 내린 봉은 뺀다(첫 봉 0)
+function obvOf(s) { const o = [0]; for (let i = 1; i < s.c.length; i++) o.push(o[i - 1] + (s.c[i] > s.c[i - 1] ? s.v[i] : s.c[i] < s.c[i - 1] ? -s.v[i] : 0)); return o; }
+// 파라볼릭 SAR (와일더, 가속 0.02씩 최대 0.2)
+function sarOf(s, step = 0.02, max = 0.2) {
+  const H = s.h, L = s.l, n = H.length, o = Array(n).fill(null); if (n < 3) return o;
+  let up = H[1] >= H[0], ep = up ? Math.max(H[0], H[1]) : Math.min(L[0], L[1]), sar = up ? Math.min(L[0], L[1]) : Math.max(H[0], H[1]), af = step; o[1] = sar;
+  for (let i = 2; i < n; i++) {
+    sar += af * (ep - sar);
+    if (up) { sar = Math.min(sar, L[i - 1], L[i - 2]); if (L[i] < sar) { up = false; sar = ep; ep = L[i]; af = step; } else if (H[i] > ep) { ep = H[i]; af = Math.min(max, af + step); } }
+    else { sar = Math.max(sar, H[i - 1], H[i - 2]); if (H[i] > sar) { up = true; sar = ep; ep = H[i]; af = step; } else if (L[i] < ep) { ep = L[i]; af = Math.min(max, af + step); } }
+    o[i] = sar;
+  }
+  return o;
+}
+// VWAP: 분봉에서 UTC 날짜가 바뀔 때마다 새로 쌓는다. 기준가 = (고+저+종)/3
+function vwapOf(s) { const o = []; let day = null, pv = 0, vv = 0; for (let i = 0; i < s.time.length; i++) { const d = Math.floor((s.time[i] - TZ) / 86400); if (d !== day) { day = d; pv = 0; vv = 0; } pv += (s.h[i] + s.l[i] + s.c[i]) / 3 * s.v[i]; vv += s.v[i]; o.push(vv > 0 ? pv / vv : null); } return o; }
+const fmtV = x => { if (x == null || !isFinite(x)) return '–'; const a = Math.abs(x), g = x < 0 ? '-' : ''; return a >= 1e9 ? g + (a / 1e9).toFixed(2) + 'B' : a >= 1e6 ? g + (a / 1e6).toFixed(2) + 'M' : a >= 1e3 ? g + (a / 1e3).toFixed(2) + 'K' : x.toFixed(2); };
+// 메인 시리즈 한 점: 차트 종류에 맞춘다. 헤이킨아시는 IND.ha에 이어서 계산
+function pxPoint(s, i) {
+  const ty = ctype();
+  if (ty === 'line' || ty === 'area') return { time: s.time[i], value: s.c[i] };
+  if (ty === 'ha') { const h = IND.ha || (IND.ha = []), pv = i ? h[i - 1] : null, c = (s.o[i] + s.h[i] + s.l[i] + s.c[i]) / 4, o = pv ? (pv.open + pv.close) / 2 : (s.o[i] + s.c[i]) / 2; return h[i] = { time: s.time[i], open: o, high: Math.max(s.h[i], o, c), low: Math.min(s.l[i], o, c), close: c }; }
+  return { time: s.time[i], open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] };
+}
 function renderChart(fit) {
   if (!cM) return; const s = cur(), t = T(); live.t = t;
   const all = [cM, cV, ...SUBS.map(k => LOW[k].c)];
   for (const c of all) c.applyOptions({ timeScale: { timeVisible: !!s.intraday, secondsVisible: false } });
-  for (const c of all) clearSeries(c); IND = { low: {} };
+  xClear();
+  for (const c of all) clearSeries(c); IND = { low: {} }; live.pxLine = null;
   for (const c of all) c.priceScale('right').applyOptions({ autoScale: true });   // 가격축을 끌어 바꾼 배율은 다시 그릴 때 풀린다
+  cM.priceScale('right').applyOptions({ mode: cscale() });
+  document.querySelector('#indBar [data-main="vwap"]').hidden = !s.intraday;
   const prec = precOf(s); window.__pxPrecision = prec;
-  add('px', cM, 'Candlestick', { upColor: t.up, downColor: t.dn, borderVisible: false, wickUpColor: t.up, wickDownColor: t.dn, priceLineVisible: true, priceLineStyle: 2, priceLineWidth: 1, priceFormat: { type: 'price', precision: prec, minMove: 10 ** -prec } },
-    s.time.map((tm, i) => ({ time: tm, open: s.o[i], high: s.h[i], low: s.l[i], close: s.c[i] })));
-  const line = (k, chart, arr, color, w = 1) => add(k, chart, 'Line', { color, lineWidth: w, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false }, pts(s.time, arr));
-  if (onMain('ma')) { IND.ma = maPer().map((n, k) => { const a = sma(s.c, n); line('ma' + k, cM, a, MAC[k]); return [n, a]; }); }
-  if (onMain('boll')) { const m = sma(s.c, 20), d = sd(s.c, 20), up = m.map((x, i) => x == null ? null : x + 2 * d[i]), dn = m.map((x, i) => x == null ? null : x - 2 * d[i]); line('bm', cM, m, MAC[0]); line('bu', cM, up, MAC[1]); line('bl', cM, dn, MAC[2]); IND.boll = [m, up, dn]; }
+  // 메인: 고른 차트 종류. 헤이킨아시는 봉 값이 실제 시세와 달라서 현재가 선을 실제 종가로 따로 긋는다
+  const ty = ctype(), real = ty !== 'ha', last = s.time.length - 1;
+  const kind = { candle: 'Candlestick', ha: 'Candlestick', bar: 'Bar', line: 'Line', area: 'Area' }[ty];
+  const look = ty === 'line' ? { color: LINEC, lineWidth: 2 } : ty === 'area' ? { lineColor: LINEC, topColor: 'rgba(41,98,255,.28)', bottomColor: 'rgba(41,98,255,0)', lineWidth: 2 }
+    : ty === 'bar' ? { upColor: t.up, downColor: t.dn, thinBars: false } : { upColor: t.up, downColor: t.dn, borderVisible: false, wickUpColor: t.up, wickDownColor: t.dn };
+  add('px', cM, kind, { ...look, priceLineVisible: real, lastValueVisible: real, priceLineStyle: 2, priceLineWidth: 1, priceFormat: { type: 'price', precision: prec, minMove: 10 ** -prec } }, s.time.map((_, i) => pxPoint(s, i)));
+  if (!real && last >= 0) live.pxLine = ser.px.s.createPriceLine({ price: s.c[last], color: s.c[last] >= s.o[last] ? t.up : t.dn, lineStyle: 2, lineWidth: 1, axisLabelVisible: true });
+  const line = (k, chart, arr, color, w = 1, extra = {}) => add(k, chart, 'Line', { color, lineWidth: w, priceLineVisible: false, lastValueVisible: false, crosshairMarkerVisible: false, ...extra }, pts(s.time, arr));
+  if (onMain('ma')) IND.ma = maPer().map((n, k) => { const a = sma(s.c, n); line('ma' + k, cM, a, MAC[k]); return [n, a]; });
+  if (onMain('ema')) IND.ema = prm('EMA').map((n, k) => { const a = emaN(s.c, n); line('ema' + k, cM, a, EMAC[k]); return [n, a]; });
+  if (onMain('boll')) { const [bn, bk] = prm('BOLL'), m = sma(s.c, bn), d = sd(s.c, bn), up = m.map((x, i) => x == null ? null : x + bk * d[i]), dn = m.map((x, i) => x == null ? null : x - bk * d[i]); line('bm', cM, m, MAC[0]); line('bu', cM, up, MAC[1]); line('bl', cM, dn, MAC[2]); IND.boll = { n: bn, k: bk, a: [m, up, dn] }; }
+  if (onMain('sar')) { IND.sar = sarOf(s); line('sar', cM, IND.sar, SARC, 1, { lineVisible: false, pointMarkersVisible: true, pointMarkersRadius: 1.5 }); }
+  if (onMain('vwap') && s.intraday) { IND.vwap = vwapOf(s); line('vwap', cM, IND.vwap, VWAPC, 1.5); }
   // 거래량 창
   if (s.v.some(x => x > 0)) { add('vol', cV, 'Histogram', { priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false }, s.time.map((tm, i) => volBar(s, i, t))); IND.vol = [sma(s.v, 5), sma(s.v, 10)]; line('v5', cV, IND.vol[0], MAC[0]); line('v10', cV, IND.vol[1], MAC[1]); }
   // 지표 창: 켜진 것마다 따로 그린다
@@ -713,21 +954,26 @@ function renderChart(fit) {
       add('low', c, 'Line', { color: MAC[0], lineWidth: 1.5, priceLineVisible: false, lineType: 1 }, pts(s.time, a.vals)); IND.low.M = { m, a: a.vals };
       $('lowNote').textContent = `${m.n}: 각 날짜에 실제로 알 수 있던 값입니다. 수집 이전 과거분은 발표까지 약 ${a.lag}일 걸린다고 가정했습니다.`;
     } else if (k === 'RSI') {
-      const r = [6, 12, 24].map(n => rsi(s.c, n)); r.forEach((a, j) => line('r' + j, c, a, MAC[j])); IND.low.RSI = { r };
+      const ps = prm('RSI'), r = ps.map(n => rsi(s.c, n)); r.forEach((a, j) => line('r' + j, c, a, MAC[j])); IND.low.RSI = { r, ps };
     } else if (k === 'KDJ') {
-      const q = kdjOf(s); line('k', c, q.K, MAC[0]); line('d', c, q.D, MAC[1]); line('j', c, q.J, MAC[2]); IND.low.KDJ = { q };
+      const p = prm('KDJ'), q = kdjOf(s, ...p); line('k', c, q.K, MAC[0]); line('d', c, q.D, MAC[1]); line('j', c, q.J, MAC[2]); IND.low.KDJ = { q, p };
     } else if (k === 'WR') {
-      const w = wrOf(s); line('wr', c, w, MAC[0]); IND.low.WR = { w };
+      const [n] = prm('WR'), w = wrOf(s, n); line('wr', c, w, MAC[0]); IND.low.WR = { w, n };
+    } else if (k === 'ATR') {
+      const [n] = prm('ATR'), a = atrOf(s, n); line('atr', c, a, MAC[0], 1, { priceFormat: { type: 'price', precision: Math.max(2, prec), minMove: 10 ** -Math.max(2, prec) } }); IND.low.ATR = { a, n };
+    } else if (k === 'OBV') {
+      const a = obvOf(s); line('obv', c, a, MAC[0], 1, { priceFormat: { type: 'volume' } }); IND.low.OBV = { a };
     } else {
-      const q = macdOf(s.c);
+      const p = prm('MACD'), q = macdOf(s.c, ...p);
       add('mh', c, 'Histogram', { priceLineVisible: false, lastValueVisible: false }, s.time.map((tm, i) => q.hist[i] == null ? { time: tm } : { time: tm, value: q.hist[i], color: q.hist[i] >= 0 ? t.up : t.dn }));
-      line('dif', c, q.dif, MAC[0]); line('dea', c, q.dea, MAC[1]); IND.low.MACD = { q };
+      line('dif', c, q.dif, MAC[0]); line('dea', c, q.dea, MAC[1]); IND.low.MACD = { q, p };
     }
   }
   if (s.intraday) { ser.px.s.setMarkers([]); $('evNote').textContent = '이벤트 표시는 일봉에서만 합니다.'; }
   else if (!onMain('ev')) { ser.px.s.setMarkers([]); $('evNote').textContent = '이벤트 표시가 꺼져 있습니다. 아래 지표 막대의 "이벤트"로 켭니다.'; }
   else ser.px.s.setMarkers(evMarkers(s, t));
   if (fit) { const n = s.time.length; cM.timeScale().setVisibleLogicalRange({ from: n - 120, to: n + 4 }); }
+  DR.ver++;   // 봉이 바뀌면 그림 위치·봉 수도 다시
   legend({}); renderStats();
 }
 // 가격 자릿수: 종목 가격대에 맞춘다 (머리 가격과 가격축이 같은 자릿수)
@@ -744,16 +990,21 @@ function legend(p) {
   $('qDate').textContent = s.intraday ? fmtT(s.time[i]) : fmtD(s.d[i]);
   $('qOhlc').textContent = `시 ${f(s.o[i])} · 고 ${f(s.h[i])} · 저 ${f(s.l[i])} · 종 ${f(s.c[i])}`;
   const g = x => f(x);
+  const B = IND.boll;
   $('maLeg').replaceChildren(...legItems([...(IND.ma || []).map(([n, a], k) => [`MA(${n})`, g(a[i]), MAC[k]]),
-    ...(IND.boll ? [['BOLL(20,2) MB', g(IND.boll[0][i]), MAC[0]], ['UP', g(IND.boll[1][i]), MAC[1]], ['DN', g(IND.boll[2][i]), MAC[2]]] : [])]));
+    ...(IND.ema || []).map(([n, a], k) => [`EMA(${n})`, g(a[i]), EMAC[k]]),
+    ...(B ? [[`BOLL(${B.n},${B.k}) MB`, g(B.a[0][i]), MAC[0]], ['UP', g(B.a[1][i]), MAC[1]], ['DN', g(B.a[2][i]), MAC[2]]] : []),
+    ...(IND.sar ? [['SAR', g(IND.sar[i]), SARC]] : []), ...(IND.vwap ? [['VWAP', g(IND.vwap[i]), VWAPC]] : [])]));
   $('volLeg').replaceChildren(...legItems(IND.vol ? [['VOL', fmtV(s.v[i])], ['MA(5)', fmtV(IND.vol[0][i]), MAC[0]], ['MA(10)', fmtV(IND.vol[1][i]), MAC[1]]] : [['VOL', '거래량 없음']]));
   const n2 = x => x == null ? '–' : x.toFixed(2);
   for (const k of SUBS) {
     const lo = (IND.low || {})[k]; if (!lo) { LOW[k] && LOW[k].leg.replaceChildren(); continue; }
-    const items = k === 'MACD' ? [['MACD(12,26,9) DIF', g(lo.q.dif[i]), MAC[0]], ['DEA', g(lo.q.dea[i]), MAC[1]], ['MACD', g(lo.q.hist[i])]]
-      : k === 'RSI' ? lo.r.map((a, j) => [`RSI(${[6, 12, 24][j]})`, n2(a[i]), MAC[j]])
-      : k === 'KDJ' ? [['KDJ(9,3,3) K', n2(lo.q.K[i]), MAC[0]], ['D', n2(lo.q.D[i]), MAC[1]], ['J', n2(lo.q.J[i]), MAC[2]]]
-      : k === 'WR' ? [['WR(14)', n2(lo.w[i]), MAC[0]]]
+    const items = k === 'MACD' ? [[`MACD(${lo.p}) DIF`, g(lo.q.dif[i]), MAC[0]], ['DEA', g(lo.q.dea[i]), MAC[1]], ['MACD', g(lo.q.hist[i])]]
+      : k === 'RSI' ? lo.r.map((a, j) => [`RSI(${lo.ps[j]})`, n2(a[i]), MAC[j]])
+      : k === 'KDJ' ? [[`KDJ(${lo.p}) K`, n2(lo.q.K[i]), MAC[0]], ['D', n2(lo.q.D[i]), MAC[1]], ['J', n2(lo.q.J[i]), MAC[2]]]
+      : k === 'WR' ? [[`WR(${lo.n})`, n2(lo.w[i]), MAC[0]]]
+      : k === 'ATR' ? [[`ATR(${lo.n})`, fmtP(Math.max(2, precOf(s)))(lo.a[i]), MAC[0]]]
+      : k === 'OBV' ? [['OBV', fmtV(lo.a[i]), MAC[0]]]
       : [[`${lo.m.n} · ${lo.m.id}`, lo.a[i] == null ? '–' : (+lo.a[i]).toLocaleString('en-US', { maximumFractionDigits: 3 }), MAC[0]]];
     LOW[k].leg.replaceChildren(...legItems(items));
   }
