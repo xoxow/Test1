@@ -3218,35 +3218,126 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2024-03-05,2024-03-06T12:00:00Z,9,5,0,0,12.707,"2024 United States presidential election | Russian invasion of Ukraine | Meta Platforms experiences a large-scale outage of most of its services, includi"
 2024-03-06,2024-03-07T12:00:00Z,6,4,0,0,7.95,"2024 United States presidential election | Red Sea crisis | A Mexican Navy Eurocopter Panther helicopter crashes in the Pacific Ocean, killi"
 2024-03-07,2024-03-08T12:00:00Z,10,8,0,0,11.949,Myanmar civil war | Israel–Hamas war | Haitian crisis
-2024-06-07,2024-06-08T12:00:00Z,8,6,0,0,7.257,Israel–Hamas war | Yemeni Civil War | Sudanese civil war
-2024-06-08,2024-06-09T12:00:00Z,8,6,1,1.193,10.743,"Israel–Hamas war | 2021–2024 Democratic Republic of the Congo attacks | Economic impact of the Israel–Hamas war, Colombia–Israel relations"
-2024-06-09,2024-06-10T12:00:00Z,16,16,0,0,18.454,Israel–Hamas war | Insurgency in Khyber Pakhtunkhwa | Insurgency in Jammu and Kashmir
-2024-06-10,2024-06-11T12:00:00Z,21,15,0,0,26.106,Russian invasion of Ukraine | 2024 Belgian federal election | Israel–Hamas war
-2024-06-11,2024-06-12T12:00:00Z,22,14,3,3.412,26.502,"Russian invasion of Ukraine | A man self-immolates at St. Mark's Square in Zagreb, Croatia, and later dies in  | Israel–Hamas war"
-2024-06-12,2024-06-13T12:00:00Z,28,20,1,0.974,34.057,Russian invasion of Ukraine | Presidency of Javier Milei | Israel–Hamas war
-2024-06-13,2024-06-14T12:00:00Z,12,7,0,0,15.7,Israel–Hamas war | Russian invasion of Ukraine | Sudanese civil war (2023–present)
-2024-06-14,2024-06-15T12:00:00Z,15,7,0,0,21.23,Israel–Hamas war | Russo-Ukrainian War | Sudanese civil war
-2024-06-15,2024-06-16T12:00:00Z,8,7,0,0,10.861,Russian invasion of Ukraine | Israel–Hamas war | Honduran gang crackdown
-2024-06-16,2024-06-17T12:00:00Z,11,10,0,0,13.395,Russo-Ukrainian war | Islamic terrorism in Russia | Israel–Hamas war
-2024-06-17,2024-06-18T12:00:00Z,15,10,0,0,17.716,Israel–Hamas war | North Korea–Russia relations | At least 10 people are killed after two boats carrying migrants shipwreck off th
-2024-06-18,2024-06-19T12:00:00Z,18,11,2,2.219,21.54,Korean conflict | 2024 Hajj disaster | Russian invasion of Ukraine
-2024-06-19,2024-06-20T12:00:00Z,19,11,1,0.932,20.616,Israel–Hezbollah conflict | 2024 Atlantic hurricane season | N'Djamena ammunition depot explosions
-2024-06-20,2024-06-21T12:00:00Z,20,9,0,0,23.44,Russian invasion of Ukraine | 2024 Kallakurichi alcohol poisonings | Sudanese civil war
-2024-06-21,2024-06-22T12:00:00Z,19,11,1,1.026,21.085,2024 Hajj heatstroke pandemic | Israel–Hamas war | 2024 West African floods
-2024-06-22,2024-06-23T12:00:00Z,11,7,0,0,12.542,Russian invasion of Ukraine | Israel–Hamas war | A University of Illinois team lead by Joshua Wurman and Karen Kosiba confirms mo
-2024-06-23,2024-06-24T12:00:00Z,11,9,0,0,13.249,Israel–Hamas war | Russian invasion of Ukraine | 2024 Dagestan attack
-2024-06-24,2024-06-25T12:00:00Z,12,8,0,0,14.518,"Israel–Hamas war | Russian invasion of Ukraine | Officials in Blue Earth County, Minnesota, issue an evacuation warning due to fl"
-2024-06-25,2024-06-26T12:00:00Z,20,14,1,1.05,26.904,"2024 Parliament of Kenya attack, Kenya Finance Bill protests | Gun violence in the United States | Russo–Ukrainian War"
-2024-06-26,2024-06-27T12:00:00Z,17,9,0,0,21.035,2024 Bolivian coup attempt | Former Honduran President Juan Orlando Hernández is sentenced to 45 years in pri | 2024 United States House of Representatives elections in New York
-2024-06-27,2024-06-28T12:00:00Z,13,6,0,0,13.9,"2024 Pakistan heat wave | The U.S. Justice Department charges 193 people, including 76 medical professiona | Russian invasion of Ukraine"
-2024-06-28,2024-06-29T12:00:00Z,15,7,1,1.068,17.467,Russian invasion of Ukraine | Israel–Hamas war | New People's Army rebellion
-2024-06-29,2024-06-30T12:00:00Z,13,9,0,0,14.641,"Over 100,000 German protesters and 1,000 police officers clash at an Alternative | 2024 Iranian presidential election | Russian invasion of Ukraine"
+2024-03-08,2024-03-09T12:00:00Z,5,3,0,0,5.938,2024 Turkish local elections | 2024 United States presidential election | A UN fact-finding mission probe finds that the government of Iran committed viol
+2024-03-09,2024-03-10T12:00:00Z,4,2,0,0,4.633,Nineteen people are killed and seven others are missing during flash floods in v | March 2024 Irish constitutional referendums | Israel–Hamas war
+2024-03-10,2024-03-11T12:00:00Z,6,3,0,0,7.055,"Haitian crisis | The painting Head of an Old Farmer's Wife in a White Hat by Vincent van Gogh is  | Following a laboratory investigation, eight children and one adult in Zanzibar a"
+2024-03-11,2024-03-12T12:00:00Z,10,4,0,0,13.529,"Haitian crisis | Eurovision Song Contest 2024, Israel in the Eurovision Song Contest 2024 | LATAM Airlines Flight 800"
+2024-03-12,2024-03-13T12:00:00Z,19,11,0,0,24.02,2024 United States presidential election | Russian invasion of Ukraine | Israel–Hezbollah conflict
+2024-03-13,2024-03-14T12:00:00Z,10,6,0,0,10.615,"Russian invasion of Ukraine | Haitian crisis | Bulgarian Patriarch Neophyte dies in Sofia, Bulgaria, at the age of 78."
+2024-03-14,2024-03-15T12:00:00Z,7,6,0,0,7.583,Russian invasion of Ukraine | 2024 Croatian parliamentary election | Russia–United Kingdom relations
+2024-03-15,2024-03-16T12:00:00Z,8,5,1,1.093,8.695,Russian invasion of Ukraine | War in Sudan | Israel–Hamas war
+2024-03-16,2024-03-17T12:00:00Z,5,2,0,0,6.187,"A man kills three people in Levittown, Pennsylvania, United States, and escapes  | Russian invasion of Ukraine | A court in Hong Kong sentences 12 people, including actor Gregory Wong and activ"
+2024-03-17,2024-03-18T12:00:00Z,6,4,0,0,7.48,2024 Russian presidential election | Russian invasion of Ukraine | At least 21 people are killed and 38 others are injured in a traffic accident in
+2024-03-18,2024-03-19T12:00:00Z,8,5,0,0,10.101,"Israel–Hamas war | Schools across South Sudan close for the day, as an extreme heat wave is expecte | A police officer is killed and two others are injured during a shooting, over a "
+2024-03-19,2024-03-20T12:00:00Z,13,9,0,0,15.283,2024 United States presidential election | Armenia–Azerbaijan border crisis | Russian invasion of Ukraine
+2024-03-20,2024-03-21T12:00:00Z,9,6,0,0,10.224,Gang war in Haiti | 2024 Fine Gael leadership election | 2024 Indonesian general election
+2024-03-21,2024-03-22T12:00:00Z,13,7,0,0,16.04,Russian invasion of Ukraine | Vietnamese anti-corruption campaign | Spillover of the Israel–Hamas war
+2024-03-22,2024-03-23T12:00:00Z,13,9,0,0,21.448,Russian invasion of Ukraine | 2024 Crocus City Hall attack | Moro conflict
+2024-03-23,2024-03-24T12:00:00Z,6,6,0,0,7.86,Russian invasion of Ukraine | Crocus City Hall attack | 2024 United States presidential election
+2024-03-24,2024-03-25T12:00:00Z,12,7,0,0,15.092,Russian invasion of Ukraine | Assassination of Marielle Franco | 2024 Ecuadorian conflict
+2024-03-25,2024-03-26T12:00:00Z,4,1,0,0,4.077,Puerto Rico declares an epidemic of dengue fever following an increase in cases. | An investigation by Humo magazine and the website reveals that Belgian Vlaams Be | Seventeen people are killed and another is injured when a passenger van collides
+2024-03-26,2024-03-27T12:00:00Z,9,6,0,0,10.365,Francis Scott Key Bridge collapse | 2024 United States presidential election | Abortion in the United States
+2024-03-27,2024-03-28T12:00:00Z,8,7,0,0,8.936,Russian invasion of Ukraine | First Liberian Civil War | Recognition of same-sex unions in Thailand
+2024-03-28,2024-03-29T12:00:00Z,8,5,1,1.193,8.886,Israel–Hamas war | Coal phase-out | 2023–24 South-West Indian Ocean cyclone season
+2024-03-29,2024-03-30T12:00:00Z,7,5,0,0,7.782,Russian invasion of Ukraine | Harvard University removes the binding of human skin from the 19th-century book  | Japan–North Korea relations
+2024-03-30,2024-03-31T12:00:00Z,4,2,0,0,4.284,"Peruvian political crisis | Israel–Hezbollah conflict, Iran–Israel conflict during the Syrian civil war | Over 150 people are evacuated after a man holds four people hostage in a nightcl"
+2024-03-31,2024-04-01T12:00:00Z,8,5,1,1.193,9.123,2024 Turkish local elections | Ongoing severe drought in southern Africa causes around 20 million people to exp | Russian President Vladimir Putin signs a decree for a larger than normal spring 
+2024-04-01,2024-04-02T12:00:00Z,6,3,0,0,7.27,"Israel–Hamas war | Israel–Hezbollah conflict, Iran–Israel conflict during the Syrian civil war | Authorities in Amur Oblast, Russia, end the rescue operations for 13 workers who"
+2024-04-02,2024-04-03T12:00:00Z,7,7,0,0,8.913,Russian invasion of Ukraine | Viertola school shooting | Iran–Israel conflict during the Syrian civil war
+2024-04-03,2024-04-04T12:00:00Z,7,6,1,1.122,8.479,2024 Hualien earthquake | Russian invasion of Ukraine | Insurgency in Balochistan
+2024-04-04,2024-04-05T12:00:00Z,12,6,0,0,15.993,"Russian invasion of Ukraine | 2020–2024 H5N1 outbreak | Researchers at the Dark Energy Spectroscopic Instrument in Arizona, United State"
+2024-04-05,2024-04-06T12:00:00Z,7,5,1,1.193,8.584,"Russian invasion of Ukraine | Zimbabwe launches a new currency, Zimbabwe Gold, backed on gold reserves and for | 2024 New Jersey earthquake"
+2024-04-06,2024-04-07T12:00:00Z,7,6,0,0,9.63,"Around 2,500 houses are flooded and at least four people are killed after the Or | Russian invasion of Ukraine | 2024 Slovak presidential election"
+2024-04-07,2024-04-08T12:00:00Z,4,4,0,0,5.142,2024 Polish local elections | Russian invasion of Ukraine | Israel–Hamas war
+2024-04-08,2024-04-09T12:00:00Z,11,8,1,1.193,15.096,Russian invasion of Ukraine | War in Sudan | Israel–Hamas war
+2024-04-09,2024-04-10T12:00:00Z,8,8,1,1.286,8.635,"Economic impact of the Israel–Hamas war, Israel–Turkey relations | Israel–Hamas war | 2024 Lake Suviana explosion"
+2024-04-10,2024-04-11T12:00:00Z,8,5,1,1.193,9.392,Russian invasion of Ukraine | 2023–2024 video game industry layoffs | 2024 South Korean legislative election
+2024-04-11,2024-04-12T12:00:00Z,12,7,0,0,15.266,Russian invasion of Ukraine | Iran–Israel proxy conflict | Myanmar civil war
+2024-04-12,2024-04-13T12:00:00Z,13,7,1,0.943,18.546,Iran–Israel proxy conflict | Russian invasion of Ukraine | Censorship in Mali
+2024-04-13,2024-04-14T12:00:00Z,11,9,0,0,15.711,Iran–Israel proxy conflict | Russian invasion of Ukraine | 2024 Bondi Junction stabbings
+2024-04-14,2024-04-15T12:00:00Z,3,1,0,0,3.329,"Three people are injured, one critically, in a shooting at the Kuala Lumpur Inte | 2023–24 Bundesliga | Cyprus suspends Syrian asylum applications as it struggles with increasing numbe"
+2024-04-15,2024-04-16T12:00:00Z,17,7,2,2.792,23.244,War in Sudan | Tesla CEO Elon Musk announces that more than 10% of the company's global workfor | Lockheed Martin wins $17 billion defense contract from the United States to deve
+2024-04-16,2024-04-17T12:00:00Z,14,10,2,2.05,17.224,"Israeli–Palestinian conflict | European Space Agency scientists announce the discovery of Gaia BH3, the second- | World Athletics announces that they will investigate the results of Sunday's Bei"
+2024-04-17,2024-04-18T12:00:00Z,12,7,1,0.807,15.229,"Russian invasion of Ukraine | The NBA announces that it has banned Jontay Porter, a two-way player under contr | 2024 Persian Gulf floods"
+2024-04-18,2024-04-19T12:00:00Z,3,2,0,0,3.857,"In ice hockey, the National Hockey League board approves the relocation of the h | Russian invasion of Ukraine | Palestine and the United Nations"
+2024-04-19,2024-04-20T12:00:00Z,9,6,1,0.993,11.743,2024 Iran–Israel conflict | Russian invasion of Ukraine | An Iraqi Popular Mobilization Forces command post at the Kalsu military base was
+2024-04-20,2024-04-21T12:00:00Z,5,4,0,0,5.902,"Russian invasion of Ukraine | Protests occur in Tenerife, Spain, against mass tourism in the Canary Islands wh | Israel–Hamas war protests"
+2024-04-21,2024-04-22T12:00:00Z,5,4,0,0,5.444,A car veers off the track during the international Fox Hill Supercross motor rac | 2024 Maldivian parliamentary election | 2024 North Kosovo referendum
+2024-04-22,2024-04-23T12:00:00Z,10,10,0,0,11.557,Russian invasion of Ukraine | Israel–Hamas war | 2024 Maldivian parliamentary election
+2024-04-23,2024-04-24T12:00:00Z,9,6,0,0,10.134,Israel–Hamas war | Prime Minister of the United Kingdom Rishi Sunak announces that he plans to incr | English Channel migrant crossings
+2024-04-24,2024-04-25T12:00:00Z,11,4,1,0.693,12.181,Three people are injured in a stabbing at the Ysgol Dyffryn Aman school in Amman | Russian invasion of Ukraine | Human rights in Colombia
+2024-04-25,2024-04-26T12:00:00Z,10,8,0,0,13.093,2024 Kenya floods | International reactions to the Israel–Hamas war | The Scottish National Party's coalition in the Scottish government with the Scot
+2024-04-26,2024-04-27T12:00:00Z,10,4,0,0,11.957,"Israeli–Palestinian conflict | A tornado outbreak in areas near Omaha, Nebraska, United States, leads to the is | At least ten people are killed in a fire at a guesthouse in Porto Alegre, Brazil"
+2024-04-27,2024-04-28T12:00:00Z,12,7,0,0,14.857,"Russian invasion of Ukraine | A munitions truck explodes at a military base in Kampong Speu province, Cambodia | Israeli–Palestinian conflict"
+2024-04-28,2024-04-29T12:00:00Z,7,4,0,0,7.728,2024 United States presidential election | Russian invasion of Ukraine | Nicole Kidman becomes the first Australian to earn the AFI Life Achievement Awar
+2024-04-29,2024-04-30T12:00:00Z,12,9,0,0,15.065,2024 Kenya floods | Spillover of the Israel-Hamas war | 2024 Charlotte shootout
+2024-04-30,2024-05-01T12:00:00Z,14,7,0,0,16.263,"A Chinese spacecraft carrying the Shenzhou 17 crew lands back on Earth at the Do | Israel–Hamas war protests | A man attacks people with a sword after crashing a car into a house in Hainault,"
+2024-05-01,2024-05-02T12:00:00Z,18,12,0,0,24.23,Russian invasion of Ukraine | Rwanda asylum plan | International Workers' Day
+2024-05-02,2024-05-03T12:00:00Z,13,10,1,1.67,16.292,"Russian invasion of Ukraine | Israel–Hamas war protests | Economic impact of the Israel–Hamas war, Israel–Turkey relations"
+2024-05-03,2024-05-04T12:00:00Z,17,8,2,2.792,21.676,Israel–Hamas war protests | Kivu conflict | Panama bans First Quantum Minerals from extracting copper following the closure 
+2024-05-04,2024-05-05T12:00:00Z,11,5,0,0,12.506,Russian invasion of Ukraine | 2024 Kentucky Derby | The International Olympics Committee (IOC) bans Kuwait's Sheikh Ahmad Al-Fahad A
+2024-05-05,2024-05-06T12:00:00Z,16,12,0,0,21.224,Israel–Hamas war | 2024 Panamanian general election | Censorship in Israel
+2024-05-06,2024-05-07T12:00:00Z,15,8,1,1.026,19.867,Israel–Hamas war protests | Israel–Hamas war | 2024 Chadian presidential election
+2024-05-07,2024-05-08T12:00:00Z,15,11,0,0,20.167,Israel–Hamas war | Russian invasion of Ukraine | Israel–Hamas war protests
+2024-05-08,2024-05-09T12:00:00Z,15,12,0,0,19.023,"Israel–Hamas war | Russian invasion of Ukraine | Researchers at Google DeepMind announce the development of AlphaFold 3, an AI mo"
+2024-05-09,2024-05-10T12:00:00Z,16,10,2,2.386,18.173,Israeli–Palestinian conflict | Israel–Hamas war protests | Russo–Ukrainian war
+2024-05-10,2024-05-11T12:00:00Z,19,13,0,0,21.907,Israel–Hamas war protests | Russian invasion of Ukraine | Palestine and the United Nations
+2024-05-11,2024-05-12T12:00:00Z,9,5,0,0,11.018,Eurovision Song Contest 2024 | Russian invasion of Ukraine | 2024 Rio Grande do Sul floods
+2024-05-12,2024-05-13T12:00:00Z,16,11,0,0,19.986,"Russian invasion of Ukraine | 2024 Lithuanian presidential election, 2024 Lithuanian constitutional referendum | 2024 Rio Grande do Sul floods"
+2024-05-13,2024-05-14T12:00:00Z,18,9,2,3.012,22.182,Israel–Hamas war | GameStop short squeeze | Russia–United States relations
+2024-05-14,2024-05-15T12:00:00Z,22,8,3,3.28,29.615,2024 New Caledonia unrest | Russian invasion of Ukraine | 2023–2024 Georgian protests
+2024-05-15,2024-05-16T12:00:00Z,14,9,0,0,18.01,Attempted assassination of Robert Fico | Russian invasion of Ukraine | 2024 Canada wildfires
+2024-05-16,2024-05-17T12:00:00Z,14,9,1,1.193,17.342,Israel–Hamas war | Russian invasion of Ukraine | Russia–United States relations
+2024-05-17,2024-05-18T12:00:00Z,18,11,0,0,21.875,"Israel–Hamas war | Russian invasion of Ukraine | Azerbaijan–France relations, 2024 New Caledonia unrest"
+2024-05-18,2024-05-19T12:00:00Z,15,12,0,0,17.827,Israel–Hamas war | 2023–2024 Georgian protests | Myanmar civil war
+2024-05-19,2024-05-20T12:00:00Z,10,6,0,0,13.477,2024 Dominican Republic general election | Russian invasion of Ukraine | 2024 Varzaqan helicopter crash
+2024-05-20,2024-05-21T12:00:00Z,10,6,1,1.193,12.144,"Israel–Hamas war | Russian military commissariats attacks | Red Lobster, an American restaurant chain, files for Chapter 11 bankruptcy prote"
+2024-05-21,2024-05-22T12:00:00Z,14,7,1,1.193,15.182,"Israel–Hamas War | Nigerian bandit conflict | Jenny Erpenbeck wins the International Booker Prize for her novel Kairos, transl"
+2024-05-22,2024-05-23T12:00:00Z,16,11,0,0,18.334,Russian invasion of Ukraine | Russia–NATO relations | 2024 San Pedro Garza García stage collapse
+2024-05-23,2024-05-24T12:00:00Z,13,8,0,0,15.683,Russian invasion of Ukraine | Pope Francis and the Dicastery for the Causes of Saints approves the canonizatio | Kenya–United States relations
+2024-05-24,2024-05-25T12:00:00Z,16,11,0,0,19.672,Russian invasion of Ukraine | 2024 United Kingdom general election | 2024 Cannes Film Festival
+2024-05-25,2024-05-26T12:00:00Z,10,10,0,0,12.212,Russian invasion of Ukraine | Israel–Hamas war | 2023–24 DFB-Pokal
+2024-05-26,2024-05-27T12:00:00Z,13,12,0,0,14.93,"Israel–Hamas war | Tornado outbreak sequence of May 19–26, 2024 | Mali War"
+2024-05-27,2024-05-28T12:00:00Z,7,6,0,0,7.274,Russian invasion of Ukraine | 2024 Enga landslide | Red Sea crisis
+2024-05-28,2024-05-29T12:00:00Z,15,14,0,0,18.082,Israel–Hamas war | International recognition of the State of Palestine | Russian invasion of Ukraine
+2024-05-29,2024-05-30T12:00:00Z,13,8,0,0,17.826,Russian invasion of Ukraine | Israel–Hamas war | 2023–2024 Sundhnúkur eruptions
+2024-05-30,2024-05-31T12:00:00Z,17,10,0,0,20.366,Israel–Hamas War | Russian invasion of Ukraine | Israel–Hamas war protests
+2024-05-31,2024-06-01T12:00:00Z,13,8,1,1.026,16.131,Russian invasion of Ukraine | Red Sea crisis | Israel–Hamas war
+2024-06-01,2024-06-02T12:00:00Z,10,7,0,0,11.657,2024 Icelandic presidential election | Russian invasion of Ukraine | 2023–24 NHL season
+2024-06-02,2024-06-03T12:00:00Z,11,9,0,0,13.216,2024 Mexican general election | Syrian civil war | Russian invasion of Ukraine
+2024-06-03,2024-06-04T12:00:00Z,12,8,1,0.818,13.96,Major Nigerian unions Nigeria Labour Congress and Trade Union Congress begin an  | A Syrian man is arrested after throwing a Molotov cocktail at the Israeli embass | 2024 Indian heat wave
+2024-06-04,2024-06-05T12:00:00Z,8,6,0,0,9.586,"Russian invasion of Ukraine | Mexico–United States border crisis | The Kanlaon volcano in central Philippines erupts, causing evacuations and a sus"
+2024-06-05,2024-06-06T12:00:00Z,15,8,0,0,17.626,"Korean conflict | A court in Florence, Italy, convicts American journalist Amanda Knox and sentenc | 2021–2024 Democratic Republic of the Congo attacks"
+2024-06-06,2024-06-07T12:00:00Z,15,10,0,0,17.556,Israel–Hamas war | 2024 European Parliament election | Russian invasion of Ukraine
+2024-06-07,2024-06-08T12:00:00Z,8,6,0,0,8.13,Israel–Hamas war | Yemeni Civil War | Sudanese civil war
+2024-06-08,2024-06-09T12:00:00Z,8,6,1,1.12,10.044,Israel–Hamas war | Doctors Without Borders recovers 11 bodies and rescues dozens of migrants off th | 2024 French Open
+2024-06-09,2024-06-10T12:00:00Z,16,16,0,0,17.604,Israel–Hamas war | Cannabis in Slovenia | 2024 Bulgarian parliamentary election
+2024-06-10,2024-06-11T12:00:00Z,21,15,0,0,24.591,Russian invasion of Ukraine | 2024 Belgian federal election | Israel–Hamas war
+2024-06-11,2024-06-12T12:00:00Z,22,14,3,3.412,26.2,"Russian invasion of Ukraine | A man self-immolates at St. Mark's Square in Zagreb, Croatia, and later dies in  | Israel–Hamas war"
+2024-06-12,2024-06-13T12:00:00Z,28,20,1,0.974,33.647,Russian invasion of Ukraine | Presidency of Javier Milei | Israel–Hamas war
+2024-06-13,2024-06-14T12:00:00Z,12,7,0,0,15.515,Israel–Hamas war | Russian invasion of Ukraine | Sudanese civil war (2023–present)
+2024-06-14,2024-06-15T12:00:00Z,15,7,0,0,19.893,Israel–Hamas war | Russo-Ukrainian War | Sudanese civil war
+2024-06-15,2024-06-16T12:00:00Z,8,7,0,0,10.718,Russian invasion of Ukraine | Israel–Hamas war | Honduran gang crackdown
+2024-06-16,2024-06-17T12:00:00Z,11,10,0,0,13.003,Russo-Ukrainian war | Islamic terrorism in Russia | Israel–Hamas war
+2024-06-17,2024-06-18T12:00:00Z,15,10,0,0,16.812,Israel–Hamas war | Seven people are killed amid heavy rains across El Salvador. | Cannabis in Maryland
+2024-06-18,2024-06-19T12:00:00Z,18,11,2,2.219,21.02,Korean conflict | 2024 Hajj disaster | Russian invasion of Ukraine
+2024-06-19,2024-06-20T12:00:00Z,19,11,1,0.932,19.991,"Israel–Hezbollah conflict | Vandalism of Stonehenge | The National Assembly of Tajikistan approves a bill banning ""alien garments"" and"
+2024-06-20,2024-06-21T12:00:00Z,20,9,0,0,23.162,Russian invasion of Ukraine | 2024 Kallakurichi alcohol poisonings | Sudanese civil war
+2024-06-21,2024-06-22T12:00:00Z,19,11,1,1.026,20.169,2024 Hajj heatstroke pandemic | Israel–Hamas war | 2024 West African floods
+2024-06-22,2024-06-23T12:00:00Z,11,7,0,0,12.156,Russian invasion of Ukraine | Israel–Hamas war | A University of Illinois team lead by Joshua Wurman and Karen Kosiba confirms mo
+2024-06-23,2024-06-24T12:00:00Z,11,9,0,0,12.549,Israel–Hamas war | Russian invasion of Ukraine | 2024 Dagestan attack
+2024-06-24,2024-06-25T12:00:00Z,12,8,0,0,14.152,"Israel–Hamas war | Russian invasion of Ukraine | Officials in Blue Earth County, Minnesota, issue an evacuation warning due to fl"
+2024-06-25,2024-06-26T12:00:00Z,20,14,1,1.05,26.361,"2024 Parliament of Kenya attack, Kenya Finance Bill protests | Gun violence in the United States | Russo–Ukrainian War"
+2024-06-26,2024-06-27T12:00:00Z,17,9,0,0,20.859,2024 Bolivian coup attempt | Former Honduran President Juan Orlando Hernández is sentenced to 45 years in pri | 2024 United States House of Representatives elections in New York
+2024-06-27,2024-06-28T12:00:00Z,13,6,0,0,13.467,2024 Pakistan heat wave | Russian invasion of Ukraine | The Politburo of the Chinese Communist Party expels former defense ministers Li 
+2024-06-28,2024-06-29T12:00:00Z,15,7,1,1.068,17.067,Russian invasion of Ukraine | Israel–Hamas war | New People's Army rebellion
+2024-06-29,2024-06-30T12:00:00Z,13,9,0,0,14.558,"2024 Iranian presidential election | Over 100,000 German protesters and 1,000 police officers clash at an Alternative | Russian invasion of Ukraine"
 2024-06-30,2024-07-01T12:00:00Z,15,10,0,0,17.702,Russian invasion of Ukraine | 2024 French legislative election | Israel–Hamas war
 2024-07-01,2024-07-02T12:00:00Z,16,9,0,0,19.399,Syrian civil war | 2024 Atlantic hurricane season | Russian Invasion of Ukraine
-2024-07-02,2024-07-03T12:00:00Z,16,12,0,0,19.082,Israel–Hamas war | Russian invasion of Ukraine | 2024 Uttar Pradesh stampede
-2024-07-03,2024-07-04T12:00:00Z,20,11,0,0,24.354,Russian invasion of Ukraine | Israel–Hezbollah conflict | Israeli–Palestinian conflict
+2024-07-02,2024-07-03T12:00:00Z,16,12,0,0,18.957,Israel–Hamas war | Russian invasion of Ukraine | 2024 Uttar Pradesh stampede
+2024-07-03,2024-07-04T12:00:00Z,20,11,0,0,24.187,Russian invasion of Ukraine | Israel–Hezbollah conflict | Three people are killed and three others are missing after a fishing boat sinks 
 2024-07-04,2024-07-05T12:00:00Z,23,12,1,1.11,29.674,2024 United Kingdom general election | LGBT rights in Cameroon | French film director Benoît Jacquot is charged with the rapes of actresses Julia
-2024-07-05,2024-07-06T12:00:00Z,16,6,2,2.161,21.304,2024 United Kingdom general election | 2024 Iranian presidential election | Israel–Hamas war
+2024-07-05,2024-07-06T12:00:00Z,16,6,2,2.161,21.199,2024 United Kingdom general election | 2024 Iranian presidential election | Israel–Hamas war
 2024-07-06,2024-07-07T12:00:00Z,7,3,0,0,7.532,"Four people are killed and three others are injured in a mass shooting in Floren | British Prime Minister Keir Starmer officially cancels the Rwanda asylum plan, o | Israel–Hamas war"
 2024-07-07,2024-07-08T12:00:00Z,16,8,0,0,18.942,2024 French legislative election | Israel–Hamas war | 2024 North America heat waves
 2024-07-08,2024-07-09T12:00:00Z,12,10,2,2.261,13.3,Russian invasion of Ukraine | 2024 Atlantic hurricane season | M23 offensive

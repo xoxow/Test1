@@ -1,5 +1,5 @@
 {
- "last_run_utc": "2026-12-12T12:01:35+00:00",
+ "last_run_utc": "2026-12-13T09:49:28+00:00",
  "failed": [],
  "items": {
   "macro/BAMLH0A0HYM2": {
@@ -82,11 +82,11 @@
   },
   "news/crypto": {
    "ok": true,
-   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
+   "articles": 10
   },
   "news/fed": {
    "ok": true,
-   "articles": 120
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/geopolitics": {
    "ok": true,
@@ -102,43 +102,43 @@
   },
   "news/us_stocks": {
    "ok": true,
-   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
+   "articles": 98
   },
   "prices/crypto/BNBUSDT": {
    "ok": true,
-   "rows": 3323,
-   "added": 0,
-   "last": "2026-12-11"
+   "rows": 3324,
+   "added": 1,
+   "last": "2026-12-12"
   },
   "prices/crypto/BTCUSDT": {
    "ok": true,
-   "rows": 3404,
-   "added": 0,
-   "last": "2026-12-11"
+   "rows": 3405,
+   "added": 1,
+   "last": "2026-12-12"
   },
   "prices/crypto/DOGEUSDT": {
    "ok": true,
-   "rows": 2717,
-   "added": 0,
-   "last": "2026-12-11"
+   "rows": 2718,
+   "added": 1,
+   "last": "2026-12-12"
   },
   "prices/crypto/ETHUSDT": {
    "ok": true,
-   "rows": 3404,
-   "added": 0,
-   "last": "2026-12-11"
+   "rows": 3405,
+   "added": 1,
+   "last": "2026-12-12"
   },
   "prices/crypto/SOLUSDT": {
    "ok": true,
-   "rows": 2314,
-   "added": 0,
-   "last": "2026-12-11"
+   "rows": 2315,
+   "added": 1,
+   "last": "2026-12-12"
   },
   "prices/crypto/XRPUSDT": {
    "ok": true,
-   "rows": 3144,
-   "added": 0,
-   "last": "2026-12-11"
+   "rows": 3145,
+   "added": 1,
+   "last": "2026-12-12"
   },
   "prices/fx_commodity/CL=F": {
    "ok": true,
@@ -178,9 +178,9 @@
   },
   "prices/fx_commodity/KRW=X": {
    "ok": true,
-   "rows": 5976,
-   "added": 0,
-   "last": "2026-12-12"
+   "rows": 5977,
+   "added": 1,
+   "last": "2026-12-13"
   },
   "prices/index/^DJI": {
    "ok": true,
