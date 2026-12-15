@@ -3218,34 +3218,125 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2023-05-09,2023-05-10T12:00:00Z,11,8,0,0,13.808,"Arrest of Imran Khan, 2023 Pakistani protests | Israeli–Palestinian conflict | Canada–China relations"
 2023-05-10,2023-05-11T12:00:00Z,13,4,0,0,15.602,Israeli–Palestinian conflict | Poland–Russia relations | Censorship in Russia
 2023-05-11,2023-05-12T12:00:00Z,10,8,2,2.05,10.844,Russian invasion of Ukraine | Twenty-four people are injured when a temporary pedestrian bridge collapses in E | Israeli–Palestinian conflict
-2023-08-11,2023-08-12T12:00:00Z,19,8,1,0.943,19.894,2023 Hawaii wildfires | Russian invasion of Ukraine | 2023 Nigerien crisis
-2023-08-12,2023-08-13T12:00:00Z,17,10,0,0,24.73,Russian invasion of Ukraine | 2023 Ecuadorian general election | 2023 Pacific typhoon season
-2023-08-13,2023-08-14T12:00:00Z,10,4,0,0,13.741,2023 Hawaii wildfires | 2023 Argentine primary elections | Insurgency in Balochistan
-2023-08-14,2023-08-15T12:00:00Z,17,10,1,1.026,21.648,"2023 Hawaii wildfires | At least 34 miners are missing after a landslide at a jade mine in Hpakant, Myan | Russian invasion of Ukraine"
-2023-08-15,2023-08-16T12:00:00Z,14,10,3,4.328,20.34,2023 Hawaii wildfires | 2023 Sudan conflict | Economy of China
-2023-08-16,2023-08-17T12:00:00Z,20,14,2,2.4,24.215,Russian invasion of Ukraine | 2023 Sudan conflict | 2023 Hawaii wildfires
-2023-08-17,2023-08-18T12:00:00Z,14,10,1,1.05,17.144,Wildfires in 2023 | Russian invasion of Ukraine | List of earthquakes in 2023
-2023-08-18,2023-08-19T12:00:00Z,10,9,0,0,12.744,2023 Canadian wildfires | Russian invasion of Ukraine | Crime in Belgium
-2023-08-19,2023-08-20T12:00:00Z,9,6,0,0,11.618,"Russian invasion of Ukraine | 2023 Leagues Cup | Oupeye, Belgium bans gatherings of more than four people following riots. The ri"
-2023-08-20,2023-08-21T12:00:00Z,7,5,0,0,9.388,"2023 Pacific hurricane season | A magnitude 5.1 earthquake strikes Ojai, Ventura County, California, causing min | 2023 Guatemalan general election"
-2023-08-21,2023-08-22T12:00:00Z,12,8,2,2.303,13.819,"Russian invasion of Ukraine | 2023 Hawaii wildfires | Somalia orders its telecommunication companies to block 1xBet, Telegram and TikT"
-2023-08-22,2023-08-23T12:00:00Z,9,8,0,0,11.977,2023 Thai general election | Russian invasion of Ukraine | 15th BRICS summit
-2023-08-23,2023-08-24T12:00:00Z,14,10,0,0,16.799,Russian invasion of Ukraine | Eight people are killed and several others are injured when a bus drives off the | Immigration to Germany
-2023-08-24,2023-08-25T12:00:00Z,12,8,0,0,14.269,Georgia election racketeering prosecution | Adass Israel School sex abuse scandal | Chess World Cup 2023
-2023-08-25,2023-08-26T12:00:00Z,8,4,2,2.303,10.896,Finland–Russia relations | 2023 Nigerien crisis | British Museum director Hartwig Fischer resigns after insufficient investigation
-2023-08-26,2023-08-27T12:00:00Z,19,9,1,1.107,21.814,2023 Gabonese general election | Russian invasion of Ukraine | 2023 Hawaii wildfires
-2023-08-27,2023-08-28T12:00:00Z,9,7,0,0,9.974,Israel–Libya relations | 2023 U.S. National Gymnastics Championships | 2023 Atlantic hurricane season
-2023-08-28,2023-08-29T12:00:00Z,13,11,1,1.026,13.782,Russian Invasion of Ukraine | A Chilean court upholds the prison sentences ranging from eight to 25 years for  | 2024 Taiwanese presidential election
-2023-08-29,2023-08-30T12:00:00Z,8,6,0,0,10.568,"2023 Atlantic hurricane season | Russian invasion of Ukraine | In a study published in the journal Emerging Infectious Diseases, Australian doc"
-2023-08-30,2023-08-31T12:00:00Z,15,13,2,2.718,18.456,Russian invasion of Ukraine | 2023 Atlantic hurricane season | Syrian civil war
-2023-08-31,2023-09-01T12:00:00Z,8,5,0,0,8.936,"Fifteen people are killed in a fire at a clothing factory in Quezon City, Philip | Five people are killed and two others are injured when a passenger train collide | Aftermath of the January 6 United States Capitol attack"
-2023-09-01,2023-09-02T12:00:00Z,14,10,1,0.943,15.147,Syrian civil war | Five people are killed when an outdoor lift cable snaps and falls into a ravine  | Algeria–Morocco relations
-2023-09-02,2023-09-03T12:00:00Z,7,6,0,0,8.205,Russian invasion of Ukraine | Indian space programme | 2023 Eritrean clashes in Tel Aviv
-2023-09-03,2023-09-04T12:00:00Z,9,7,0,0,12.349,Syrian civil war | Russian invasion of Ukraine | Aftermath of the 2023 Guatemalan general election
+2023-05-12,2023-05-13T12:00:00Z,9,7,1,0.974,9.53,A court in the Philippines dismisses the second of three drug charges against fo | Israeli–Palestinian conflict | Insurgency in Balochistan
+2023-05-13,2023-05-14T12:00:00Z,12,9,0,0,15.146,Israeli–Palestinian conflict | Russian invasion of Ukraine | 2023 Mauritanian parliamentary election
+2023-05-14,2023-05-15T12:00:00Z,7,5,0,0,7.575,"Russian invasion of Ukraine | 2023 Turkish presidential election, 2023 Turkish parliamentary election | 2023 North Indian Ocean cyclone season"
+2023-05-15,2023-05-16T12:00:00Z,7,4,1,1.432,7.776,American-Canadian mass media company Vice Media files for Chapter 11 bankruptcy. | Moldova announces that it will initiate a procedure to withdraw from the CIS Int | Capital punishment in Malaysia
+2023-05-16,2023-05-17T12:00:00Z,11,7,0,0,13.574,"Russian invasion of Ukraine | Wellington hostel fire | The impeachment trial against Ecuadorian president Guillermo Lasso begins, with "
+2023-05-17,2023-05-18T12:00:00Z,9,6,0,0,11.007,"2023 Emilia-Romagna floods | Lu Peng Yuan Yu sinking | According to the World Meteorological Organization, the global temperature will "
+2023-05-18,2023-05-19T12:00:00Z,4,3,0,0,4.067,"A five-alarm fire in Charlotte, North Carolina, United States engulfs two large  | 2023 Emilia-Romagna floods | Kivu conflict"
+2023-05-19,2023-05-20T12:00:00Z,7,4,0,0,7.689,"A 7.7 magnitude earthquake strikes the Loyalty Islands, New Caledonia, causing t | Zimbabwe releases over 4,000 prisoners to address prison overcrowding. The count | The United States confirms a case of Bovine spongiform encephalopathy, also know"
+2023-05-20,2023-05-21T12:00:00Z,6,6,0,0,6.405,2022–23 Premier League | San Salvador crowd crush | Russian invasion of Ukraine
+2023-05-21,2023-05-22T12:00:00Z,9,4,0,0,10.46,"Two pilots are killed when a private DHC-6 Twin Otter crashes off the coast of C | A massive fire damages the Manila Central Post Office in Manila, Philippines. | 2023 East Timorese parliamentary election"
+2023-05-22,2023-05-23T12:00:00Z,8,5,1,0.995,9.383,"Russian invasion of Ukraine | 2023 Mahdia school fire | 17 people are injured by a magnitude 4.9 earthquake near Sarab, East Azerbaijan,"
+2023-05-23,2023-05-24T12:00:00Z,5,3,0,0,5.415,2023 Pacific typhoon season | 2023 Cardiff riot | Kurdish–Turkish conflict
+2023-05-24,2023-05-25T12:00:00Z,5,5,0,0,5.452,2024 Republican Party presidential primaries | Russian invasion of Ukraine | Insurgency in Khyber Pakhtunkhwa
+2023-05-25,2023-05-26T12:00:00Z,11,7,2,2.043,11.608,The Supreme Court of Russia orders the liquidation of the People's Freedom Party | Russian invasion of Ukraine | The U.S. Food and Drug Administration (FDA) approves Neuralink's first-in-human 
+2023-05-26,2023-05-27T12:00:00Z,4,4,0,0,5.127,Russian invasion of Ukraine | 2023 Guatemalan general election | Foreign nationals detained in Iran
+2023-05-27,2023-05-28T12:00:00Z,7,5,0,0,7.349,"Russian invasion of Ukraine | Police in the Netherlands announce the arrest of 1,500 Extinction Rebellion prot | The Texas House of Representatives votes 121–23 to impeach Attorney General Ken "
+2023-05-28,2023-05-29T12:00:00Z,12,5,1,1.193,13.657,2023 Turkish presidential election | Russian invasion of Ukraine | Indian Prime Minister Narendra Modi inaugurates a new parliament building capabl
+2023-05-29,2023-05-30T12:00:00Z,9,6,0,0,11.319,Russian invasion of Ukraine | 2022–2023 North Kosovo crisis | Syrian civil war
+2023-05-30,2023-05-31T12:00:00Z,8,4,0,0,10.114,"Russian invasion of Ukraine | Three people are killed in a fire at a hospital in Mödling, Lower Austria, Austr | Boko Haram insurgency"
+2023-05-31,2023-06-01T12:00:00Z,12,8,0,0,15.344,Russian invasion of Ukraine | The launch of the North Korean spy satellite Malligyong-1 ends in failure due to | The Kyrgyzstan Prosecutor-General's Office calls for lawmakers to allow the pros
+2023-06-01,2023-06-02T12:00:00Z,15,8,0,0,19.285,Russian invasion of Ukraine | Three people in the Lakhsh district of eastern Tajikistan are killed in a landsl | 2018–2023 Haitian crisis
+2023-06-02,2023-06-03T12:00:00Z,9,6,0,0,10.029,Russian invasion of Ukraine | 2023 Atlantic hurricane season | Assassination of Jovenel Moïse
+2023-06-03,2023-06-04T12:00:00Z,11,7,1,0.943,11.485,2023 Epsom Derby | Third inauguration of Recep Tayyip Erdoğan | 2022–23 UEFA Women's Champions League
+2023-06-04,2023-06-05T12:00:00Z,8,2,1,1.193,9.298,An unresponsive Cessna Citation plane crashes over mountainous terrain after bei | 2021–2023 global energy crisis | 2023 Guinea-Bissau legislative election
+2023-06-05,2023-06-06T12:00:00Z,9,5,1,1.193,9.914,Russian invasion of Ukraine | Apple announces and demonstrates the Vision Pro mixed reality headset at its Wor | Delfina Gómez of the MORENA party defeats Alejandra del Moral Vela in the electi
+2023-06-06,2023-06-07T12:00:00Z,9,5,0,0,11.649,Russian invasion of Ukraine | Regulation of electronic cigarettes | Five people are killed and eight others injured when police open fire on taxi dr
+2023-06-07,2023-06-08T12:00:00Z,11,4,0,0,12.521,"2023 Canadian wildfires | The Kīlauea volcano in Hawaii erupts after a 3-month pause, prompting evacuation | In a report published on Biology Letters, researchers reveal the first-known cas"
+2023-06-08,2023-06-09T12:00:00Z,8,6,0,0,8.591,Russian invasion of Ukraine | The Philippine Institute of Volcanology issues a 'level 3 alert' for Mayon Volca | 2023 Samoa floods
+2023-06-09,2023-06-10T12:00:00Z,7,5,0,0,7.477,2023 Canadian wildfires | 2023 Amazon rainforest Cessna 206 crash | Former UK Prime Minister Boris Johnson resigns from Parliament after being told 
+2023-06-10,2023-06-11T12:00:00Z,10,6,0,0,11.288,2022–23 UEFA Champions League | Russian invasion of Ukraine | Somali Civil War
+2023-06-11,2023-06-12T12:00:00Z,10,6,0,0,11.66,"Russian invasion of Ukraine | Ten people are killed and 25 others are injured in a bus crash near Greta, New S | Former Scottish First Minister Nicola Sturgeon is arrested as part of an investi"
+2023-06-12,2023-06-13T12:00:00Z,11,5,0,0,12.616,"Syrian civil war, Russia–Turkey relations | Pat Sajak announces his retirement from the American game show Wheel of Fortune  | Eritrea rejoins the Intergovernmental Authority on Development trade bloc almost"
+2023-06-13,2023-06-14T12:00:00Z,8,7,0,0,9.025,Russian invasion of Ukraine | 2023 Denver shooting | 2023 Stanley Cup playoffs
+2023-06-14,2023-06-15T12:00:00Z,14,8,2,2.243,15.867,"Russian invasion of Ukraine | Two Islamic State operatives, including Abu Zacharia, the leader of IS affiliate | The European Commission orders Google to sell off portions of its advertising se"
+2023-06-15,2023-06-16T12:00:00Z,6,4,1,1.05,6.119,Australia–Russia relations | Carberry highway collision | 2021–2023 inflation surge
+2023-06-16,2023-06-17T12:00:00Z,10,6,0,0,11.483,Russian invasion of Ukraine | 2023 Uganda school attack | The village of Brienz/Brinzauls in Switzerland is narrowly missed by an overnigh
+2023-06-17,2023-06-18T12:00:00Z,5,4,0,0,5.332,Anglophone crisis | Saudi Arabia–Yemen relations | 2023 Asia heat wave
+2023-06-18,2023-06-19T12:00:00Z,8,6,0,0,9.018,Russian invasion of Ukraine | One person is killed and 25 others are reported missing after heavy rains cause  | 2023 Malian constitutional referendum
+2023-06-19,2023-06-20T12:00:00Z,9,5,1,1.193,9.866,Israeli–Palestinian conflict | Indian low-cost airline IndiGo reaches a deal with European aerospace manufactur | 2023 Titan submersible incident
+2023-06-20,2023-06-21T12:00:00Z,11,8,1,1.082,12.638,"Tegucigalpa prison riot | French police raid the Saint-Denis offices of the 2024 Parisian Summer Olympics  | Hunter Biden, is provided a plea deal for misdemeanor offenses relating to faili"
+2023-06-21,2023-06-22T12:00:00Z,11,6,1,1.093,11.782,"Israeli–Palestinian conflict | Two people are killed and 31 others are injured by a train crash near M'saken, T | Russian Prosecutor-General Igor Krasnov designates international non-governmenta"
+2023-06-22,2023-06-23T12:00:00Z,7,4,1,1.122,9.044,"2023 Titan submersible incident | 2023 Asia heat wave | Economy of Zambia, China–Zambia relations"
+2023-06-23,2023-06-24T12:00:00Z,12,4,1,1.068,21.097,"Russo-Ukrainian War | Welkom mining explosion | A Cessna 208 Caravan crashes with six people on board in Elelim, Yalimo Regency,"
+2023-06-24,2023-06-25T12:00:00Z,12,6,0,0,19.942,Russo-Ukrainian War | Israeli–Palestinian conflict | 2023 Sierra Leonean general election
+2023-06-25,2023-06-26T12:00:00Z,13,5,0,0,14.488,"June 2023 Greek legislative election | One person is killed after a tornado strikes Martin County, Indiana, United Stat | Ecuadorian security crisis"
+2023-06-26,2023-06-27T12:00:00Z,12,7,1,1.068,13.11,2023 Sudan conflict | Television in the United States | The Sri Lankan Department of Wildlife Conservation cancels plans to export about
+2023-06-27,2023-06-28T12:00:00Z,12,6,0,0,15.928,2023 Canadian wildfires | Russian invasion of Ukraine | Moore v. Harper
+2023-06-28,2023-06-29T12:00:00Z,12,8,0,0,14.767,2023 Canadian wildfires | Russian invasion of Ukraine | Killing of Nael M.
+2023-06-29,2023-06-30T12:00:00Z,12,8,0,0,14.554,2023 Canadian wildfires | Rwanda asylum plan | 2023 Chinese balloon incident
+2023-06-30,2023-07-01T12:00:00Z,9,5,0,0,10.15,"Killing of Nahel Merzouk | IceCube Collaboration, a detector operating at the Amundsen-Scott South Pole Sta | 2023 Kericho car accident"
+2023-07-01,2023-07-02T12:00:00Z,7,5,0,0,9.638,Nahel Merzouk protests | 2023 East Timorese parliamentary election | European Space Agency Science Programme
+2023-07-02,2023-07-03T12:00:00Z,5,5,0,0,5.606,Nahel Merzouk protests | 2023 Baltimore shooting | 2023 NASCAR Cup Series
+2023-07-03,2023-07-04T12:00:00Z,10,6,1,1.093,10.963,"Russian invasion of Ukraine | Four people are injured in an explosion at a building in Minato, Tokyo. | Georgia–Ukraine relations"
+2023-07-04,2023-07-05T12:00:00Z,11,8,0,0,11.9,Israeli–Palestinian conflict | Russian invasion of Ukraine | Fukushima nuclear disaster
+2023-07-05,2023-07-06T12:00:00Z,12,6,0,0,13.362,"Iran–Saudi Arabia relations, Iran–Kuwait relations | Mongolian prime minister Luvsannamsrain Oyun-Erdene places Ulaanbaatar on ""high  | The Icelandic Meteorological Office issues a volcano warning after detecting aro"
+2023-07-06,2023-07-07T12:00:00Z,9,5,0,0,9.759,Russian invasion of Ukraine | The Islamic Revolutionary Guard Corps Navy captures a commercial ship in the Per | A large fire on a cargo ship docked at the Port Newark–Elizabeth Marine Terminal
+2023-07-07,2023-07-08T12:00:00Z,12,6,1,1.122,13.261,Russian invasion of Ukraine | Israeli–Palestinian conflict | Two people are killed and another is missing due to a fire at an oil platform ow
+2023-07-08,2023-07-09T12:00:00Z,8,6,0,0,8.515,"Russian invasion of Ukraine | Deforestation of the Amazon rainforest | A correspondent for the Mexican newspaper La Jornada is found dead in Tepic, Nay"
+2023-07-09,2023-07-10T12:00:00Z,17,10,0,0,17.311,"Syrian civil war | A jet bridge collapses at the Dublin Airport in Ireland, damaging an American Ai | British public broadcaster BBC suspends a male presenter over allegations of sex"
+2023-07-10,2023-07-11T12:00:00Z,13,9,1,1.143,15.479,Effects of climate change | Russian invasion of Ukraine | China–Solomon Islands relations
+2023-07-11,2023-07-12T12:00:00Z,13,8,1,1.193,15.353,Russian invasion of Ukraine | Proposed acquisition of Activision Blizzard by Microsoft | LGBT rights in Japan
+2023-07-12,2023-07-13T12:00:00Z,16,12,3,3.321,19.249,"Russian invasion of Ukraine | Japan–North Korea relations, North Korea–United States relations | Aftermath of the 2023 Thai general election"
+2023-07-13,2023-07-14T12:00:00Z,11,9,0,0,13.572,"Aftermath of the 2023 Guatemalan general election | Russian invasion of Ukraine | After heavy rainfall in Delhi, India, the Yamuna reaches record-high water level"
+2023-07-14,2023-07-15T12:00:00Z,5,4,0,0,5.434,2023 Pacific Four Series | The Indian Space Research Organization launches Chandrayaan-3 on a mission to th | Long Island serial killer
+2023-07-15,2023-07-16T12:00:00Z,4,4,0,0,4.32,2023 WTA Tour | 2023 South Korean floods | South Korea–Ukraine relations
+2023-07-16,2023-07-17T12:00:00Z,14,7,1,1.229,16.246,Iranian protests against compulsory hijab | Corporate responses to the Russian invasion of Ukraine | More than 50 whales die in a mass beaching incident on the Traigh Mhòr beach in 
+2023-07-17,2023-07-18T12:00:00Z,11,5,0,0,13.567,Russian invasion of Ukraine | 2023 Pacific typhoon season | Five people are killed and seven others are injured when a Cessna 208 aircraft c
+2023-07-18,2023-07-19T12:00:00Z,12,6,3,3.218,13.145,An Egyptian court sentences Christian rights activist Patrick Zaki to three year | The Bank of Japan governor Kazuo Ueda says that the bank's loose monetary policy | An outbreak of dengue fever infects over 200 people in a rural region of Egypt's
+2023-07-19,2023-07-20T12:00:00Z,10,4,0,0,11.412,Russian invasion of Ukraine | At least 34 people are killed and 12 others are injured when a bus collides with | Egyptian president Abdel Fattah el-Sisi pardons Coptic researcher Patrick Zaki a
+2023-07-20,2023-07-21T12:00:00Z,16,12,1,0.818,20.324,Russian invasion of Ukraine | Iraq–Sweden relations | 2023 European heat waves
+2023-07-21,2023-07-22T12:00:00Z,9,7,0,0,9.273,"Russian invasion of Ukraine | Yemeni civil war | Nigeria's northwestern Kaduna State reports an outbreak of diphtheria, which has"
+2023-07-22,2023-07-23T12:00:00Z,11,6,0,0,11.443,2023 heat waves | Ju Wenjun wins her fourth Women's World Chess Champion title after a victory in  | Russian invasion of Ukraine
+2023-07-23,2023-07-24T12:00:00Z,21,11,1,1.193,24.283,2023 Cambodian general election | 2023 Spanish general election | Russian invasion of Ukraine
+2023-07-24,2023-07-25T12:00:00Z,17,9,1,1.026,21.498,"Russian invasion of Ukraine | Indian police arrest 74 Rohingya refugees, including ten minors. | Foreign relations of Algeria, Foreign relations of Denmark, Foreign relations of"
+2023-07-25,2023-07-26T12:00:00Z,15,10,0,0,15.289,Wildfires in 2023 | 2023 Sudan conflict | Capital punishment in Ghana
+2023-07-26,2023-07-27T12:00:00Z,15,7,0,0,18.098,2023 Nigerien coup d'état | Russian invasion of Ukraine | Egypt cancels American rapper Travis Scott’s upcoming concert at the Giza Pyrami
+2023-07-27,2023-07-28T12:00:00Z,10,8,0,0,11.234,"Russian invasion of Ukraine | China–India relations | China–North Korea relations, North Korea–Russia relations"
+2023-07-28,2023-07-29T12:00:00Z,9,6,1,1.193,11.018,"2023 Nigerien coup d'état | Russian invasion of Ukraine | Ford announces that they will recall more than 870,000 F-150 pickup trucks due t"
+2023-07-29,2023-07-30T12:00:00Z,9,4,0,0,10.764,"Russian invasion of Ukraine | Colombian police arrest the son of President Gustavo Petro and his ex-wife on ch | Haitian crisis, Foreign relations of Haiti, Foreign relations of Kenya"
+2023-07-30,2023-07-31T12:00:00Z,19,10,0,0,25.042,2023 Nigerien coup d'état | Russian invasion of Ukraine | 2023 FIFA Women's World Cup
+2023-07-31,2023-08-01T12:00:00Z,13,9,0,0,16.209,2023 Nigerien coup d'état | 2023 Senegalese protests | Russian invasion of Ukraine
+2023-08-01,2023-08-02T12:00:00Z,21,12,1,1.11,23.677,Russian invasion of Ukraine | 2020 US presidential election | 2023 Nigerien coup d'état
+2023-08-02,2023-08-03T12:00:00Z,13,4,0,0,15.179,"Russian invasion of Ukraine | A man is charged after crashing a stolen car that injured 10 pedestrians during  | Twenty people are killed, five others are missing, and nine others are rescued a"
+2023-08-03,2023-08-04T12:00:00Z,12,6,2,1.969,13.395,Russian invasion of Ukraine | 2023 Nigerien coup d'état | Amhara conflict
+2023-08-04,2023-08-05T12:00:00Z,10,5,0,0,13.083,War in Amhara | 2023 Sudan conflict | Russian invasion of Ukraine
+2023-08-05,2023-08-06T12:00:00Z,9,5,0,0,11.82,"Russian invasion of Ukraine | Floods and landslides occurs in southern Austria, with water being pumped out of | NASCAR announces that it has indefinitely suspended driver Noah Gragson after he"
+2023-08-06,2023-08-07T12:00:00Z,11,7,0,0,12.689,Russian invasion of Ukraine | 2023 Sudan conflict | Welsh singer and convicted sex offender Ian Watkins is stabbed and seriously inj
+2023-08-07,2023-08-08T12:00:00Z,12,7,0,0,15.227,"Russian invasion of Ukraine | A drunk wedding guest drives into a wedding in Chrouy Neang Nguon, Cambodia, inj | Belarus 2020 Summer Olympics scandal"
+2023-08-08,2023-08-09T12:00:00Z,8,5,0,0,8.478,Geraldo Martins is appointed as the prime minister of Guinea-Bissau. | Prime Minister of Vanuatu Ishmael Kalsakau reshuffles the cabinet and appoints t | 2023 Pacific typhoon season
+2023-08-09,2023-08-10T12:00:00Z,10,6,0,0,12.873,2023 Hawaii wildfires | 2023 Ecuadorian general election | Russian invasion of Ukraine
+2023-08-10,2023-08-11T12:00:00Z,17,12,0,0,21.26,"Wildfires in 2023 | Russian invasion of Ukraine | Kuwait bans the American film Barbie over homosexual content, with the Lebanese "
+2023-08-11,2023-08-12T12:00:00Z,19,8,1,1.193,23.019,2023 Hawaii wildfires | Russian invasion of Ukraine | 2021–2023 global energy crisis
+2023-08-12,2023-08-13T12:00:00Z,17,10,0,0,26.629,Russian invasion of Ukraine | 2023 Ecuadorian general election | 2023 Pacific typhoon season
+2023-08-13,2023-08-14T12:00:00Z,10,4,0,0,14.03,2023 Hawaii wildfires | 2023 Argentine primary elections | Russian invasion of Ukraine
+2023-08-14,2023-08-15T12:00:00Z,17,10,1,1.026,20.377,"2023 Hawaii wildfires | At least 34 miners are missing after a landslide at a jade mine in Hpakant, Myan | Russian invasion of Ukraine"
+2023-08-15,2023-08-16T12:00:00Z,14,10,3,4.203,19.994,2023 Hawaii wildfires | Russian invasion of Ukraine | Economy of China
+2023-08-16,2023-08-17T12:00:00Z,20,14,2,2.107,22.177,Russian invasion of Ukraine | 2023 Sudan conflict | 2023 Hawaii wildfires
+2023-08-17,2023-08-18T12:00:00Z,14,10,1,1.05,16.269,Wildfires in 2023 | Russian invasion of Ukraine | The World Health Organization opens its first summit on traditional medicine in 
+2023-08-18,2023-08-19T12:00:00Z,10,9,0,0,12.134,2023 Canadian wildfires | Russian invasion of Ukraine | Crime in Belgium
+2023-08-19,2023-08-20T12:00:00Z,9,6,0,0,11.178,"Russian invasion of Ukraine | 2023 Leagues Cup | Oupeye, Belgium bans gatherings of more than four people following riots. The ri"
+2023-08-20,2023-08-21T12:00:00Z,7,5,0,0,8.938,"2023 Pacific hurricane season | A magnitude 5.1 earthquake strikes Ojai, Ventura County, California, causing min | 2023 Ecuadorian political crisis"
+2023-08-21,2023-08-22T12:00:00Z,12,8,2,2.089,12.897,Russian invasion of Ukraine | 2023 Hawaii wildfires | 2021–2023 inflation surge
+2023-08-22,2023-08-23T12:00:00Z,9,8,0,0,10.877,2023 Thai general election | Russian invasion of Ukraine | 2023 Atlantic hurricane season
+2023-08-23,2023-08-24T12:00:00Z,14,10,0,0,15.854,Russian invasion of Ukraine | Eight people are killed and several others are injured when a bus drives off the | Immigration to Germany
+2023-08-24,2023-08-25T12:00:00Z,12,8,0,0,13.809,Georgia election racketeering prosecution | 2023 Hawaii wildfires | Chess World Cup 2023
+2023-08-25,2023-08-26T12:00:00Z,8,4,2,2.16,10.67,Finland–Russia relations | 2023 Nigerien crisis | British Museum director Hartwig Fischer resigns after insufficient investigation
+2023-08-26,2023-08-27T12:00:00Z,19,9,1,1.107,21.152,2023 Gabonese general election | Russian invasion of Ukraine | 2023 Hawaii wildfires
+2023-08-27,2023-08-28T12:00:00Z,9,7,0,0,9.89,Israel–Libya relations | 2023 U.S. National Gymnastics Championships | 2023 Atlantic hurricane season
+2023-08-28,2023-08-29T12:00:00Z,13,11,1,1.026,13.582,Russian Invasion of Ukraine | A Chilean court upholds the prison sentences ranging from eight to 25 years for  | 2024 Taiwanese presidential election
+2023-08-29,2023-08-30T12:00:00Z,8,6,0,0,10.128,"2023 Atlantic hurricane season | Russian invasion of Ukraine | In a study published in the journal Emerging Infectious Diseases, Australian doc"
+2023-08-30,2023-08-31T12:00:00Z,15,13,2,2.718,18.123,Russian invasion of Ukraine | 2023 Atlantic hurricane season | Mali War
+2023-08-31,2023-09-01T12:00:00Z,8,5,0,0,8.19,"Fifteen people are killed in a fire at a clothing factory in Quezon City, Philip | Aftermath of the January 6 United States Capitol attack | Five people are killed and two others are injured when a passenger train collide"
+2023-09-01,2023-09-02T12:00:00Z,14,10,1,0.943,14.851,"Five people are killed when an outdoor lift cable snaps and falls into a ravine  | Algeria–Morocco relations | Foreign relations of the Holy See, Foreign relations of Mongolia"
+2023-09-02,2023-09-03T12:00:00Z,7,6,0,0,7.997,Russian invasion of Ukraine | Indian space programme | 2023 Eritrean clashes in Tel Aviv
+2023-09-03,2023-09-04T12:00:00Z,9,7,0,0,12.299,Syrian civil war | Russian invasion of Ukraine | Aftermath of the 2023 Guatemalan general election
 2023-09-04,2023-09-05T12:00:00Z,7,3,2,2.261,8.764,Syrian civil war | American consumer packaged goods holding company Conagra Brands recalls over 245 | Colombian conflict
-2023-09-05,2023-09-06T12:00:00Z,8,7,2,2.243,9.551,2023 Atlantic hurricane season | Russian invasion of Ukraine | United Kingdom cost-of-living crisis
-2023-09-06,2023-09-07T12:00:00Z,18,13,1,1.193,23.237,Russian invasion of Ukraine | Aftermath of the Second Congo War | War against the Islamic State
-2023-09-07,2023-09-08T12:00:00Z,9,6,1,1.57,11.771,2023 Southeast European floods | China bans the use of iPhones for government officials resulting in the market v | Insurgency in the Sahel
+2023-09-05,2023-09-06T12:00:00Z,8,7,2,2.243,9.467,2023 Atlantic hurricane season | Russian invasion of Ukraine | United Kingdom cost-of-living crisis
+2023-09-06,2023-09-07T12:00:00Z,18,13,1,1.193,23.166,Russian invasion of Ukraine | Aftermath of the Second Congo War | War against the Islamic State
+2023-09-07,2023-09-08T12:00:00Z,9,6,1,1.57,11.73,2023 Southeast European floods | China bans the use of iPhones for government officials resulting in the market v | Insurgency in the Sahel
 2023-09-08,2023-09-09T12:00:00Z,16,13,2,2.908,20.668,Russian invasion of Ukraine | Petroleum industry in Russia | Corruption in Ukraine
 2023-09-09,2023-09-10T12:00:00Z,5,5,0,0,6.096,Russian invasion of Ukraine | 80th Venice International Film Festival | 2023 Artsakhian presidential election
 2023-09-10,2023-09-11T12:00:00Z,6,5,0,0,7.409,2023 FIBA Basketball World Cup | Russian invasion of Ukraine | 2023 Ain al-Hilweh clashes
@@ -4438,3 +4529,5 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2026-12-10,2026-12-11T12:00:00Z,8,6,0,0,9.42,"The South Korean National Assembly votes 169–4 to impeach the Chief Justice of t | Eritrea–United Kingdom relations, English Channel illegal migrant crossings | World Chess Championship 2026"
 2026-12-11,2026-12-12T12:00:00Z,11,9,0,0,10.558,"Russo-Ukrainian war | The Peruvian health ministry reports 154,415 dengue cases and 193 deaths in 2026 | 2026 Milwaukee Islamic Dawa Center shooting"
 2026-12-12,2026-12-13T12:00:00Z,8,4,0,0,8.625,At least nine people are injured when a 14-vehicle collision causes a fire in th | Gaza war | 2026 Strait of Hormuz crisis
+2026-12-13,2026-12-14T12:00:00Z,8,6,0,0,8.636,2026 BWF World Tour Finals | 2026 Transnistrian presidential election | 2026 Bangladesh political violence
+2026-12-14,2026-12-15T12:00:00Z,8,4,2,2.194,8.715,"Merriam-Webster declares the word ""agency"" their word of the year for 2026. | Third series euro redesign | In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 8"
