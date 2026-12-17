@@ -3219,34 +3219,124 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2022-07-13,2022-07-14T12:00:00Z,13,9,3,3.567,16.591,2022 Sri Lankan protests | 2021–2022 inflation surge | Russo-Ukrainian War
 2022-07-14,2022-07-15T12:00:00Z,12,6,2,1.886,13.298,"Russo-Ukrainian War | Over 40 people are missing after a series of floods in Virginia, United States.  | Russia enacts a law that requires all companies to comply with the armed forces'"
 2022-07-15,2022-07-16T12:00:00Z,11,7,1,1.026,12.857,2022 European heat waves | Russo-Ukrainian War | Judiciary of Poland
-2022-10-14,2022-10-15T12:00:00Z,3,3,0,0,3.235,Israeli–Palestinian conflict | Insurgency in Balochistan | Bartın mine explosion
-2022-10-15,2022-10-16T12:00:00Z,7,4,0,0,8.351,Russo-Ukrainian War | Mahsa Amini protests | Sudanese nomadic conflicts
-2022-10-16,2022-10-17T12:00:00Z,9,7,0,0,11.517,2018–2022 Haitian protests | At least seven people are injured in a suspected gas explosion at a Japanese res | Legal affairs of Donald Trump
-2022-10-17,2022-10-18T12:00:00Z,15,10,0,0,21.161,Russo-Ukrainian War | Mali War | 2022 Ballon d'Or
-2022-10-18,2022-10-19T12:00:00Z,14,9,0,0,18.326,"Russo-Ukrainian War | Foreign relations of the United Kingdom, Visa policy of the United Kingdom | Insurgency in Jammu and Kashmir"
-2022-10-19,2022-10-20T12:00:00Z,13,9,2,2.175,16.507,"Russo-Ukrainian War | The first Grazer derby in 15 years, marked by a heavy police presence, is won by | 2018–2022 Haitian protests"
-2022-10-20,2022-10-21T12:00:00Z,11,6,0,0,16.848,Premiership of Liz Truss | Russo-Ukrainian War | 2022 Belarusian and Russian partisan movement
-2022-10-21,2022-10-22T12:00:00Z,6,3,0,0,6.397,"Aftermath of the 2022 Pakistani constitutional crisis | 2022 British Columbia New Democratic Party leadership election | Mexico reports its first case of the highly pathogenic H5N1 virus in a wild, non"
-2022-10-22,2022-10-23T12:00:00Z,9,7,0,0,11.156,Costa Rican security minister Jorge Torres says that a search is underway for a  | Russo-Ukrainian War | Mahsa Amini protests
-2022-10-23,2022-10-24T12:00:00Z,15,10,0,0,17.784,2022 IHF Men's Super Globe | 2022 Irkutsk military aircraft crash | Somali Civil War
-2022-10-24,2022-10-25T12:00:00Z,10,6,0,0,11.506,Mass shootings in the United States | Islamist insurgency in the Sahel | It is reported that the email server of the Atomic Energy Organization of Iran's
-2022-10-25,2022-10-26T12:00:00Z,15,8,1,1.193,18.617,Adidas and Def Jam Recordings terminate their respective Yeezy and GOOD Music pa | Same-sex marriage in Mexico | Israeli–Palestinian conflict
-2022-10-26,2022-10-27T12:00:00Z,9,8,2,2.05,10.247,Same-sex marriage in Mexico | Waukesha Christmas parade attack | Gretchen Whitmer kidnapping plot
-2022-10-27,2022-10-28T12:00:00Z,9,7,1,1.193,10.79,Decommunization | Syrian civil war | Acquisition of Twitter by Elon Musk
-2022-10-28,2022-10-29T12:00:00Z,8,8,0,0,9.101,Russo-Ukrainian War | Attack on Paul Pelosi | Aftermath of the 2022 Lesotho general election
-2022-10-29,2022-10-30T12:00:00Z,10,9,0,0,12.418,Russo-Ukrainian War | Israeli–Palestinian conflict | Essex lorry deaths
-2022-10-30,2022-10-31T12:00:00Z,8,6,0,0,10.714,2022 Brazilian general election | 2022 Morbi bridge collapse | Israeli–Palestinian conflict
-2022-10-31,2022-11-01T12:00:00Z,9,5,0,0,11.095,Russo-Ukrainian War | Central African Republic Civil War | British Cycling CEO Brian Facer resigns after a recent series of controversial d
-2022-11-01,2022-11-02T12:00:00Z,7,5,0,0,8.775,"2022 Danish general election | 2019–2022 Israeli political crisis, 2022 Israeli legislative election | Recognition of same-sex unions in Japan"
-2022-11-02,2022-11-03T12:00:00Z,10,8,1,0.974,12.701,2021–2022 North Korean missile tests | Russo-Ukrainian War | Ecuadorian President Guillermo Lasso declares a state of emergency in the provin
-2022-11-03,2022-11-04T12:00:00Z,11,9,2,1.939,13.002,Israeli–Palestinian conflict | 2021–2022 inflation surge | 2021–2022 North Korean missile tests
-2022-11-04,2022-11-05T12:00:00Z,3,3,0,0,3.287,Politics of Vanuatu | 2022 monkeypox outbreak | 2022 FIFA World Cup
+2022-07-16,2022-07-17T12:00:00Z,10,8,0,0,12.86,Russo-Ukrainian War | Israeli–Palestinian conflict | Meridian Flight 3032
+2022-07-17,2022-07-18T12:00:00Z,10,7,0,0,11.287,COVID-19 pandemic | Nuclear program of Iran | Flooding in China's Sichuan and Gansu provinces kills 12 people and leaves thous
+2022-07-18,2022-07-19T12:00:00Z,17,10,1,1.107,20.932,2022 European heat waves | Russo-Ukrainian War | 2022 United Kingdom government crisis
+2022-07-19,2022-07-20T12:00:00Z,15,8,2,1.636,18.968,2022 European heat waves | COVID-19 pandemic | 2022 United Kingdom government crisis
+2022-07-20,2022-07-21T12:00:00Z,13,8,4,3.418,14.139,2022 European heat wave | Russo-Ukrainian War | Kurdish–Turkish conflict
+2022-07-21,2022-07-22T12:00:00Z,16,10,2,2.768,18.954,2022 Italian government crisis | 2021–2022 inflation surge | COVID-19 pandemic
+2022-07-22,2022-07-23T12:00:00Z,17,14,0,0,19.314,2022 monkeypox outbreak | COVID-19 pandemic | Russia–Transnistria relations
+2022-07-23,2022-07-24T12:00:00Z,12,9,1,1.193,15.532,COVID-19 pandemic | Russo-Ukrainian War | Wildfires in 2022
+2022-07-24,2022-07-25T12:00:00Z,13,7,0,0,14.886,Chinese space program | COVID-19 pandemic | 2022 Brazilian general election
+2022-07-25,2022-07-26T12:00:00Z,22,19,0,0,27.829,2022 monkeypox outbreak | COVID-19 pandemic | Capital punishment in Myanmar
+2022-07-26,2022-07-27T12:00:00Z,17,13,4,4.094,19.103,Kivu conflict | COVID-19 pandemic | Capital punishment in Japan
+2022-07-27,2022-07-28T12:00:00Z,20,15,2,2.315,25.614,Russo-Ukrainian War | 2022 monkeypox outbreak | Kivu conflict
+2022-07-28,2022-07-29T12:00:00Z,18,13,5,6.046,23.344,Russo-Ukrainian War | 2022 monkeypox outbreak | 2022 Russia–European Union gas dispute
+2022-07-29,2022-07-30T12:00:00Z,18,14,0,0,23.993,2022 monkeypox outbreak | Russo-Ukrainian War | Israeli–Palestinian conflict
+2022-07-30,2022-07-31T12:00:00Z,10,7,1,1.088,11.78,COVID-19 pandemic | 2022 monkeypox outbreak | At least 125 people are injured when supporters of Shia cleric Muqtada al-Sadr s
+2022-07-31,2022-08-01T12:00:00Z,9,7,0,0,12.065,Russo-Ukrainian War | July 2022 United States floods | Kosovo–Serbia relations
+2022-08-01,2022-08-02T12:00:00Z,15,10,1,1.15,18.806,2022 monkeypox outbreak | COVID-19 pandemic | War on terror
+2022-08-02,2022-08-03T12:00:00Z,10,7,0,0,13.732,Taiwan–United States relations | COVID-19 pandemic | Abortion in the United States
+2022-08-03,2022-08-04T12:00:00Z,8,2,0,0,8.672,"Two people are killed after heavy flooding in The Gambia. | Prime Minister of Peru Aníbal Torres resigns for personal reasons, amid multiple | The former chairman of the Union of Values and federal presidential candidate fo"
+2022-08-04,2022-08-05T12:00:00Z,6,4,0,0,8.505,2022 monkeypox outbreak | Fourth Taiwan Strait Crisis and Cross-Strait relations | COVID-19 pandemic
+2022-08-05,2022-08-06T12:00:00Z,14,9,1,1.006,15.559,Russo-Ukrainian War | 2022 Senegalese parliamentary election | Afghanistan conflict
+2022-08-06,2022-08-07T12:00:00Z,6,2,0,0,6.823,Gaza–Israel conflict | Afghanistan conflict | Twelve people are killed and 32 others are injured when a bus carrying pilgrims 
+2022-08-07,2022-08-08T12:00:00Z,3,3,0,0,3.291,"2022 Colombian presidential election | Ituri conflict, 2021–2022 Democratic Republic of the Congo attacks | Gaza–Israel conflict"
+2022-08-08,2022-08-09T12:00:00Z,4,4,1,1.007,4.157,Insurgency in Northern Chad | Raid of Mar-a-Lago | Foreign aid to Ukraine during the Russo-Ukrainian War
+2022-08-09,2022-08-10T12:00:00Z,12,10,1,1.546,13.844,2022 Russia–European Union gas dispute | 2022 Russian invasion of Ukraine | COVID-19 pandemic
+2022-08-10,2022-08-11T12:00:00Z,8,5,1,1.093,9.002,"2022 Russian invasion of Ukraine | A house explodes in Evansville, Indiana, United States, killing at least three p | Anti-government protests occur in Sierra Leone, calling for the removal of Presi"
+2022-08-11,2022-08-12T12:00:00Z,11,6,0,0,12.443,Islamic State–Taliban conflict | Occupied territories of Ukraine | Five people are killed and 100 are injured as security forces clashes with prote
+2022-08-12,2022-08-13T12:00:00Z,13,8,1,0.974,15.325,Mexican drug war | Stabbing of Salman Rushdie | 2022 Kiribati constitutional crisis
+2022-08-13,2022-08-14T12:00:00Z,7,4,0,0,7.38,Russo-Ukrainian War | 2022 Oder environmental disaster | One person is killed and 40 others are injured when a stage at a music festival 
+2022-08-14,2022-08-15T12:00:00Z,6,4,0,0,6.634,"Israeli–Palestinian conflict | Five people are killed and 26 others are injured by an explosion in Guayaquil, E | Giza church fire"
+2022-08-15,2022-08-16T12:00:00Z,9,6,0,0,9.889,COVID-19 pandemic | Liberia–United States relations | A lawsuit is filed against the Central Intelligence Agency and its former direct
+2022-08-16,2022-08-17T12:00:00Z,11,5,0,0,11.368,Syrian civil war | COVID-19 pandemic | The prime minister of Vanuatu Bob Loughman asks for the dissolution of parliamen
+2022-08-17,2022-08-18T12:00:00Z,10,5,1,0.974,10.206,"Russo-Ukrainian War | Twenty-three people are killed after a bus overturns on a highway in Khouribga,  | The High Court of Australia rules that Google is not liable for defamatory mater"
+2022-08-18,2022-08-19T12:00:00Z,16,8,1,1.088,22.999,Russo-Ukrainian War | August 2022 Corsica derecho | Taiwan–United States relations
+2022-08-19,2022-08-20T12:00:00Z,13,8,1,0.893,14.984,COVID-19 pandemic | Russo-Ukrainian War | 2022 Oder environmental disaster
+2022-08-20,2022-08-21T12:00:00Z,6,3,0,0,6.942,Russo-Ukrainian War | 2022 monkeypox outbreak | Sixteen people are killed and 21 others are injured when a bus crashes into the 
+2022-08-21,2022-08-22T12:00:00Z,10,5,0,0,11.312,"Darya Dugina, the daughter of far-right political philosopher Aleksandr Dugin, i | Somali Civil War | COVID-19 pandemic"
+2022-08-22,2022-08-23T12:00:00Z,10,6,1,1.026,11.298,COVID-19 pandemic | Taiwan–United States relations | The Pakistani police file terrorism charges against former Prime Minister Imran 
+2022-08-23,2022-08-24T12:00:00Z,9,7,0,0,10.852,Russo-Ukrainian War | Libyan Crisis | Gretchen Whitmer kidnapping plot
+2022-08-24,2022-08-25T12:00:00Z,13,9,1,1.122,17.024,"Russo-Ukrainian War | American-led intervention in the Syrian civil war, Russia–United States relation | Tigray War"
+2022-08-25,2022-08-26T12:00:00Z,6,5,0,0,6.451,Russo-Ukrainian War | COVID-19 pandemic | Assassination of Shinzo Abe
+2022-08-26,2022-08-27T12:00:00Z,6,4,0,0,9.035,"Russo-Ukrainian War | A vehicle rams into a crowd of people in central Brussels, Belgium, injuring six | Tigray War"
+2022-08-27,2022-08-28T12:00:00Z,6,5,1,1.193,7.169,"Libyan crisis, aftermath of the Second Libyan Civil War | Hungary–Russia relations, Nuclear power in Hungary | 2022–23 Premier League"
+2022-08-28,2022-08-29T12:00:00Z,4,1,0,0,4.772,"In Mongolia, the National Emergency Management Agency says that wildfires have b | Six people are killed and seven others are injured after a truck crashes into a  | Colombia–Venezuela relations"
+2022-08-29,2022-08-30T12:00:00Z,10,5,0,0,16.173,Iraqi political crisis | Russo-Ukrainian War | Genocide of indigenous peoples in Brazil
+2022-08-30,2022-08-31T12:00:00Z,9,7,0,0,10.121,"A South African Police Service plane crashes at Rand Airport in Johannesburg, ki | Persian Gulf crisis | Solomon Islands–United States relations"
+2022-08-31,2022-09-01T12:00:00Z,11,4,1,0.693,12.671,"Tigray War | One person is killed and 50 others are injured by a hailstorm in Catalonia, Spai | COVID-19 pandemic"
+2022-09-01,2022-09-02T12:00:00Z,9,7,1,1.093,9.715,"The High Court of Malaysia finds Rosmah Mansor, wife of former Prime Minister Na | COVID-19 pandemic | Cross-Strait relations"
+2022-09-02,2022-09-03T12:00:00Z,10,8,2,2.239,10.74,"2022 Russia–European Union gas dispute | 2022 Atlantic hurricane season | FINA permits the use of special swim caps specifically designed for dreadlocks, "
+2022-09-03,2022-09-04T12:00:00Z,7,5,0,0,7.665,"Aegean dispute | Death and funeral of Mikhail Gorbachev | NASA suspends the inaugural launch of the Artemis 1 rocket for a second time, af"
+2022-09-04,2022-09-05T12:00:00Z,6,4,0,0,6.359,2022 Saskatchewan stabbings | 2022 Chilean national plebiscite | Hamas authorities execute five Palestinians in the first executions in Palestini
+2022-09-05,2022-09-06T12:00:00Z,13,8,1,1.022,13.01,"Ivan Safronov, a former Russian journalist, is sentenced to 22 years in prison o | 2022 Conservative Party leadership election | Insurgency in the Maghreb"
+2022-09-06,2022-09-07T12:00:00Z,14,10,0,0,15.0,"2022 monkeypox outbreak | Couy Griffin, a commissioner of Otero County, New Mexico, United States, is barr | Yemeni Civil War"
+2022-09-07,2022-09-08T12:00:00Z,7,6,0,0,8.626,2022 Saskatchewan stabbings | Albania–Iran relations | 2022 Africa floods
+2022-09-08,2022-09-09T12:00:00Z,7,3,0,0,7.448,"Nine people are killed and two others are injured by a lightning strike in Siraj | Death of Elizabeth II, Operation London Bridge | Former White House Chief Strategist and Senior Counselor to the President of the"
+2022-09-09,2022-09-10T12:00:00Z,7,4,0,0,7.75,Russo-Ukrainian War | Three people are killed and 11 others are injured after a freight train and a pa | A new lunar mineral is discovered by the Beijing Research Institute of Uranium G
+2022-09-10,2022-09-11T12:00:00Z,7,2,0,0,8.52,Proclamation of accession of Charles III | Russo-Ukrainian War | Five people are killed when their boat is hit by a whale and capsizes near Kaikō
+2022-09-11,2022-09-12T12:00:00Z,9,5,0,0,11.973,Russo-Ukrainian War | 2022 Papua New Guinea earthquake | One person is killed and 40 others are injured after flooding causes a wall dam 
+2022-09-12,2022-09-13T12:00:00Z,8,6,0,0,9.667,Russo-Ukrainian War | Kurdish–Turkish conflict | A gunman kills two people (including a Toronto Police constable) and injures thr
+2022-09-13,2022-09-14T12:00:00Z,11,7,1,1.068,11.581,Russo-Ukrainian War | Kazakh President Kassym-Jomart Tokayev agrees to change the name of Kazakhstan's | A possible improvised explosive device explodes at Northeastern University in Bo
+2022-09-14,2022-09-15T12:00:00Z,8,5,0,0,8.596,Aftermath of the 2021 Kyrgyzstan–Tajikistan clashes | Iceland v Iceland Foods Ltd | Two Thai military personnel are killed and another is injured after a gunman ope
+2022-09-15,2022-09-16T12:00:00Z,4,3,0,0,4.957,"Russo-Ukrainian War | Armenia–United States relations | Ethereum, the second largest cryptocurrency, changes its consensus mechanism fro"
+2022-09-16,2022-09-17T12:00:00Z,8,7,1,1.193,10.293,Russo-Ukrainian War | 2024 Salvadoran general election | Aftermath of the 2021 Kyrgyzstan–Tajikistan clashes
+2022-09-17,2022-09-18T12:00:00Z,6,2,1,1.068,6.73,Twenty two people are killed and 10 others are injured after a landslide in Achh | Six people are killed and 30 others are reported missing after a bus crashed in  | 2022 Pacific typhoon season
+2022-09-18,2022-09-19T12:00:00Z,9,9,0,0,9.961,2022 Atlantic hurricane season | EuroBasket 2022 | 2022 WNBA Finals
+2022-09-19,2022-09-20T12:00:00Z,9,7,0,0,10.804,Russo-Ukrainian War | Afghanistan–United States relations | Capital punishment in Equatorial Guinea
+2022-09-20,2022-09-21T12:00:00Z,13,8,1,1.026,13.741,"Russo-Ukrainian War | UEFA announces that Poreč, Croatia, will host the 2023 UEFA Under-19 Futsal Cham | UEFA announces that Russia will continue to be suspended meaning their team is b"
+2022-09-21,2022-09-22T12:00:00Z,10,5,0,0,14.259,Russo-Ukrainian War | Protests against the 2022 Russian invasion of Ukraine | World Taekwondo denies giving bribes in order to become an Olympic sport after a
+2022-09-22,2022-09-23T12:00:00Z,10,4,0,0,13.705,Russo-Ukrainian War | Mahsa Amini protests | Corruption in China
+2022-09-23,2022-09-24T12:00:00Z,6,6,0,0,6.305,"Russo-Ukrainian War | COVID-19 pandemic, Impact of the COVID-19 pandemic on tourism, Tourism in Bhutan | Mexican drug war"
+2022-09-24,2022-09-25T12:00:00Z,11,8,0,0,15.127,Mahsa Amini protests | Russo-Ukrainian War | Iran–Ukraine relations
+2022-09-25,2022-09-26T12:00:00Z,12,8,1,1.093,17.033,Russo-Ukrainian War | 2022 Italian general election | Mahsa Amini protests
+2022-09-26,2022-09-27T12:00:00Z,16,10,2,2.625,17.922,Inter-American Development Bank chief Mauricio Claver-Carone is fired by the ban | Russo-Ukrainian War | COVID-19 pandemic
+2022-09-27,2022-09-28T12:00:00Z,12,6,1,1.122,16.25,Russo-Ukrainian War | 2022 annexation referendums in Russian-occupied Ukraine | 2022 Atlantic hurricane season
+2022-09-28,2022-09-29T12:00:00Z,18,7,1,1.193,24.155,2022 Atlantic hurricane season | 2022 Russian mobilization | Kurdish separatism in Iran
+2022-09-29,2022-09-30T12:00:00Z,22,11,0,0,32.947,2022 Atlantic hurricane season | Annexation of Southern and Eastern Ukraine | Russo-Ukrainian War
+2022-09-30,2022-10-01T12:00:00Z,12,9,1,1.068,15.238,Russo-Ukrainian War | Russian annexation of Southern and Eastern Ukraine | September 2022 Burkina Faso coup d'état
+2022-10-01,2022-10-02T12:00:00Z,14,10,0,0,19.738,Russo-Ukrainian War | Mahsa Amini protests | COVID-19 pandemic
+2022-10-02,2022-10-03T12:00:00Z,16,10,0,0,19.667,2022 Brazilian general election | Russo-Ukrainian War | Israeli–Palestinian conflict
+2022-10-03,2022-10-04T12:00:00Z,10,7,1,1.11,13.513,Russo-Ukrainian War | 2022 Atlantic hurricane season | 2021–2022 North Korean missile tests
+2022-10-04,2022-10-05T12:00:00Z,9,5,1,0.943,10.912,"Russo-Ukrainian War | Two people are killed and 10 others injured after a plane crashes in Gao, Gao Re | Nobel Prize in Physics"
+2022-10-05,2022-10-06T12:00:00Z,18,14,1,1.193,20.091,Russo-Ukrainian War | List of earthquakes in 2022 | Abuja–Kaduna train attack
+2022-10-06,2022-10-07T12:00:00Z,13,9,1,1.026,14.701,Russo-Ukrainian War | 2022 Atlantic hurricane season | Iran's IRIB broadcasts purported confessions from two French citizens accused of
+2022-10-07,2022-10-08T12:00:00Z,7,6,0,0,8.293,"Denmark–Iran relations, Mahsa Amini protests | Somali Civil War | Eurovision Song Contest 2023"
+2022-10-08,2022-10-09T12:00:00Z,11,6,1,1.068,13.614,Israeli–Palestinian conflict | Russo-Ukrainian War | Iran–Ukraine relations
+2022-10-09,2022-10-10T12:00:00Z,14,10,0,0,17.126,2022 Austrian presidential election | Russo-Ukrainian War | 2022 Atlantic hurricane season
+2022-10-10,2022-10-11T12:00:00Z,7,7,1,1.193,10.088,Russo-Ukrainian War | 2022 Nobel Memorial Prize in Economic Sciences | 2022 Malaysian general election
+2022-10-11,2022-10-12T12:00:00Z,12,11,0,0,14.553,Russo-Ukrainian War | 2022 Los Angeles City Council controversy | Double Asteroid Redirection Test
+2022-10-12,2022-10-13T12:00:00Z,14,9,1,1.193,19.619,Russo-Ukrainian War | 2021–present United Kingdom cost of living crisis | Tigray War
+2022-10-13,2022-10-14T12:00:00Z,11,9,0,0,13.039,Syrian civil war | Russo-Ukrainian War | Mali War
+2022-10-14,2022-10-15T12:00:00Z,3,3,0,0,3.442,Israeli–Palestinian conflict | Bartın mine explosion | Insurgency in Balochistan
+2022-10-15,2022-10-16T12:00:00Z,7,4,0,0,8.051,Russo-Ukrainian War | Sudanese nomadic conflicts | Twenty people are killed and 14 others are injured after a bus flips over while 
+2022-10-16,2022-10-17T12:00:00Z,9,7,0,0,11.065,2018–2022 Haitian protests | Russo-Ukrainian War | At least seven people are injured in a suspected gas explosion at a Japanese res
+2022-10-17,2022-10-18T12:00:00Z,15,10,0,0,20.784,Russo-Ukrainian War | 2022 Ballon d'Or | Mali War
+2022-10-18,2022-10-19T12:00:00Z,14,9,0,0,17.284,"Russo-Ukrainian War | Foreign relations of the United Kingdom, Visa policy of the United Kingdom | Chechen–Russian conflict, Russia–Ukraine relations"
+2022-10-19,2022-10-20T12:00:00Z,13,9,2,1.954,15.227,"Russo-Ukrainian War | The first Grazer derby in 15 years, marked by a heavy police presence, is won by | 2018–2022 Haitian protests"
+2022-10-20,2022-10-21T12:00:00Z,11,6,0,0,16.692,Premiership of Liz Truss | Russo-Ukrainian War | 2022 Belarusian and Russian partisan movement
+2022-10-21,2022-10-22T12:00:00Z,6,3,0,0,6.147,"Aftermath of the 2022 Pakistani constitutional crisis | 2022 British Columbia New Democratic Party leadership election | Six people are killed in an apartment block fire in Hartland, Wisconsin, United "
+2022-10-22,2022-10-23T12:00:00Z,9,7,0,0,10.323,Costa Rican security minister Jorge Torres says that a search is underway for a  | Russo-Ukrainian War | Mahsa Amini protests
+2022-10-23,2022-10-24T12:00:00Z,15,10,0,0,16.923,2022 IHF Men's Super Globe | 2022 Irkutsk military aircraft crash | Korean Air Flight 631
+2022-10-24,2022-10-25T12:00:00Z,10,6,0,0,11.372,Mass shootings in the United States | Islamist insurgency in the Sahel | It is reported that the email server of the Atomic Energy Organization of Iran's
+2022-10-25,2022-10-26T12:00:00Z,15,8,1,1.193,17.572,Adidas and Def Jam Recordings terminate their respective Yeezy and GOOD Music pa | Same-sex marriage in Mexico | Israeli–Palestinian conflict
+2022-10-26,2022-10-27T12:00:00Z,9,8,2,2.05,9.897,Same-sex marriage in Mexico | Gretchen Whitmer kidnapping plot | Prompt Global Strike
+2022-10-27,2022-10-28T12:00:00Z,9,7,1,1.122,10.136,Decommunization | A firefighting aircraft of the Italian Protezione Civile crashes on Mount Etna i | LGBT rights in Russia
+2022-10-28,2022-10-29T12:00:00Z,8,8,0,0,8.363,Russo-Ukrainian War | Attack on Paul Pelosi | China–Germany relations
+2022-10-29,2022-10-30T12:00:00Z,10,9,0,0,11.955,Russo-Ukrainian War | Israeli–Palestinian conflict | Essex lorry deaths
+2022-10-30,2022-10-31T12:00:00Z,8,6,0,0,9.983,2022 Brazilian general election | 2022 Morbi bridge collapse | Israeli–Palestinian conflict
+2022-10-31,2022-11-01T12:00:00Z,9,5,0,0,10.537,Russo-Ukrainian War | British Cycling CEO Brian Facer resigns after a recent series of controversial d | The Iranian Islamic Revolutionary Guard Corps seizes an oil tanker in internatio
+2022-11-01,2022-11-02T12:00:00Z,7,5,0,0,8.439,"2019–2022 Israeli political crisis, 2022 Israeli legislative election | 2022 Danish general election | Recognition of same-sex unions in Japan"
+2022-11-02,2022-11-03T12:00:00Z,10,8,1,0.974,12.164,2021–2022 North Korean missile tests | Russo-Ukrainian War | Ecuadorian President Guillermo Lasso declares a state of emergency in the provin
+2022-11-03,2022-11-04T12:00:00Z,11,9,2,1.939,12.877,Israeli–Palestinian conflict | 2021–2022 inflation surge | 2021–2022 North Korean missile tests
+2022-11-04,2022-11-05T12:00:00Z,3,3,0,0,3.037,Politics of Vanuatu | 2022 FIFA World Cup | 2022 monkeypox outbreak
 2022-11-05,2022-11-06T12:00:00Z,7,4,0,0,7.801,"Quebec registers its highest temperature ever recorded in November, which reache | Economy of Ghana | MLS Cup 2022"
-2022-11-06,2022-11-07T12:00:00Z,10,4,0,0,9.98,2022 NASCAR Cup Series | Syrian civil war | 2022 MotoGP World Championship
-2022-11-07,2022-11-08T12:00:00Z,4,3,0,0,4.202,"Foreign relations of Algeria | Russo-Ukrainian War | A fire occurs at a chemical plant in Brunswick, Georgia, United States, promptin"
-2022-11-08,2022-11-09T12:00:00Z,10,5,2,1.915,12.578,"2022 FIFA World Cup controversies | A student is killed in a shooting at Ingraham High School in Seattle, Washington | Four people are killed and twelve others are injured after a bombing attack in A"
-2022-11-09,2022-11-10T12:00:00Z,9,7,3,3.95,11.313,2021–2022 inflation surge | Russo-Ukrainian War | Islamist insurgency in the Sahel
-2022-11-10,2022-11-11T12:00:00Z,10,7,0,0,12.292,"Russo-Ukrainian War | Treatment of women by the Taliban | Ten people are killed, nine of them Indians, and many others are injured after a"
+2022-11-06,2022-11-07T12:00:00Z,10,4,0,0,9.88,2022 NASCAR Cup Series | 2022 MotoGP World Championship | Precision Air Flight 494
+2022-11-07,2022-11-08T12:00:00Z,4,3,0,0,4.035,"Russo-Ukrainian War | Foreign relations of Algeria | A fire occurs at a chemical plant in Brunswick, Georgia, United States, promptin"
+2022-11-08,2022-11-09T12:00:00Z,10,5,2,1.915,12.411,"2022 FIFA World Cup controversies | A student is killed in a shooting at Ingraham High School in Seattle, Washington | Four people are killed and twelve others are injured after a bombing attack in A"
+2022-11-09,2022-11-10T12:00:00Z,9,7,3,3.95,11.002,2021–2022 inflation surge | Russo-Ukrainian War | 2022 Atlantic hurricane season
+2022-11-10,2022-11-11T12:00:00Z,10,7,0,0,12.125,"Russo-Ukrainian War | Treatment of women by the Taliban | Ten people are killed, nine of them Indians, and many others are injured after a"
 2022-11-11,2022-11-12T12:00:00Z,5,4,1,1.006,5.597,"Russo-Ukrainian War | Accession of East Timor to ASEAN | 2022 food crises, Economic impact of the 2022 Russian invasion of Ukraine"
 2022-11-12,2022-11-13T12:00:00Z,4,2,0,0,4.217,"2022 Bahraini general election | 2022 Dallas airshow mid-air collision | A bus falls into a canal in the Nile River Delta in Dakahlia Governorate, Egypt,"
 2022-11-13,2022-11-14T12:00:00Z,7,5,0,0,8.635,Terrorism in Turkey | 2022 Slovenian presidential election | Syrian civil war
@@ -4742,3 +4832,4 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2026-12-12,2026-12-13T12:00:00Z,8,4,0,0,8.625,At least nine people are injured when a 14-vehicle collision causes a fire in th | Gaza war | 2026 Strait of Hormuz crisis
 2026-12-13,2026-12-14T12:00:00Z,8,6,0,0,8.636,2026 BWF World Tour Finals | 2026 Transnistrian presidential election | 2026 Bangladesh political violence
 2026-12-14,2026-12-15T12:00:00Z,8,4,2,2.194,8.715,"Merriam-Webster declares the word ""agency"" their word of the year for 2026. | Third series euro redesign | In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 8"
+2026-12-15,2026-12-16T12:00:00Z,11,7,0,0,13.51,2026 Bangladesh political violence | 2026 Huining earthquake | Intra-African migration
