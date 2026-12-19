@@ -3218,34 +3218,125 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2021-09-14,2021-09-15T12:00:00Z,17,15,0,0,23.008,COVID-19 pandemic | 2021 United States gubernatorial elections | Aftermath of the assassination of Jovenel Moïse
 2021-09-15,2021-09-16T12:00:00Z,12,9,0,0,15.704,"COVID-19 pandemic | U.S. President Joe Biden, U.K. Prime Minister Boris Johnson, and Australian Prim | USA Gymnastics sex abuse scandal"
 2021-09-16,2021-09-17T12:00:00Z,23,14,0,0,30.775,COVID-19 pandemic | AUKUS | A recent paper in the journal Nature reports that although the 2019–20 Australia
-2021-12-17,2021-12-18T12:00:00Z,21,17,1,0.943,20.635,COVID-19 pandemic | Russia–NATO relations | Syrian civil war
-2021-12-18,2021-12-19T12:00:00Z,10,7,0,0,11.029,COVID-19 pandemic | 2021 Karachi explosion | Three workers are killed and three other people are injured when two cranes coll
-2021-12-19,2021-12-20T12:00:00Z,13,9,0,0,15.59,COVID-19 pandemic | 2021 Chilean general election | 2021 Semeru eruption
-2021-12-20,2021-12-21T12:00:00Z,25,22,0,0,32.8,COVID-19 pandemic | Russia–NATO relations | Allied Democratic Forces insurgency
-2021-12-21,2021-12-22T12:00:00Z,18,16,0,0,24.373,COVID-19 pandemic | Yemeni Civil War | Insurgency in the Maghreb
-2021-12-22,2021-12-23T12:00:00Z,22,20,0,0,31.177,"COVID-19 pandemic | 2021 Madagascar shipwreck | The University of Hong Kong demolishes the Pillar of Shame overnight, a momument"
-2021-12-23,2021-12-24T12:00:00Z,23,21,0,0,34.331,COVID-19 pandemic | European migrant crisis | Workfare
-2021-12-24,2021-12-25T12:00:00Z,20,18,1,1.131,27.93,COVID-19 pandemic | 2021 Russo-Ukrainian crisis | 2021 Bangladesh ferry fire
-2021-12-25,2021-12-26T12:00:00Z,14,13,1,1.068,19.567,"COVID-19 pandemic | 2021 Cumbre Vieja eruption | James Webb Space Telescope, Ariane flight VA256"
-2021-12-26,2021-12-27T12:00:00Z,11,10,0,0,16.88,"COVID-19 pandemic | The Taliban regime dissolves Afghanistan's Independent Election Commission, sayi | Iran–Israel proxy conflict"
-2021-12-27,2021-12-28T12:00:00Z,15,13,0,0,25.747,COVID-19 pandemic | Late December 2021 Bahia floods
-2021-12-28,2021-12-29T12:00:00Z,20,15,0,0,30.768,COVID-19 pandemic | Iran–Israel conflict during the Syrian civil war | At least 38 people are killed in the collapse of a private gold mine in En Nahud
-2021-12-29,2021-12-30T12:00:00Z,19,15,0,0,26.667,COVID-19 pandemic | 2021 Somali political crisis | A Russian law requiring foreign travellers and migrant workers to undergo mandat
+2021-09-17,2021-09-18T12:00:00Z,23,20,0,0,31.214,"COVID-19 pandemic | AUKUS | Ank Bijleveld, the Minister of Defence of the Netherlands, resigns following a m"
+2021-09-18,2021-09-19T12:00:00Z,17,12,0,0,20.241,COVID-19 pandemic | Notre-Dame de Paris fire | SpaceX's Inspiration4 mission lands in the Atlantic Ocean off the coast of Flori
+2021-09-19,2021-09-20T12:00:00Z,16,15,0,0,20.464,COVID-19 pandemic | 73rd Primetime Emmy Awards | 2021 La Palma eruption
+2021-09-20,2021-09-21T12:00:00Z,25,19,2,2.261,35.917,COVID-19 pandemic | 2021 Canadian federal election | 2021 La Palma eruption
+2021-09-21,2021-09-22T12:00:00Z,20,16,0,0,25.884,"COVID-19 pandemic | COVID-19 protests in Australia, COVID-19 pandemic in Victoria | Death of Gabby Petito"
+2021-09-22,2021-09-23T12:00:00Z,25,17,2,2.625,31.492,"COVID-19 pandemic | Chinese property giant Evergrande announces that it has agreed on a method of pa | Gunmen open fire against a vehicle carrying Serhiy Shefir, one of the officials "
+2021-09-23,2021-09-24T12:00:00Z,19,17,1,1.068,25.786,COVID-19 pandemic | France–United States relations | Afghanistan conflict
+2021-09-24,2021-09-25T12:00:00Z,21,18,1,1.026,28.436,"COVID-19 pandemic | Arrest of Meng Wanzhou, Detention of Michael Spavor and Michael Kovrig, Canada–C | Afghanistan conflict"
+2021-09-25,2021-09-26T12:00:00Z,17,14,1,1.068,24.25,COVID-19 pandemic | Afghanistan conflict | 2021 Icelandic parliamentary election
+2021-09-26,2021-09-27T12:00:00Z,20,14,2,2.386,25.885,"COVID-19 pandemic | 2021 German federal election | Yahoo! News reports that members of the Central Intelligence Agency (CIA), inclu"
+2021-09-27,2021-09-28T12:00:00Z,23,20,1,0.943,29.112,"COVID-19 pandemic | Bharat Bandh | Power outages are reported in the Northeast China provinces of Liaoning, Jilin, "
+2021-09-28,2021-09-29T12:00:00Z,22,15,2,2.115,27.892,COVID-19 pandemic | 2021 Cumbre Vieja volcanic eruption | Capital Gazette shooting
+2021-09-29,2021-09-30T12:00:00Z,19,15,0,0,24.074,"COVID-19 pandemic | COVID-19 misinformation | France–United Kingdom relations, 2021 Jersey dispute"
+2021-09-30,2021-10-01T12:00:00Z,20,18,1,0.943,25.156,COVID-19 pandemic | Nuclear program of Iran | A 96-year-old German woman accused of collaborating with the SS in the deaths of
+2021-10-01,2021-10-02T12:00:00Z,19,17,2,2.15,26.175,COVID-19 pandemic | 2021 Georgian local elections | Aftermath of the Fall of Kabul
+2021-10-02,2021-10-03T12:00:00Z,14,12,0,0,18.254,COVID-19 pandemic | Afghanistan conflict | Mali War
+2021-10-03,2021-10-04T12:00:00Z,18,14,1,1.068,20.86,COVID-19 pandemic | Pandora Papers | Afghanistan conflict
+2021-10-04,2021-10-05T12:00:00Z,24,20,1,1.536,28.608,COVID-19 pandemic | Evergrande liquidity crisis | 2021 Facebook outage
+2021-10-05,2021-10-06T12:00:00Z,20,14,1,0.907,25.965,COVID-19 pandemic | Afghanistan conflict | Russian actress Yulia Peresild and film director Klim Shipenko launch into space
+2021-10-06,2021-10-07T12:00:00Z,20,16,0,0,25.009,COVID-19 pandemic | Afghanistan conflict | Russia–NATO relations
+2021-10-07,2021-10-08T12:00:00Z,19,14,1,1.107,24.761,COVID-19 pandemic | Poland and the European Union | The trial against a 100-year-old former SS concentration camp guard begins in Ge
+2021-10-08,2021-10-09T12:00:00Z,20,12,3,4.191,27.178,COVID-19 pandemic | Public sector undertakings in India | At least five people are confirmed dead after flash flooding occurs in parts of 
+2021-10-09,2021-10-10T12:00:00Z,15,13,0,0,18.98,COVID-19 pandemic | Afghanistan conflict | The Deir Ammar and Zahrani power stations shut down in Lebanon after running out
+2021-10-10,2021-10-11T12:00:00Z,13,9,1,1.193,16.631,"COVID-19 pandemic | Cross-Strait relations | Southwest Airlines cancels more than 1,000 flights and delays hundreds more over"
+2021-10-11,2021-10-12T12:00:00Z,17,14,1,1.193,22.368,"COVID-19 pandemic | Economists David Card, Joshua Angrist and Guido Imbens are awarded the 2021 Nobe | Two people are killed, and two homes and a UPS delivery van are destroyed after "
+2021-10-12,2021-10-13T12:00:00Z,14,10,3,2.843,14.823,COVID-19 pandemic | Insurgency in Jammu and Kashmir | Korean wave
+2021-10-13,2021-10-14T12:00:00Z,14,9,0,0,17.831,"COVID-19 pandemic | A Cessna 172 with two pilots crashes near Halat, Lebanon, during training. Rescu | Iqaluit, capital of the Canadian territory of Nunavut, issues a state of emergen"
+2021-10-14,2021-10-15T12:00:00Z,17,12,2,2.052,20.518,COVID-19 pandemic | 2021 Beirut clashes | Aftermath of Lion Air Flight 610 and Ethiopian Airlines Flight 302
+2021-10-15,2021-10-16T12:00:00Z,19,15,0,0,26.485,COVID-19 pandemic | Afghanistan conflict | Killing of David Amess
+2021-10-16,2021-10-17T12:00:00Z,13,8,0,0,15.261,"COVID-19 pandemic | Hong Kong national security law | Eleven people drown during a school outing for a river clean-up in West Java, In"
+2021-10-17,2021-10-18T12:00:00Z,11,8,0,0,13.094,COVID-19 pandemic | Floods in India | 2021 Cape Verdean presidential election
+2021-10-18,2021-10-19T12:00:00Z,19,15,1,1.193,24.94,COVID-19 pandemic | Me Too movement | Egor Babaev and collaborators with the KTH Royal Institute of Technology publish
+2021-10-19,2021-10-20T12:00:00Z,15,12,0,0,19.197,COVID-19 pandemic | Aftermath of the 2021 United States Capitol attack | Global investment bank Credit Suisse agrees to pay a US$475 million fine to U.S.
+2021-10-20,2021-10-21T12:00:00Z,12,9,0,0,15.696,"COVID-19 pandemic | Xenotransplantation | Mount Aso in Kumamoto Prefecture, Japan, erupts, sending smoke 3,500 meters into"
+2021-10-21,2021-10-22T12:00:00Z,21,15,0,0,29.136,COVID-19 pandemic | Capital punishment in Syria | Cinematographer Halyna Hutchins is killed during the production of the upcoming 
+2021-10-22,2021-10-23T12:00:00Z,17,15,1,0.893,22.869,COVID-19 pandemic | Killing of David Amess | Assailants armed with guns and knives attack an Islamic seminary at Balukhali re
+2021-10-23,2021-10-24T12:00:00Z,13,12,0,0,16.196,COVID-19 pandemic | One person is killed and seven more are wounded as a bomb explode at a bar in Ka | Illegal drug trade in Colombia
+2021-10-24,2021-10-25T12:00:00Z,6,3,0,0,6.838,COVID-19 pandemic | The Canadian Coast Guard and local firefighters combat a fire on board the MV Zi | Somali Civil War
+2021-10-25,2021-10-26T12:00:00Z,25,21,1,1.007,35.008,"COVID-19 pandemic | October 2021 Sudanese coup d'état, Sudanese transition to democracy | Impact of the COVID-19 pandemic on sports"
+2021-10-26,2021-10-27T12:00:00Z,19,16,1,1.093,25.814,"COVID-19 pandemic | Aftermath of the 2021 Sudanese coup d'état | Presidency of Jair Bolsonaro, 2021 Brazilian protests, COVID-19 pandemic in Braz"
+2021-10-27,2021-10-28T12:00:00Z,22,20,1,1.026,27.594,"COVID-19 pandemic | War in Donbas, Russia–Ukraine relations | COVID-19 pandemic in Brazil, Presidency of Jair Bolsonaro"
+2021-10-28,2021-10-29T12:00:00Z,21,13,1,0.979,26.743,"COVID-19 pandemic | 2021 Jersey dispute, France–United Kingdom relations | Human rights in Cuba"
+2021-10-29,2021-10-30T12:00:00Z,20,19,1,1.068,26.014,"COVID-19 pandemic | LGBT rights in Afghanistan, Treatment of women by the Taliban | Solar cycle 25"
+2021-10-30,2021-10-31T12:00:00Z,15,15,1,0.915,17.68,COVID-19 pandemic | Aftermath of the October 2021 Sudanese coup d'état | United States–European Union relations
+2021-10-31,2021-11-01T12:00:00Z,13,10,0,0,15.062,COVID-19 pandemic | 2021 Salisbury rail crash | North Macedonian Prime Minister Zoran Zaev announces his resignation following a
+2021-11-01,2021-11-02T12:00:00Z,18,13,0,0,25.842,"COVID-19 pandemic | Marina del Pilar Ávila Olmeda is sworn in as the Governor of Baja California, ma | COVID-19 pandemic in mainland China, Impact of the COVID-19 pandemic on tourism,"
+2021-11-02,2021-11-03T12:00:00Z,18,13,1,1.193,24.694,COVID-19 pandemic | Tigray War | 2021 United States elections
+2021-11-03,2021-11-04T12:00:00Z,28,23,2,2.186,35.659,COVID-19 pandemic | 2020–2021 H5N8 outbreak | Belarus–Poland relations
+2021-11-04,2021-11-05T12:00:00Z,11,10,1,0.86,14.482,COVID-19 pandemic | Politics of Portugal | 2020–2021 H5N8 outbreak
+2021-11-05,2021-11-06T12:00:00Z,20,17,1,0.818,29.725,COVID-19 pandemic | Tigray War | Climate change
+2021-11-06,2021-11-07T12:00:00Z,10,8,0,0,14.277,COVID-19 pandemic | Tigray War | Afghanistan conflict
+2021-11-07,2021-11-08T12:00:00Z,8,8,0,0,10.454,COVID-19 pandemic | 2021 NASCAR Cup Series | Attempted assassination of Mustafa Al-Kadhimi
+2021-11-08,2021-11-09T12:00:00Z,22,15,1,1.026,28.726,COVID-19 pandemic | 2020–2021 H5N8 outbreak | European migrant crisis
+2021-11-09,2021-11-10T12:00:00Z,17,13,0,0,22.181,COVID-19 pandemic | Tigray War | Freetown fuel tanker explosion
+2021-11-10,2021-11-11T12:00:00Z,14,11,1,1.093,18.503,COVID-19 pandemic | 2020–2021 H5N8 outbreak | Politics of Sweden
+2021-11-11,2021-11-12T12:00:00Z,15,14,1,1.172,20.391,"COVID-19 pandemic | Belarus–Ukraine relations, 2021 Belarus–European Union border crisis | Social impact of the COVID-19 pandemic in the United Kingdom"
+2021-11-12,2021-11-13T12:00:00Z,18,13,0,0,22.953,"COVID-19 pandemic | COVID-19 pandemic in Latvia, Impact of the COVID-19 pandemic on politics | Britney Spears conservatorship dispute"
+2021-11-13,2021-11-14T12:00:00Z,11,11,0,0,14.336,COVID-19 pandemic | 2021 United Nations Climate Change Conference | 2021 Belarus–European Union border crisis
+2021-11-14,2021-11-15T12:00:00Z,13,11,0,0,16.662,COVID-19 pandemic | Astroworld Festival crowd crush | 2021 Bulgarian general election
+2021-11-15,2021-11-16T12:00:00Z,17,14,1,1.007,22.202,"COVID-19 pandemic | Merritt, British Columbia, Canada is evacuated after severe flooding inundated t | Liverpool Women's Hospital bombing"
+2021-11-16,2021-11-17T12:00:00Z,19,16,1,1.407,24.775,COVID-19 pandemic | 2021 Belarus–European Union border crisis | Gas prices for the United Kingdom and the European Union increase by 17% after t
+2021-11-17,2021-11-18T12:00:00Z,13,11,0,0,17.148,COVID-19 pandemic | 2021 Belarus–European Union border crisis; Estonia–Russia barrier | A Royal Air Force F-35 Lightning II jet crashes into the Mediterranean Sea durin
+2021-11-18,2021-11-19T12:00:00Z,14,11,0,0,18.609,COVID-19 pandemic | 2021 Belarus–European Union border crisis | 2021 Tongan general election
+2021-11-19,2021-11-20T12:00:00Z,14,12,0,0,20.798,COVID-19 pandemic | Kenosha unrest shooting | Politics of Iraq
+2021-11-20,2021-11-21T12:00:00Z,8,8,0,0,11.479,"COVID-19 pandemic | 2021 Malacca state election | Water crisis in Iran, 2016–2021 Iranian protests"
+2021-11-21,2021-11-22T12:00:00Z,5,4,0,0,6.292,"COVID-19 pandemic | Waukesha Christmas Parade attack | The Taliban issues new guidelines for television broadcasts, mandating that fema"
+2021-11-22,2021-11-23T12:00:00Z,12,11,1,0.86,16.343,COVID-19 pandemic | Bulgaria–United States relations | Aftermath of the 2021 Venezuelan regional elections
+2021-11-23,2021-11-24T12:00:00Z,14,9,1,1.122,18.822,COVID-19 pandemic | Colombian peace process | 2021 Waukesha Christmas parade car rampage
+2021-11-24,2021-11-25T12:00:00Z,21,16,0,0,28.798,COVID-19 pandemic | Russo-Ukrainian War | Sweden's Riksdag votes for Social Democrat leader Magdalena Andersson to become 
+2021-11-25,2021-11-26T12:00:00Z,24,18,0,0,35.407,COVID-19 pandemic | 2021 Solomon Islands unrest | Listvyazhnaya mine disaster
+2021-11-26,2021-11-27T12:00:00Z,16,13,1,1.474,23.114,COVID-19 pandemic | 2021 Solomon Islands unrest | France–Italy relations
+2021-11-27,2021-11-28T12:00:00Z,9,9,1,1.165,13.483,COVID-19 pandemic | 2021–22 European windstorm season | List of events affected by the COVID-19 pandemic
+2021-11-28,2021-11-29T12:00:00Z,18,17,0,0,24.893,COVID-19 pandemic | Islamic State insurgency in Iraq | 2021 Czech legislative election
+2021-11-29,2021-11-30T12:00:00Z,12,9,0,0,16.604,COVID-19 pandemic | Russo-Ukrainian War | Researchers from the National Autonomous University of Mexico discover two new a
+2021-11-30,2021-12-01T12:00:00Z,13,12,0,0,18.771,COVID-19 pandemic | 2021 Honduran general election | 2022 Philippine presidential election
+2021-12-01,2021-12-02T12:00:00Z,16,15,0,0,24.76,COVID-19 pandemic | 2021 Australian Parliament House sexual misconduct allegations | Aftermath of COP26
+2021-12-02,2021-12-03T12:00:00Z,14,14,0,0,19.298,COVID-19 pandemic | 2021 Australian Parliament House sexual misconduct allegations | 2021–22 NBA season
+2021-12-03,2021-12-04T12:00:00Z,16,12,0,0,21.467,COVID-19 pandemic | Police in Bosnia and Herzegovina arrest seven suspected war criminals in Bijelji | Magnus Carlsen defeats challenger Ian Nepomniachtchi in Game 6 of the 2021 World
+2021-12-04,2021-12-05T12:00:00Z,11,10,0,0,15.398,"COVID-19 pandemic | COVID-19 pandemic in Brazil, List of events affected by the COVID-19 pandemic | 2021 Gambian presidential election"
+2021-12-05,2021-12-06T12:00:00Z,6,5,0,0,7.858,COVID-19 pandemic | 2021 Apure clashes | Indian soldiers of the Assam Rifles mistakenly open fire on a group of miners re
+2021-12-06,2021-12-07T12:00:00Z,15,13,0,0,19.878,"COVID-19 pandemic | In Madagascar, twenty people, including two French nationals, are charged with c | Tigray War"
+2021-12-07,2021-12-08T12:00:00Z,21,16,2,1.761,27.599,COVID-19 pandemic | Syrian civil war | Gitega prison fire
+2021-12-08,2021-12-09T12:00:00Z,14,13,0,0,19.425,COVID-19 pandemic | Concerns and controversies at the 2022 Winter Olympics | The bones of over 100 Indigenous Australian Kaurna people are repatriated from t
+2021-12-09,2021-12-10T12:00:00Z,13,13,0,0,17.887,COVID-19 pandemic | HIV vaccine development | Smoking in New Zealand
+2021-12-10,2021-12-11T12:00:00Z,9,8,0,0,12.543,"COVID-19 pandemic | Tornado outbreak of December 10–11, 2021 | Foreign relations of Nicaragua, Foreign relations of Taiwan, Foreign relations o"
+2021-12-11,2021-12-12T12:00:00Z,12,10,0,0,15.75,"COVID-19 pandemic | MLS Cup 2021 | 2019–2021 Persian Gulf crisis, Iran–Israel proxy conflict"
+2021-12-12,2021-12-13T12:00:00Z,9,8,0,0,11.405,COVID-19 pandemic | 2021 Formula One World Championship | 2021 Banco de Oro hack
+2021-12-13,2021-12-14T12:00:00Z,19,17,0,0,25.72,"COVID-19 pandemic | Impact of the COVID-19 pandemic on sports | Tornado outbreak of December 10–11, 2021"
+2021-12-14,2021-12-15T12:00:00Z,13,11,0,0,17.705,COVID-19 pandemic | Indictment and arrest of Julian Assange | Cap-Haïtien fuel tanker explosion
+2021-12-15,2021-12-16T12:00:00Z,24,17,0,0,33.487,"COVID-19 pandemic | A privately-owned Gulfstream GIVSP jet crashes near Santo Domingo in the Dominic | A fire occurs at the World Trade Centre Hong Kong, injuring 13 people and leavin"
+2021-12-16,2021-12-17T12:00:00Z,18,16,0,0,25.997,COVID-19 pandemic | Syrian civil war | Caretaker Prime Minister of the Netherlands Mark Rutte is appointed as formateur
+2021-12-17,2021-12-18T12:00:00Z,21,17,1,0.765,27.632,"COVID-19 pandemic | Russia–NATO relations | Brazil, Denmark, Latvia, Poland, Slovakia, the United Kingdom and the United Sta"
+2021-12-18,2021-12-19T12:00:00Z,10,7,0,0,12.461,COVID-19 pandemic | An armed land dispute between the residents of the Nahualá and Santa Catarina Ix | 2021 Karachi explosion
+2021-12-19,2021-12-20T12:00:00Z,13,9,0,0,15.545,"COVID-19 pandemic | 2021 Chilean general election | A ""tornado-like"" severe weather event impacts Sydney's Northern Beaches on Austr"
+2021-12-20,2021-12-21T12:00:00Z,25,22,0,0,36.632,COVID-19 pandemic | Russia–NATO relations | The trial of Aung San Suu Kyi is delayed by Burmese courts until December 27.
+2021-12-21,2021-12-22T12:00:00Z,18,16,0,0,26.905,"COVID-19 pandemic | Three inmates in Japan are executed by hanging, marking the first executions in  | Insurgency in the Maghreb"
+2021-12-22,2021-12-23T12:00:00Z,22,20,0,0,32.319,COVID-19 pandemic | 2021 Madagascar shipwreck | Syrian civil war
+2021-12-23,2021-12-24T12:00:00Z,23,21,0,0,34.687,COVID-19 pandemic | European migrant crisis | Workfare
+2021-12-24,2021-12-25T12:00:00Z,20,18,1,1.006,27.159,COVID-19 pandemic | 2021 Russo-Ukrainian crisis | 2021 Bangladesh ferry fire
+2021-12-25,2021-12-26T12:00:00Z,14,13,1,1.068,19.261,"COVID-19 pandemic | 2021 Cumbre Vieja eruption | James Webb Space Telescope, Ariane flight VA256"
+2021-12-26,2021-12-27T12:00:00Z,11,10,0,0,16.35,"COVID-19 pandemic | Iran–Israel proxy conflict | The Taliban regime dissolves Afghanistan's Independent Election Commission, sayi"
+2021-12-27,2021-12-28T12:00:00Z,15,13,0,0,25.272,COVID-19 pandemic | Late December 2021 Bahia floods
+2021-12-28,2021-12-29T12:00:00Z,20,15,0,0,29.247,COVID-19 pandemic | Iran–Israel conflict during the Syrian civil war | The Supreme Court of Russia orders the liquidation of human rights group Memoria
+2021-12-29,2021-12-30T12:00:00Z,19,15,0,0,25.977,COVID-19 pandemic | 2021 Somali political crisis | A Russian law requiring foreign travellers and migrant workers to undergo mandat
 2021-12-30,2021-12-31T12:00:00Z,13,11,1,1.193,19.68,"COVID-19 pandemic | Mali War | Tesla orders a recall of over 475,000 Model 3 and Model S cars due to safety def"
-2021-12-31,2022-01-01T12:00:00Z,14,12,0,0,21.585,COVID-19 pandemic | Insurgency in Khyber Pakhtunkhwa | Six soldiers from Niger and Nigeria are killed and 16 others are wounded during 
-2022-01-01,2022-01-02T12:00:00Z,14,11,0,0,19.117,COVID-19 pandemic | Twelve people are killed and 13 more are injured during a stampede at the Vaishn | 2021–2022 Boulder County fires
-2022-01-02,2022-01-03T12:00:00Z,9,5,0,0,11.307,COVID-19 pandemic | An Azerbaijani State Border Service guard kills three fellow servicemen at his p | Syrian civil war
-2022-01-03,2022-01-04T12:00:00Z,15,15,1,1.11,21.192,COVID-19 pandemic | Spillover of the Somali Civil War | Evergrande liquidity crisis
+2021-12-31,2022-01-01T12:00:00Z,14,12,0,0,21.413,COVID-19 pandemic | Insurgency in Khyber Pakhtunkhwa | Six soldiers from Niger and Nigeria are killed and 16 others are wounded during 
+2022-01-01,2022-01-02T12:00:00Z,14,11,0,0,18.605,COVID-19 pandemic | Twelve people are killed and 13 more are injured during a stampede at the Vaishn | 2021–2022 Boulder County fires
+2022-01-02,2022-01-03T12:00:00Z,9,5,0,0,11.224,COVID-19 pandemic | An Azerbaijani State Border Service guard kills three fellow servicemen at his p | Syrian civil war
+2022-01-03,2022-01-04T12:00:00Z,15,15,1,0.943,20.49,COVID-19 pandemic | Cyberwarfare and Iran | Spillover of the Somali Civil War
 2022-01-04,2022-01-05T12:00:00Z,21,16,1,1.193,31.867,"COVID-19 pandemic | The Cyberspace Administration of China announces that, beginning on February 15, | A search continues for 14 people missing at sea in the Solomon Islands, after th"
-2022-01-05,2022-01-06T12:00:00Z,28,20,0,0,46.834,COVID-19 pandemic | 2022 Kazakh protests | 2022 Philadelphia apartment fire
-2022-01-06,2022-01-07T12:00:00Z,24,20,0,0,39.222,"COVID-19 pandemic | 2022 Kazakh protests | 2022 Australian Open, Impact of the COVID-19 pandemic on sports"
-2022-01-07,2022-01-08T12:00:00Z,16,15,0,0,25.064,COVID-19 pandemic | 2022 Kazakh protests | Murder of Ahmaud Arbery
-2022-01-08,2022-01-09T12:00:00Z,12,10,0,0,15.66,COVID-19 pandemic | 2022 Murree snowstorm | Capitólio rock collapse
-2022-01-09,2022-01-10T12:00:00Z,11,11,0,0,16.13,COVID-19 pandemic | 2022 Bronx apartment fire | 2022 Kazakh protests
-2022-01-10,2022-01-11T12:00:00Z,22,19,0,0,30.913,COVID-19 pandemic | The United States Mint announces that they have started shipping the first coins | Xenotransplantation
-2022-01-11,2022-01-12T12:00:00Z,8,7,0,0,11.875,"COVID-19 pandemic | President of the European Parliament David Sassoli dies in Aviano, Italy and is "
+2022-01-05,2022-01-06T12:00:00Z,28,20,0,0,46.22,COVID-19 pandemic | 2022 Kazakh protests | 2022 Philadelphia apartment fire
+2022-01-06,2022-01-07T12:00:00Z,24,20,0,0,38.756,"COVID-19 pandemic | 2022 Kazakh protests | COVID-19 pandemic in France, Vaccine passports during the COVID-19 pandemic"
+2022-01-07,2022-01-08T12:00:00Z,16,15,0,0,24.964,COVID-19 pandemic | 2022 Kazakh protests | Discoveries of exoplanets
+2022-01-08,2022-01-09T12:00:00Z,12,10,0,0,15.577,COVID-19 pandemic | 2022 Murree snowstorm | Capitólio rock collapse
+2022-01-09,2022-01-10T12:00:00Z,11,11,0,0,16.058,COVID-19 pandemic | 2022 Bronx apartment fire | 2022 Kazakh protests
+2022-01-10,2022-01-11T12:00:00Z,22,19,0,0,30.7,COVID-19 pandemic | The United States Mint announces that they have started shipping the first coins | Xenotransplantation
+2022-01-11,2022-01-12T12:00:00Z,8,7,0,0,11.775,"COVID-19 pandemic | President of the European Parliament David Sassoli dies in Aviano, Italy and is "
 2022-01-12,2022-01-13T12:00:00Z,9,8,1,1.026,12.376,COVID-19 pandemic | Israel and the Argentine foreign ministry separately issue condemnations against | Ban of Twitter in Nigeria
-2022-01-13,2022-01-14T12:00:00Z,20,16,0,0,29.863,"COVID-19 pandemic | 2021–2022 Russo-Ukrainian crisis, Russia–United States relations | As part of the fallout from his ongoing civil sexual assault trial, Prince Andre"
+2022-01-13,2022-01-14T12:00:00Z,20,16,0,0,29.78,"COVID-19 pandemic | 2021–2022 Russo-Ukrainian crisis, Russia–United States relations | As part of the fallout from his ongoing civil sexual assault trial, Prince Andre"
 2022-01-14,2022-01-15T12:00:00Z,14,14,0,0,19.809,COVID-19 pandemic | Earthquakes in Indonesia | 2022 Ukraine cyberattack
 2022-01-15,2022-01-16T12:00:00Z,9,7,0,0,13.95,2022 Hunga Tonga eruption and tsunami | COVID-19 pandemic | Colleyville synagogue hostage crisis
 2022-01-16,2022-01-17T12:00:00Z,9,7,1,1.026,11.449,Impact of the COVID-19 pandemic on sports | 2022 Hunga Tonga eruption and tsunami | COVID-19 pandemic
@@ -5044,3 +5135,4 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2026-12-14,2026-12-15T12:00:00Z,8,4,2,2.194,8.715,"Merriam-Webster declares the word ""agency"" their word of the year for 2026. | Third series euro redesign | In the Philippines, Romblon governor Trina Firmalo-Fabic reports that at least 8"
 2026-12-15,2026-12-16T12:00:00Z,11,7,0,0,13.51,2026 Bangladesh political violence | 2026 Huining earthquake | Intra-African migration
 2026-12-16,2026-12-17T12:00:00Z,14,10,2,2.136,15.281,Middle Eastern crisis | 2026 Dominican general election | Television licensing in the United Kingdom
+2026-12-17,2026-12-18T12:00:00Z,19,15,3,3.444,21.364,Middle Eastern crisis | Impeachment trial of Sara Duterte | Electoral reform in the United Kingdom
