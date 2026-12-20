@@ -112,6 +112,14 @@ h3{font-size:13px;margin:0;color:var(--mute);font-weight:600}
 .golive[hidden]{display:none}
 .drawbar{position:absolute;left:6px;top:48px;z-index:5;display:flex;flex-direction:column;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:2px}
 .drawbar[hidden]{display:none}
+.rpbar{position:absolute;left:6px;bottom:6px;z-index:6;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:2px 4px 3px;max-width:calc(100% - 100px)}
+.rpbar[hidden],.rphint[hidden]{display:none}
+.rpbtns{display:flex;align-items:center;gap:2px}
+.rpbar button{flex:none;width:34px;height:34px;border:0;border-radius:4px;background:none;color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.rpbar button:active{background:var(--line)}
+.rpbar select{flex:none;width:56px;min-height:34px;border:0;background:transparent;color:var(--ink);font-size:13px}
+.rpinfo{font-size:11px;color:var(--mute);padding:0 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rphint{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);z-index:6;background:var(--panel);border:1px solid var(--acc);color:var(--ink);border-radius:6px;padding:8px 12px;font-size:13px;pointer-events:none;max-width:80%;text-align:center}
 .drawbar button{width:34px;height:34px;border:0;border-radius:4px;background:none;color:var(--mute);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
 .drawbar button[aria-pressed=true]{color:var(--acc);background:var(--line)}
 .prgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;margin-top:6px}
@@ -307,12 +315,22 @@ body[data-tab=chart] aside,body[data-tab=cmp] aside,body[data-tab=ev] aside{bord
             <select id="cType" aria-label="차트 종류"><option value="candle">캔들</option><option value="ha">HA</option><option value="bar">바</option><option value="line">선</option><option value="area">영역</option></select>
             <select id="cScale" aria-label="가격 눈금"><option value="normal">일반</option><option value="log">로그</option><option value="pct">%</option></select>
             <button id="drawBtn" aria-label="그리기 도구" title="그리기 도구" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></button>
+            <button id="rpBtn" aria-label="바 리플레이" title="바 리플레이" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M10 9l5 3-5 3z"/></svg></button>
             <button id="fsBtn" aria-label="전체화면" title="전체화면" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
           </div>
         </div>
         <div class="chart bn ch-main"><div class="legend" id="maLeg"></div><div class="xtip" id="xTip" hidden></div><div class="cdown" id="cDown" hidden></div><div id="cMain" style="position:absolute;inset:0"></div>
           <svg class="drawsvg" id="drawSvg" aria-hidden="true"></svg><div class="hl" id="hlHi" hidden></div><div class="hl" id="hlLo" hidden></div>
           <button class="golive" id="goLive" hidden aria-label="최신 봉으로" title="최신 봉으로">»</button>
+          <div class="rphint" id="rpHint" hidden>시작할 봉을 탭하세요. 그 뒤는 가려집니다.</div>
+          <div class="rpbar" id="rpBar" hidden role="toolbar" aria-label="바 리플레이">
+            <div class="rpbtns"><button id="rpExit" aria-label="리플레이 끝내기" title="끝내기"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            <button id="rpBack" aria-label="한 봉 뒤로" title="한 봉 뒤로"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6v12M6 12l9-6v12z"/></svg></button>
+            <button id="rpPlay" aria-label="재생" title="재생"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg></button>
+            <button id="rpStep" aria-label="한 봉 앞으로" title="한 봉 앞으로"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6v12M18 12L9 6v12z"/></svg></button>
+            <select id="rpSpeed" aria-label="재생 속도"><option value="1">1×</option><option value="2">2×</option><option value="5">5×</option><option value="10">10×</option></select></div>
+            <div class="rpinfo" id="rpInfo"></div>
+          </div>
           <div class="drawbar" id="drawBar" hidden role="toolbar" aria-label="그리기">
             <button data-draw="h" aria-pressed="false" aria-label="수평선" title="수평선"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18"/></svg></button>
             <button data-draw="t" aria-pressed="false" aria-label="추세선" title="추세선"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19L19 5"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="5" r="1.6"/></svg></button>
@@ -445,7 +463,8 @@ const TZ = -new Date().getTimezoneOffset() * 60;   // 분봉은 차트가 현지
 const fmtT = t => new Date(t * 1000).toISOString().slice(0, 16).replace('T', ' ');
 const live = { gen: 0, ws: null, obj: null, timer: null, retry: 0, hover: false, rerender: 0, t: null, raf: 0, full: false, cd: null };
 const IVMS = { '1m': 6e4, '5m': 3e5, '15m': 9e5, '1h': 36e5, '4h': 144e5, '1d': 864e5 };   // 바이낸스 봉은 UTC 기준으로 이 길이마다 끊긴다
-const cur = () => live.obj && live.obj.s === state.sym ? live.obj : S[state.sym];
+const curBase = () => live.obj && live.obj.s === state.sym ? live.obj : S[state.sym];
+const cur = () => RP.on ? rpView(curBase()) : curBase();
 function volBar(s, i, t) { return { time: s.time[i], value: s.v[i], color: (s.c[i] >= s.o[i] ? t.up : t.dn).replace('rgb', 'rgba').replace(')', ',.25)') }; }
 function setLive(msg, warn, delayed) { const n = $('liveNote'); n.textContent = msg; n.className = 'note' + (msg && !warn ? (delayed ? ' delayed' : ' live') : '') + (warn ? ' livewarn' : ''); }
 async function bnKlines(sym, iv, limit) {
@@ -538,7 +557,7 @@ function startLive() {
     function paint() {
       if (live.raf) return;
       live.raf = requestAnimationFrame(() => {
-        live.raf = 0; if (gen !== live.gen) return;
+        live.raf = 0; if (gen !== live.gen || RP.on) return;   // 리플레이 중에는 실시간 봉을 그리지 않는다
         if (live.full || Date.now() - live.rerender > 30000) { live.full = false; live.rerender = Date.now(); renderChart(false); return; }
         const i = s.time.length - 1;
         if (ser.px) ser.px.s.update(pxPoint(s, i));
@@ -753,14 +772,23 @@ function initChart() {
     el.addEventListener('touchstart', e => { if (e.touches.length === 1 && e.target.closest('td:nth-child(3)')) c.applyOptions({ handleScroll: { vertTouchDrag: true } }); }, { capture: true, passive: true });
     el.addEventListener('touchend', off, { passive: true }); el.addEventListener('touchcancel', off, { passive: true });
   }
+  window.__labRP = () => ({ on: RP.on, pick: RP.pick, t: RP.t, playing: RP.playing, speed: RP.speed });   // 시험용
+  window.__labAllSeries = () => Object.values(ser);   // 시험용
   window.__labU = () => IND.low && IND.low.U;   // 시험용
   window.__labSeriesOf = k => ({ main: ser.px, vol: ser.vol, low: Object.values(ser).find(x => x.c === window.__labCharts.low) })[k].s;   // 시험용
   cM.subscribeClick(p => { if (DR.tool || Date.now() - DR.ate < 600) return; if (p.time) showDayNews(Math.floor(p.time / 86400)); });
   // 그리기 입력은 직접 탭을 잡는다(라이브러리 클릭은 빠른 두 번째 클릭을 삼킨다). 10px·0.5초 안에 떼면 탭
   { const el = $('cMain'); let d = null;
-    el.addEventListener('pointerdown', e => { d = DR.tool ? { x: e.clientX, y: e.clientY, t: Date.now() } : null; }, true);
-    el.addEventListener('pointerup', e => { if (!d || !DR.tool) return; const ok = Math.hypot(e.clientX - d.x, e.clientY - d.y) < 10 && Date.now() - d.t < 500; d = null; if (!ok) return;
-      const r = el.getBoundingClientRect(); DR.ate = Date.now(); drawClick({ point: { x: e.clientX - r.left, y: e.clientY - r.top } }); }, true); }
+    el.addEventListener('pointerdown', e => { d = DR.tool || RP.pick ? { x: e.clientX, y: e.clientY, t: Date.now() } : null; }, true);
+    el.addEventListener('pointerup', e => { if (!d || !(DR.tool || RP.pick)) return; const ok = Math.hypot(e.clientX - d.x, e.clientY - d.y) < 10 && Date.now() - d.t < 500; d = null; if (!ok) return;
+      const r = el.getBoundingClientRect(), pt = { x: e.clientX - r.left, y: e.clientY - r.top }; DR.ate = Date.now();
+      if (RP.pick) rpPick(pt.x); else drawClick({ point: pt }); }, true); }
+  $('rpBtn').onclick = () => { if (RP.on || RP.pick) rpExit(); else { drawTool(null); RP.pick = true; $('rpHint').hidden = false; $('rpBtn').setAttribute('aria-pressed', true); } };
+  $('rpExit').onclick = () => rpExit();
+  $('rpStep').onclick = () => { rpPause(); rpMove(1); };
+  $('rpBack').onclick = () => { rpPause(); rpMove(-1); };
+  $('rpPlay').onclick = () => RP.playing ? rpPause() : rpPlay();
+  $('rpSpeed').onchange = () => { RP.speed = +$('rpSpeed').value; };
   // 십자선: 한 창에서 뜨면 다른 창에도 같은 시각에 세로선(가격 위치는 NaN이라 가로선은 안 그린다)
   for (const c of allC()) c.subscribeCrosshairMove(p => {
     if (xsync) return;
@@ -769,8 +797,8 @@ function initChart() {
     try { for (const o of allC()) { if (o === c) continue; const sr = Object.values(ser).find(x => x.c === o); try { if (p && p.time && sr) o.setCrosshairPosition(NaN, p.time, sr.s); else o.clearCrosshairPosition(); } catch (e) {} } }
     finally { xsync = false; }
   });
-  $('cSym').onchange = () => { state.sym = $('cSym').value; save(); live.obj = null; drawTool(null); renderChart(true); startLive(); };
-  for (const b of tfBtns()) b.onclick = () => { if (ivSel.value === b.dataset.iv) return; ivSel.value = b.dataset.iv; live.obj = null; drawTool(null); renderChart(true); startLive(); };
+  $('cSym').onchange = () => { rpExit(true); state.sym = $('cSym').value; save(); live.obj = null; drawTool(null); renderChart(true); startLive(); };
+  for (const b of tfBtns()) b.onclick = () => { if (ivSel.value === b.dataset.iv) return; rpExit(true); ivSel.value = b.dataset.iv; live.obj = null; drawTool(null); renderChart(true); startLive(); };
   for (const b of document.querySelectorAll('#indBar [data-main]')) b.onclick = () => { const k = b.dataset.main; savePref(k === 'ev' ? 'evOn' : k, !onMain(k)); indSync(); renderChart(); };
   for (const b of document.querySelectorAll('#indBar [data-sub]')) b.onclick = () => toggleSub(b.dataset.sub);   // 누르면 켜고, 다시 누르면 끈다
   $('cMacro').onchange = () => { const v = $('cMacro').value; if (v) prefs.macro = v; toggleSub('M', !!v); };
@@ -779,7 +807,7 @@ function initChart() {
   $('cType').value = ctype(); $('cType').onchange = () => { savePref('ctype', $('cType').value); renderChart(); };
   $('cScale').value = prefs.cscale in { normal: 1, log: 1, pct: 1 } ? prefs.cscale : 'normal';
   $('cScale').onchange = () => { savePref('cscale', $('cScale').value); cM.priceScale('right').applyOptions({ mode: cscale() }); };
-  $('drawBtn').onclick = () => { const b = $('drawBar'); b.hidden = !b.hidden; $('drawBtn').setAttribute('aria-pressed', !b.hidden); if (b.hidden) drawTool(null); };
+  $('drawBtn').onclick = () => { if (RP.pick) rpExit(); const b = $('drawBar'); b.hidden = !b.hidden; $('drawBtn').setAttribute('aria-pressed', !b.hidden); if (b.hidden) drawTool(null); };
   for (const b of document.querySelectorAll('#drawBar [data-draw]')) b.onclick = () => drawTool(DR.tool === b.dataset.draw ? null : b.dataset.draw);
   $('drUndo').onclick = () => { drawTool(null); drawSave(drawList().slice(0, -1)); };
   $('drClear').onclick = () => { drawTool(null); drawSave([]); };
@@ -791,6 +819,57 @@ function initChart() {
   renderChart(true);
   startLive();
   requestAnimationFrame(frameTick);
+}
+/* ---------- 바 리플레이 ----------
+   고른 봉 뒤를 가리고 한 봉씩 앞으로 간다. 차트가 보는 데이터(cur) 자체를 기준 시각까지 잘라낸 사본으로 바꾸므로
+   모든 지표·범례·머리 시세가 그때까지의 데이터만으로 다시 계산된다(불안 지수의 기준 분포도 그때까지 봉만 쓴다).
+   기준은 봉 번호가 아니라 시각(RP.t)으로 둔다: 실시간으로 봉이 붙거나 다시 받아도 같은 봉을 가리킨다. */
+const RP = { on: false, pick: false, t: null, playing: false, speed: 1, timer: 0, cache: null };
+function rpView(b) {
+  let lo = 0, hi = b.time.length; while (lo < hi) { const m = (lo + hi) >> 1; if (b.time[m] <= RP.t) lo = m + 1; else hi = m; }
+  const c = RP.cache; if (c && c.b === b && c.n === lo) return c.v;
+  const v = { ...b, replay: true }; for (const k of ['d', 'time', 'o', 'h', 'l', 'c', 'v']) v[k] = b[k].slice(0, lo);
+  RP.cache = { b, n: lo, v }; return v;
+}
+function rpPick(x) {
+  const b = curBase(), n = b.time.length; if (n < 3) return;
+  const i = Math.max(1, Math.min(n - 2, Math.round(cM.timeScale().coordinateToLogical(x))));   // 뒤에 적어도 한 봉은 남긴다
+  RP.pick = false; $('rpHint').hidden = true; RP.on = true; RP.t = b.time[i]; RP.cache = null;
+  $('rpBar').hidden = false; rpRender(0);
+  setTimeout(xClear, 60);   // 탭한 자리에 라이브러리가 띄우는 십자선은 지운다(우리 탭 처리가 라이브러리보다 먼저 돈다)
+}
+// 한 봉 앞(+1)·뒤(-1). 마지막 봉이 화면에 보이고 있었으면 화면도 같이 민다
+function rpMove(dir) {
+  const b = curBase(), v = cur(), n = v.time.length, j = n - 1 + dir;
+  if (j < 1 || j >= b.time.length) { if (dir > 0) rpPause(); rpInfo(); return false; }
+  RP.t = b.time[j]; rpRender(dir); return j < b.time.length - 1;
+}
+function rpRender(dir) {
+  const ts = cM.timeScale(), r = ts.getVisibleLogicalRange(), n0 = RP.cache ? RP.cache.n : 0;
+  renderChart(false);
+  const n = cur().time.length;
+  if (r) { const follow = dir !== 0 && r.to >= n0 - 1.5, sh = follow ? n - n0 : 0; ts.setVisibleLogicalRange({ from: r.from + sh, to: r.to + sh }); }
+  rpInfo();
+}
+function rpInfo() {
+  const b = curBase(), v = cur(), n = v.time.length, left = b.time.length - n, t = v.time[n - 1];
+  $('rpInfo').textContent = `${v.intraday ? fmtT(t) : fmtD(v.d[n - 1])} · ` + (left ? `남은 ${left}봉` : '마지막 봉입니다');
+  $('rpPlay').innerHTML = RP.playing ? '<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>' : '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M7 5l12 7-12 7z"/></svg>';
+  $('rpPlay').setAttribute('aria-label', RP.playing ? '멈춤' : '재생');
+}
+// 재생: 1배 = 초당 1봉. 다음 봉은 지난 그리기가 끝난 뒤 예약해서, 그리기가 느려도 밀리지 않는다
+function rpPlay() {
+  if (!RP.on) return; RP.playing = true; rpInfo();
+  const tick = () => { if (!RP.playing) return; const t0 = performance.now(), more = rpMove(1); if (!more) { rpPause(); return; } RP.timer = setTimeout(tick, Math.max(0, 1000 / RP.speed - (performance.now() - t0))); };
+  RP.timer = setTimeout(tick, 1000 / RP.speed);
+}
+function rpPause() { RP.playing = false; clearTimeout(RP.timer); if (RP.on) rpInfo(); }
+// 끝내기: 전체 데이터로 돌아가 최신 봉을 보여 준다. quiet = 종목·봉을 바꾸느라 끄는 경우(그쪽에서 다시 그린다)
+function rpExit(quiet) {
+  const was = RP.on; rpPause(); RP.on = RP.pick = false; RP.cache = null;
+  $('rpHint').hidden = true; $('rpBar').hidden = true; $('rpBtn').setAttribute('aria-pressed', false);
+  if (was) xClear();
+  if (was && !quiet) { renderChart(false); cM.timeScale().scrollToPosition(6, false); }
 }
 /* ---------- 그리기 (종목별 저장, 시각은 UTC 초) ---------- */
 const DR = { tool: null, pend: null, ver: 0, els: [], built: -1, sym: null, ate: 0 };
@@ -876,7 +955,7 @@ function frameTick() {
 // 봉마감 카운트다운: 현재가 위치를 따라가고, 글자는 초가 바뀔 때만 바꾼다(코인 실시간일 때만)
 function cdTick(s, W, ax) {
   const el = $('cDown'), cd = live.cd;
-  const show = cd && cd.sym === state.sym && cd.iv === ivSel.value && s.src === 'binance';
+  const show = !RP.on && cd && cd.sym === state.sym && cd.iv === ivSel.value && s.src === 'binance';
   if (!show) { if (!el.hidden) el.hidden = true; return; }
   const i = s.time.length - 1, y = ser.px.s.priceToCoordinate(s.c[i]), H = $('cMain').clientHeight;
   if (y == null || y < 0 || y > H - 30) { if (!el.hidden) el.hidden = true; return; }
@@ -1082,7 +1161,7 @@ function xTip(p) {
 // 머리 오른쪽 통계: 코인은 바이낸스 24시간 통계, 그 외는 마지막 봉
 function renderStats() {
   const s = cur(), f = fmtP(precOf(s)), i = s.time.length - 1, st = live.stats, base = s.s.replace(/USDT$/, '');
-  const rows = s.src === 'binance'
+  const rows = s.src === 'binance' && !RP.on   // 리플레이 중에는 지금의 24시간 통계 대신 기준 봉
     ? [['24h 고가', st && st.sym === s.s ? f(st.h) : '–'], ['24h 저가', st && st.sym === s.s ? f(st.l) : '–'], [`24h 거래량(${base})`, st && st.sym === s.s ? fmtV(st.v) : '–'], ['24h 거래대금(USDT)', st && st.sym === s.s ? fmtV(st.q) : '–']]
     : [['고가', f(s.h[i])], ['저가', f(s.l[i])], ['거래량', fmtV(s.v[i])]];
   $('qStats').replaceChildren(...rows.flatMap(([k, v]) => [mk('dt', { text: k }), mk('dd', { text: v })]));
