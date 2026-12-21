@@ -3218,33 +3218,124 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2020-11-17,2020-11-18T12:00:00Z,32,29,1,1.093,46.212,COVID-19 pandemic | 2020 Nagorno-Karabakh war | War in Afghanistan
 2020-11-18,2020-11-19T12:00:00Z,34,28,3,3.785,54.311,"COVID-19 pandemic | Iran–United States relations, United States sanctions against Iran | Fitch Ratings downgrades Zambia's government debt to RD (restricted default) aft"
 2020-11-19,2020-11-20T12:00:00Z,33,26,0,0,53.213,COVID-19 pandemic | Tigray conflict | At least 19 people are killed in Uganda during protests triggered by the arrest 
-2021-02-19,2021-02-20T12:00:00Z,27,19,2,1.886,27.937,"COVID-19 pandemic | 47th G7 summit | In a 6–1 decision, the Federal Court of Malaysia rules that news portal Malaysia"
-2021-02-20,2021-02-21T12:00:00Z,18,16,0,0,19.858,COVID-19 pandemic | Syrian civil war | 2020–21 H5N8 outbreak
-2021-02-21,2021-02-22T12:00:00Z,21,15,0,0,25.974,COVID-19 pandemic | 2021 Australian Open | Insurgency in the Maghreb
-2021-02-22,2021-02-23T12:00:00Z,25,21,0,0,31.604,COVID-19 pandemic | Assassination of Luca Attanasio | Insurgency in Khyber Pakhtunkhwa
-2021-02-23,2021-02-24T12:00:00Z,25,21,0,0,31.921,COVID-19 pandemic | Crime in Italy | At least 75 inmates have been killed in simultaneous fights in three jails in Ec
-2021-02-24,2021-02-25T12:00:00Z,23,20,0,0,32.122,"COVID-19 pandemic | Nicolás Maduro's government declares European Union Ambassador to Venezuela Isab | Scientists discover the Dzharatitanis kingi, a Diplodocus-like dinosaur fossil, "
-2021-02-25,2021-02-26T12:00:00Z,28,26,0,0,37.431,"COVID-19 pandemic | LGBT rights in Malaysia, Judiciary of Malaysia | 2021 Myanmar protests"
-2021-02-26,2021-02-27T12:00:00Z,29,27,1,1.193,41.174,COVID-19 pandemic | 2021 Myanmar coup d'état | Allied Democratic Forces insurgency
-2021-02-27,2021-02-28T12:00:00Z,19,16,0,0,28.298,"COVID-19 pandemic | 2021 Myanmar protests | 2021 missile attacks in Saudi Arabia, Iran–Saudi Arabia proxy conflict"
-2021-02-28,2021-03-01T12:00:00Z,20,16,0,0,30.663,COVID-19 pandemic | 2021 Myanmar protests | Chadian security forces raid the home of opposition leader Yaya Dillo Djérou in 
-2021-03-01,2021-03-02T12:00:00Z,22,22,0,0,30.491,COVID-19 pandemic | Tigray War | Operation Madago Raya
-2021-03-02,2021-03-03T12:00:00Z,29,28,1,1.102,43.921,COVID-19 pandemic | War in Afghanistan | Somali Civil War
-2021-03-03,2021-03-04T12:00:00Z,34,27,3,3.467,45.343,"COVID-19 pandemic | COVID-19 pandemic in Australia; Economic impact of the COVID-19 pandemic | Freedom House, in its annual Freedom in the World report, downgrades India from "
-2021-03-04,2021-03-05T12:00:00Z,22,17,0,0,30.87,COVID-19 pandemic | The Indian government's Income Tax Department raids the residences of the founde | Tigray War
-2021-03-05,2021-03-06T12:00:00Z,34,27,2,2.125,45.121,COVID-19 pandemic | 2021 Myanmar protests | Somali Civil War
-2021-03-06,2021-03-07T12:00:00Z,13,11,1,1.147,19.136,COVID-19 pandemic | Prime Minister Imran Khan wins a vote of confidence in the National Assembly of  | Economic impact of the COVID-19 pandemic
-2021-03-07,2021-03-08T12:00:00Z,22,19,0,0,29.989,COVID-19 pandemic | 2021 Bata explosions | 2020–21 Scottish Premiership
-2021-03-08,2021-03-09T12:00:00Z,25,23,1,0.915,35.854,"COVID-19 pandemic | 2019–2021 Lebanese protests | Libyan Crisis, Libyan peace process"
-2021-03-09,2021-03-10T12:00:00Z,19,18,0,0,27.192,COVID-19 pandemic | 2021 Myanmar coup d'état | Exploration of the Moon
-2021-03-10,2021-03-11T12:00:00Z,22,20,1,1.399,32.263,COVID-19 pandemic | Economic impact of the COVID-19 pandemic in the United States | Colombian conflict
-2021-03-11,2021-03-12T12:00:00Z,25,24,1,1.036,35.967,COVID-19 pandemic | 2019–2021 Persian Gulf crisis | 2017–18 Spanish constitutional crisis
-2021-03-12,2021-03-13T12:00:00Z,23,21,0,0,34.513,COVID-19 pandemic | 2019 Bolivian political crisis | Death of Sarah Everard
-2021-03-13,2021-03-14T12:00:00Z,23,19,0,0,33.091,"COVID-19 pandemic | Death of Sarah Everard | A Kazakh Air Force Antonov An-26 crashes in Almaty, killing four of the six crew"
+2020-11-20,2020-11-21T12:00:00Z,38,33,2,3.694,58.504,COVID-19 pandemic | Impact of the COVID-19 pandemic on sports | Presidency of Joe Biden
+2020-11-21,2020-11-22T12:00:00Z,37,30,0,0,60.066,COVID-19 pandemic | Tigray conflict | War in Afghanistan
+2020-11-22,2020-11-23T12:00:00Z,16,13,0,0,23.26,"COVID-19 pandemic | 2020 G20 Riyadh summit | Faisal Mekdad is appointed as Foreign Minister of Syria, succeeding Walid Mualle"
+2020-11-23,2020-11-24T12:00:00Z,22,19,0,0,32.823,COVID-19 pandemic | Israel–Saudi Arabia relations | Presidential transition of Joe Biden
+2020-11-24,2020-11-25T12:00:00Z,30,27,2,2.292,44.018,"COVID-19 pandemic | Politics of France | Russia–United States relations, United States and the United Nations Convention "
+2020-11-25,2020-11-26T12:00:00Z,27,24,0,0,40.805,"COVID-19 pandemic | Avian influenza | Libyan Civil War (2014–2020), Libyan peace process"
+2020-11-26,2020-11-27T12:00:00Z,23,21,1,0.932,34.887,COVID-19 pandemic | Tigray conflict | Shark finning
+2020-11-27,2020-11-28T12:00:00Z,30,25,1,1.527,43.681,COVID-19 pandemic | Avian influenza | Economic impact of the COVID-19 pandemic
+2020-11-28,2020-11-29T12:00:00Z,36,30,0,0,53.151,COVID-19 pandemic | Tigray conflict | Assassination of Iranian nuclear scientists
+2020-11-29,2020-11-30T12:00:00Z,22,16,0,0,34.321,COVID-19 pandemic | Tigray conflict | War in Afghanistan
+2020-11-30,2020-12-01T12:00:00Z,26,21,1,1.057,36.857,"COVID-19 pandemic | Australia–China relations, Australia-Russia relations | Impact of the COVID-19 pandemic on prisons, COVID-19 pandemic in Sri Lanka"
+2020-12-01,2020-12-02T12:00:00Z,20,18,0,0,27.175,"COVID-19 pandemic | Chang'e 5, Chinese Lunar Exploration Program | Canada–United States relations, Travel restrictions related to the COVID-19 pand"
+2020-12-02,2020-12-03T12:00:00Z,27,24,0,0,40.621,"COVID-19 pandemic | Climate change in New Zealand | Unusually high rain fall causes flooding and landslides in Haines, Alaska, Unite"
+2020-12-03,2020-12-04T12:00:00Z,29,26,0,0,42.778,COVID-19 pandemic | 2020 H5N8 outbreak | Avonmouth explosion
+2020-12-04,2020-12-05T12:00:00Z,16,12,0,0,22.285,COVID-19 pandemic | The Great Internet Mersenne Prime Search completes testing of all Mersenne numbe | 2020 Nova Scotia attacks
+2020-12-05,2020-12-06T12:00:00Z,18,13,0,0,25.953,COVID-19 pandemic | 2020 Kuwaiti general election | A carbon monoxide leak kills at least 18 miners at a coal mine in Yongchuan Dist
+2020-12-06,2020-12-07T12:00:00Z,21,18,0,0,27.827,"COVID-19 pandemic | Corruption in Indonesia, Corruption Eradication Commission | 2020 Venezuelan parliamentary election"
+2020-12-07,2020-12-08T12:00:00Z,20,18,2,2.324,28.021,"COVID-19 pandemic | Islamic Defenders Front, Islam in Indonesia | Swedish furniture giant IKEA says it will stop printing its famed annual catalog"
+2020-12-08,2020-12-09T12:00:00Z,25,20,0,0,37.23,"COVID-19 pandemic | Internal Market Bill, Brexit | A helicopter crashes in the French Alps, leaving five people people dead and ano"
+2020-12-09,2020-12-10T12:00:00Z,22,21,0,0,33.183,"COVID-19 pandemic | 2020 Indonesian local elections | Iraq War, Operation Telic"
+2020-12-10,2020-12-11T12:00:00Z,25,22,1,1.093,36.899,"COVID-19 pandemic | Foreign relations of Norway | International recognition of Israel, Israel–Morocco relations, Political status "
+2020-12-11,2020-12-12T12:00:00Z,28,22,0,0,44.563,"COVID-19 pandemic | Insurgency in the North Caucasus, Terrorism in Russia | Kyoto Animation arson attack"
+2020-12-12,2020-12-13T12:00:00Z,15,14,0,0,20.983,"COVID-19 pandemic | 2020 H5N8 outbreak | Foreign relations of Switzerland, International reactions to the 2020 Belarusian"
+2020-12-13,2020-12-14T12:00:00Z,18,17,0,0,24.945,COVID-19 pandemic | Cleveland Indians name and logo controversy | Terrorism in Pakistan
+2020-12-14,2020-12-15T12:00:00Z,26,22,0,0,36.333,"COVID-19 pandemic | 2020 United States presidential election | Several Google services go down without warning around 11:50 UTC, including YouT"
+2020-12-15,2020-12-16T12:00:00Z,20,17,0,0,24.964,COVID-19 pandemic | International reactions to the 2020 United States presidential election | 2020 United States federal government data breach
+2020-12-16,2020-12-17T12:00:00Z,24,21,2,2.261,34.751,COVID-19 pandemic | War in Afghanistan | History of bitcoin
+2020-12-17,2020-12-18T12:00:00Z,33,28,0,0,47.306,COVID-19 pandemic | Legality of euthanasia | UNESCO Intangible Cultural Heritage Lists
+2020-12-18,2020-12-19T12:00:00Z,28,22,0,0,40.012,"COVID-19 pandemic | 2020 United States federal government data breach | The Supreme Court of the United States, in an unsigned 6–3 decision, dismisses T"
+2020-12-19,2020-12-20T12:00:00Z,22,18,0,0,35.199,COVID-19 pandemic | A fire inside an intensive care unit for COVID-19 patients at a private hospital | 2020 United States federal government data breach
+2020-12-20,2020-12-21T12:00:00Z,26,24,1,0.995,37.867,COVID-19 pandemic | President of Nepal Bidya Devi Bhandari and Prime Minister KP Sharma Oli dissolve | War in Afghanistan
+2020-12-21,2020-12-22T12:00:00Z,45,38,2,3.518,69.631,"COVID-19 pandemic | Economic impact of the COVID-19 pandemic in the United States, CARES Act | 2020 United States anti-lockdown protests"
+2020-12-22,2020-12-23T12:00:00Z,31,28,1,1.958,47.814,"COVID-19 pandemic | Cabinet of Indonesia | Economic impact of the COVID-19 pandemic in the United States, CARES Act"
+2020-12-23,2020-12-24T12:00:00Z,26,23,1,1.12,38.043,"COVID-19 pandemic | Shortages related to the COVID-19 pandemic, Economic impact of the COVID-19 pand | 2020 Saint-Just shooting"
+2020-12-24,2020-12-25T12:00:00Z,28,23,1,1.761,40.134,"COVID-19 pandemic | Economic impact of the COVID-19 pandemic in the United States, CARES Act | European migrant crisis"
+2020-12-25,2020-12-26T12:00:00Z,19,16,0,0,29.302,COVID-19 pandemic | 2020 Nashville explosion | Central African Republic Civil War
+2020-12-26,2020-12-27T12:00:00Z,25,21,0,0,35.116,COVID-19 pandemic | 2020 Nashville bombing | Israeli–Palestinian conflict
+2020-12-27,2020-12-28T12:00:00Z,28,25,1,1.699,40.501,"COVID-19 pandemic | Economic impact of the COVID-19 pandemic in the United States, CARES Act | The Solar Orbiter spacecraft makes its closest approach to Venus."
+2020-12-28,2020-12-29T12:00:00Z,27,20,3,4.773,38.026,COVID-19 pandemic | Economic impact of the COVID-19 pandemic in the United States | COVID-19 pandemic in mainland China
+2020-12-29,2020-12-30T12:00:00Z,34,27,2,2.804,52.113,COVID-19 pandemic | 2020 Petrinja earthquake | Economic impact of the COVID-19 pandemic in the United States
+2020-12-30,2020-12-31T12:00:00Z,36,30,0,0,55.644,COVID-19 pandemic | Trade negotiation between the UK and the EU | Syrian civil war
+2020-12-31,2021-01-01T12:00:00Z,29,23,0,0,43.362,"COVID-19 pandemic | COVID-19 pandemic in North America | Spain–United Kingdom relations, Effect of Brexit on Gibraltar"
+2021-01-01,2021-01-02T12:00:00Z,24,21,0,0,35.742,"COVID-19 pandemic | Cannabis in the United States | Joint Comprehensive Plan of Action, Nuclear program of Iran"
+2021-01-02,2021-01-03T12:00:00Z,22,16,0,0,31.514,COVID-19 pandemic | The homes of U.S. Senate Majority Leader Mitch McConnell and House Speaker Nancy | Three people are killed when a small plane crashes into a house in Lyon Township
+2021-01-03,2021-01-04T12:00:00Z,21,19,0,0,30.292,COVID-19 pandemic | The 117th United States Congress begins. Nancy Pelosi is re-elected as Speaker o | Syrian civil war
+2021-01-04,2021-01-05T12:00:00Z,21,20,0,0,30.136,COVID-19 pandemic | A judge in the United Kingdom blocks the extradition of WikiLeaks founder Julian | Trump–Raffensperger scandal
+2021-01-05,2021-01-06T12:00:00Z,23,21,0,0,32.157,COVID-19 pandemic | 2020 United States election protests | 2020–2021 United States racial unrest
+2021-01-06,2021-01-07T12:00:00Z,41,27,0,0,74.816,COVID-19 pandemic | 2020–2021 United States election protests | 2020 United States elections
+2021-01-07,2021-01-08T12:00:00Z,37,25,3,2.704,56.534,COVID-19 pandemic | Presidential transition of Joe Biden | 2021 storming of the United States Capitol
+2021-01-08,2021-01-09T12:00:00Z,37,27,0,0,58.82,COVID-19 pandemic | 2021 storming of the United States Capitol | Presidential transition of Joe Biden
+2021-01-09,2021-01-10T12:00:00Z,26,19,0,0,39.207,COVID-19 pandemic | 2021 storming of the United States Capitol | 2020–21 European windstorm season
+2021-01-10,2021-01-11T12:00:00Z,26,21,2,3.155,36.079,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | The Reserve Bank of New Zealand reveals that one of its file hosting services st
+2021-01-11,2021-01-12T12:00:00Z,40,27,2,3.354,69.639,COVID-19 pandemic | 2020–21 United States election protests | Aftermath of the 2021 storming of the United States Capitol
+2021-01-12,2021-01-13T12:00:00Z,35,24,0,0,53.524,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Presidential transition of Joe Biden
+2021-01-13,2021-01-14T12:00:00Z,42,32,3,4.497,65.646,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Second impeachment of Donald Trump
+2021-01-14,2021-01-15T12:00:00Z,28,25,2,2.732,41.835,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Economic impact of the COVID-19 pandemic in the United States
+2021-01-15,2021-01-16T12:00:00Z,33,30,1,1.165,46.951,COVID-19 pandemic | 2021 Ugandan general election | Presidential transition of Joe Biden
+2021-01-16,2021-01-17T12:00:00Z,25,21,1,1.11,37.329,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Capital punishment in the United States
+2021-01-17,2021-01-18T12:00:00Z,20,16,0,0,30.468,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Central American migrant caravans
+2021-01-18,2021-01-19T12:00:00Z,24,23,1,1.39,34.872,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Germany–Russia relations
+2021-01-19,2021-01-20T12:00:00Z,27,24,1,1.093,39.991,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Protests against Rodrigo Duterte
+2021-01-20,2021-01-21T12:00:00Z,28,22,0,0,41.312,"COVID-19 pandemic | Presidency of Joe Biden | Events affected by the COVID-19 pandemic, COVID-19 pandemic in the Republic of I"
+2021-01-21,2021-01-22T12:00:00Z,31,27,0,0,43.149,"COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Impeachment inquiry against Joe Biden, Presidency of Joe Biden"
+2021-01-22,2021-01-23T12:00:00Z,36,28,1,0.693,52.294,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Impact of the COVID-19 pandemic on sports
+2021-01-23,2021-01-24T12:00:00Z,21,20,0,0,34.189,"COVID-19 pandemic | 2021 Russian protests, aftermath of the poisoning of Alexei Navalny | Aftermath of the 2021 storming of the United States Capitol"
+2021-01-24,2021-01-25T12:00:00Z,28,24,0,0,39.476,"COVID-19 pandemic | 2020 NFL season, 2020–21 NFL playoffs, NFL NFC Championship, NFL AFC Championshi | Proposed second Scottish independence referendum"
+2021-01-25,2021-01-26T12:00:00Z,34,32,2,2.136,46.329,COVID-19 pandemic | Economic impact of the COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol
+2021-01-26,2021-01-27T12:00:00Z,26,24,0,0,37.203,COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | Israeli–Palestinian conflict
+2021-01-27,2021-01-28T12:00:00Z,21,19,2,2.47,30.056,COVID-19 pandemic | GameStop short squeeze | Dschang bus-truck crash
+2021-01-28,2021-01-29T12:00:00Z,29,23,6,8.246,40.731,COVID-19 pandemic | GameStop short squeeze | Economic impact of the COVID-19 pandemic
+2021-01-29,2021-01-30T12:00:00Z,28,22,2,2.386,42.443,COVID-19 pandemic | Late January 2021 North American winter storm | Economic impact of the COVID-19 pandemic
+2021-01-30,2021-01-31T12:00:00Z,16,15,0,0,22.376,COVID-19 pandemic | Economic effects of Brexit | Capital punishment in Iran
+2021-01-31,2021-02-01T12:00:00Z,16,16,0,0,21.664,"COVID-19 pandemic | Politics of Vietnam | Hong Kong–United Kingdom relations, Immigration to the United Kingdom"
+2021-02-01,2021-02-02T12:00:00Z,19,17,0,0,25.705,COVID-19 pandemic | 2021 Myanmar coup d'état | Twelve people are killed when two vessels sink close to a port on Colombia's Pac
+2021-02-02,2021-02-03T12:00:00Z,29,24,2,2.254,42.843,COVID-19 pandemic | Cabinet of Joe Biden | 2021 Myanmar coup d'état
+2021-02-03,2021-02-04T12:00:00Z,24,21,1,1.122,33.165,"COVID-19 pandemic | Terrorism in Canada | Economic impact of the COVID-19 pandemic, Shortages related to the COVID-19 pand"
+2021-02-04,2021-02-05T12:00:00Z,27,23,0,0,35.222,"COVID-19 pandemic | 2020–2021 Indian farmers' protest | Yemeni Civil War, Saudi Arabian-led intervention in Yemen"
+2021-02-05,2021-02-06T12:00:00Z,25,22,2,2.502,34.491,"COVID-19 pandemic | Economic impact of the COVID-19 pandemic in the United States, American Rescue P | Aftermath of the 2021 Myanmar coup d'état"
+2021-02-06,2021-02-07T12:00:00Z,18,12,0,0,23.116,COVID-19 pandemic | 10th Annual NFL Honors | Immigration policy of the Joe Biden administration
+2021-02-07,2021-02-08T12:00:00Z,22,19,0,0,29.421,"COVID-19 pandemic | 2020 NFL season, Super Bowl LV | 2021 Myanmar protests, aftermath of the 2021 Myanmar coup d'état"
+2021-02-08,2021-02-09T12:00:00Z,26,22,0,0,35.168,"COVID-19 pandemic | 2021 Myanmar protests, aftermath of the 2021 Myanmar coup d'état | 2021 Somali presidential election"
+2021-02-09,2021-02-10T12:00:00Z,26,23,0,0,36.817,"COVID-19 pandemic | 2021 Myanmar protests, aftermath of the 2021 Myanmar coup d'état | Second impeachment trial of Donald Trump"
+2021-02-10,2021-02-11T12:00:00Z,29,26,0,0,39.158,COVID-19 pandemic | Tigray War | Earthquakes in 2021
+2021-02-11,2021-02-12T12:00:00Z,28,26,2,1.636,37.865,COVID-19 pandemic | Economic impact of the COVID-19 pandemic | Sino-Indian border dispute
+2021-02-12,2021-02-13T12:00:00Z,25,20,2,1.874,31.351,"COVID-19 pandemic | Economic impact of the COVID-19 pandemic, COVID-19 recession | Facebook restricts the content posted by the Myanmar's Tatmadaw in order to stop"
+2021-02-13,2021-02-14T12:00:00Z,18,15,0,0,23.992,COVID-19 pandemic | Second impeachment trial of Donald Trump | War in Afghanistan
+2021-02-14,2021-02-15T12:00:00Z,20,18,0,0,28.536,COVID-19 pandemic | 2021 Catalan regional election | 2021 Kosovan parliamentary election
+2021-02-15,2021-02-16T12:00:00Z,36,28,3,3.208,49.524,"COVID-19 pandemic | Economic impact of the COVID-19 pandemic, COVID-19 recession | 2021 Myanmar protests, aftermath of the 2021 Myanmar coup d'état"
+2021-02-16,2021-02-17T12:00:00Z,33,27,1,1.338,46.125,COVID-19 pandemic | Tigray War | Footage obtained by the BBC programme Panorama reveals that Dubai sheikha Latifa
+2021-02-17,2021-02-18T12:00:00Z,18,18,0,0,27.075,COVID-19 pandemic | Discoveries of exoplanets | 2021 Myanmar protests
+2021-02-18,2021-02-19T12:00:00Z,25,19,2,2.832,33.889,"COVID-19 pandemic | News Media Bargaining Code | Iran–United States relations, United States sanctions against Iran"
+2021-02-19,2021-02-20T12:00:00Z,27,19,2,2.219,38.064,COVID-19 pandemic | 47th G7 summit | The Brazilian Chamber of Deputies votes 364–130 to confirm the Supreme Federal C
+2021-02-20,2021-02-21T12:00:00Z,18,16,0,0,23.229,"COVID-19 pandemic | Aftermath of the 2021 storming of the United States Capitol | 2020-2021 Thai protests, COVID-19 pandemic in Thailand, Impact of the COVID-19 p"
+2021-02-21,2021-02-22T12:00:00Z,21,15,0,0,28.044,"COVID-19 pandemic | 2021 Australian Open | 2021 Myanmar protests, aftermath of the 2021 Myanmar coup d'état"
+2021-02-22,2021-02-23T12:00:00Z,25,21,0,0,34.474,COVID-19 pandemic | 2021 Myanmar protests | French electronic music duo Daft Punk announce their split after 28 years.
+2021-02-23,2021-02-24T12:00:00Z,25,21,0,0,34.935,"COVID-19 pandemic | Malaysia deports 1,086 Burmese citizens back to Myanmar, defying an order by the | Crime in Italy"
+2021-02-24,2021-02-25T12:00:00Z,23,20,0,0,33.635,COVID-19 pandemic | Africanization | Boko Haram insurgency
+2021-02-25,2021-02-26T12:00:00Z,28,26,0,0,36.28,"COVID-19 pandemic | LGBT rights in Malaysia, Judiciary of Malaysia | 2019–2021 Persian Gulf crisis"
+2021-02-26,2021-02-27T12:00:00Z,29,27,1,1.026,39.036,"COVID-19 pandemic | 2021 Myanmar coup d'état | Arnel Joseph, a powerful Haitian gang leader, is killed in a gun battle with pol"
+2021-02-27,2021-02-28T12:00:00Z,19,16,0,0,26.63,COVID-19 pandemic | 2021 Myanmar protests | Corruption in Indonesia
+2021-02-28,2021-03-01T12:00:00Z,20,16,0,0,29.656,COVID-19 pandemic | 2021 Myanmar protests | Police in Kazakhstan arrest 50 protesters who were calling for the release of po
+2021-03-01,2021-03-02T12:00:00Z,22,22,0,0,29.338,COVID-19 pandemic | Operation Madago Raya | Nicolas Sarkozy corruption trial
+2021-03-02,2021-03-03T12:00:00Z,29,28,1,1.057,42.473,COVID-19 pandemic | 2020–2021 Sudanese–Ethiopian clashes | Imperial County car crash
+2021-03-03,2021-03-04T12:00:00Z,34,27,3,3.267,44.187,"COVID-19 pandemic | COVID-19 pandemic in Australia; Economic impact of the COVID-19 pandemic | Freedom House, in its annual Freedom in the World report, downgrades India from "
+2021-03-04,2021-03-05T12:00:00Z,22,17,0,0,29.9,COVID-19 pandemic | The Indian government's Income Tax Department raids the residences of the founde | Tigray War
+2021-03-05,2021-03-06T12:00:00Z,34,27,2,2.125,44.204,COVID-19 pandemic | 2021 Myanmar protests | Somali Civil War
+2021-03-06,2021-03-07T12:00:00Z,13,11,1,1.092,19.009,COVID-19 pandemic | Prime Minister Imran Khan wins a vote of confidence in the National Assembly of  | Economic impact of the COVID-19 pandemic
+2021-03-07,2021-03-08T12:00:00Z,22,19,0,0,29.15,COVID-19 pandemic | 2020–21 Scottish Premiership | Nine activists are killed in police raids in the northern Philippines two days a
+2021-03-08,2021-03-09T12:00:00Z,25,23,1,0.915,35.294,"COVID-19 pandemic | Libyan Crisis, Libyan peace process | 2021 Myanmar protests"
+2021-03-09,2021-03-10T12:00:00Z,19,18,0,0,26.792,COVID-19 pandemic | 2021 Myanmar coup d'état | 2017–2018 Spanish constitutional crisis
+2021-03-10,2021-03-11T12:00:00Z,22,20,1,1.399,32.136,COVID-19 pandemic | Economic impact of the COVID-19 pandemic in the United States | Colombian conflict
+2021-03-11,2021-03-12T12:00:00Z,25,24,1,1.036,35.226,COVID-19 pandemic | 2019–2021 Persian Gulf crisis | 2017–18 Spanish constitutional crisis
+2021-03-12,2021-03-13T12:00:00Z,23,21,0,0,34.413,COVID-19 pandemic | 2019 Bolivian political crisis | Death of Sarah Everard
+2021-03-13,2021-03-14T12:00:00Z,23,19,0,0,32.892,"COVID-19 pandemic | Death of Sarah Everard | A Kazakh Air Force Antonov An-26 crashes in Almaty, killing four of the six crew"
 2021-03-14,2021-03-15T12:00:00Z,10,9,0,0,15.535,COVID-19 pandemic | 2021 Myanmar protests | 63rd Annual Grammy Awards
 2021-03-15,2021-03-16T12:00:00Z,23,22,1,1.193,32.805,COVID-19 pandemic | 2021 Myanmar protests | Cabinet of Joe Biden
-2021-03-16,2021-03-17T12:00:00Z,21,20,0,0,30.908,COVID-19 pandemic | The Israel Antiquities Authority finds fragments of the Dead Sea Scrolls in the  | 2021 Atlanta spa shootings
-2021-03-17,2021-03-18T12:00:00Z,19,15,0,0,26.491,COVID-19 pandemic | Russia–United States relations | 2021 Dutch general election
+2021-03-16,2021-03-17T12:00:00Z,21,20,0,0,30.616,COVID-19 pandemic | The Israel Antiquities Authority finds fragments of the Dead Sea Scrolls in the  | 2021 Atlanta spa shootings
+2021-03-17,2021-03-18T12:00:00Z,19,15,0,0,26.252,COVID-19 pandemic | Russia–United States relations | 2021 Dutch general election
 2021-03-18,2021-03-19T12:00:00Z,18,17,0,0,26.691,COVID-19 pandemic | Second Cold War | Mexican drug war
 2021-03-19,2021-03-20T12:00:00Z,21,19,0,0,31.684,COVID-19 pandemic | Volcanism in Iceland | Houthi–Saudi Arabian conflict
 2021-03-20,2021-03-21T12:00:00Z,12,10,0,0,17.827,"COVID-19 pandemic | March 2021 Miyagi earthquake | 2020 Summer Olympics, Impact of the COVID-19 pandemic on sports, Impact of the C"
@@ -5347,3 +5438,4 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2026-12-16,2026-12-17T12:00:00Z,14,10,2,2.136,15.281,Middle Eastern crisis | 2026 Dominican general election | Television licensing in the United Kingdom
 2026-12-17,2026-12-18T12:00:00Z,19,15,3,3.444,21.364,Middle Eastern crisis | Impeachment trial of Sara Duterte | Electoral reform in the United Kingdom
 2026-12-18,2026-12-19T12:00:00Z,9,7,0,0,9.46,Middle Eastern crisis | MLS Cup 2026 | Neo-Nazism in Ukraine
+2026-12-19,2026-12-20T12:00:00Z,8,6,0,0,12.308,Middle Eastern crisis | 2026 Bangladesh political violence | Protests against Gadi Eisenkot
