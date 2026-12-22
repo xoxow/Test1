@@ -3008,33 +3008,66 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2020-03-19,2020-03-20T12:00:00Z,35,27,2,3.955,63.848,"2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports | Socio-economic impact of the 2019–20 coronavirus pandemic, 2020 coronavirus pand"
 2020-03-20,2020-03-21T12:00:00Z,21,20,1,1.55,33.817,"2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports | Socio-economic impact of the 2019–20 coronavirus pandemic, 2020 coronavirus pand"
 2020-03-21,2020-03-22T12:00:00Z,32,26,2,3.097,54.636,2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports
-2020-04-24,2020-04-25T12:00:00Z,7,5,2,1.886,6.601,"2020 coronavirus pandemic in the United States | Saudi Arabian-led intervention in Yemen, 2020 coronavirus pandemic in Yemen | Internal conflict in Myanmar"
-2020-04-25,2020-04-26T12:00:00Z,4,3,0,0,4.772,"Yemeni Civil War (2015–present) | The Lost Apple Project, a non-profit conservationist society based in the Pacifi | Bangladesh–Myanmar relations"
-2020-04-26,2020-04-27T12:00:00Z,5,4,0,0,6.685,Yemeni Civil War (2015–present) | 2020 coronavirus pandemic in Saudi Arabia | Capital punishment in Saudi Arabia
-2020-04-27,2020-04-28T12:00:00Z,8,7,0,0,9.867,2019–20 coronavirus pandemic | Joe Biden sexual assault allegation | Second Libyan Civil War
-2020-04-28,2020-04-29T12:00:00Z,11,8,1,1.193,13.479,"2020 Afrin bombing | Impact of the 2019–20 coronavirus pandemic on sports, 2020 coronavirus pandemic  | American movie theater chain AMC Theatres states it will no longer host movies p"
-2020-04-29,2020-04-30T12:00:00Z,7,5,0,0,9.02,2020 Icheon fire | A Canadian CH-148 Cyclone helicopter goes missing while flying over the Ionian S | Internal conflict in Myanmar
-2020-04-30,2020-05-01T12:00:00Z,5,5,0,0,5.947,"2019–20 coronavirus pandemic | Artemis program | Impact of the 2019–20 coronavirus pandemic on sports, 2020 coronavirus pandemic "
-2020-05-01,2020-05-02T12:00:00Z,5,3,1,1.026,5.598,Sinai insurgency | South Hedland stabbing attack | Gun control in Canada.
-2020-05-02,2020-05-03T12:00:00Z,6,3,0,0,6.775,"Mali War, Operation Barkhane | Foreign relations of Palau | Inmates take seven guards hostage at a prison in Manaus, Brazil, during an attem"
-2020-05-03,2020-05-04T12:00:00Z,7,4,1,1.193,10.361,Crisis in Venezuela | Korean conflict | Indonesian e-commerce site Tokopedia launches a security investigation after a h
-2020-05-04,2020-05-05T12:00:00Z,10,6,1,1.193,12.949,Operation Gideon | COVID-19 pandemic | A team of British and Kenyan scientists announce the discovery of Microsporidia 
-2020-05-05,2020-05-06T12:00:00Z,7,5,0,0,8.799,COVID-19 pandemic | The Philippines' National Telecommunications Commission orders the broadcasting  | Western Iran clashes (2016–present)
-2020-05-06,2020-05-07T12:00:00Z,6,4,0,0,8.001,"Shooting of Ahmaud Arbery | The European Southern Observatory announces the discovery of Earth's closest-kno | La Guaira naval attack, United States–Venezuela relations"
-2020-05-07,2020-05-08T12:00:00Z,5,4,0,0,5.737,China–Indonesia relations | Lesothan King Letsie III approves a law barring Prime Minister Tom Thabane from  | 2019–2020 Persian Gulf crisis
-2020-05-08,2020-05-09T12:00:00Z,8,5,2,2.133,9.2,"Macuto Bay raid, United States–Venezuela relations | COVID-19 pandemic | Former Ethiopian minister of communication Bereket Simon is sentenced to six yea"
-2020-05-09,2020-05-10T12:00:00Z,3,2,0,0,3.553,"COVID-19 pandemic | Ethiopia admits shooting down a Kenyan private aircraft, killing all six on boar | Libyan Civil War (2014–present)"
-2020-05-10,2020-05-11T12:00:00Z,6,4,1,1.093,6.184,"Iran–United States relations | Socio-economic impact of the COVID-19 pandemic, Coronavirus recession | Mali War"
-2020-05-11,2020-05-12T12:00:00Z,10,7,1,1.143,11.85,COVID-19 pandemic | COVID-19 pandemic in mainland China | COVID-19 pandemic in Malaysia
-2020-05-12,2020-05-13T12:00:00Z,7,5,0,0,8.687,War in Afghanistan; May 2020 Afghanistan attacks | COVID-19 pandemic | Israeli–Palestinian conflict
-2020-05-13,2020-05-14T12:00:00Z,9,8,0,0,11.959,COVID-19 pandemic | 2020 California's 25th congressional district special election | Impact of the COVID-19 pandemic on sports
-2020-05-14,2020-05-15T12:00:00Z,12,9,2,2.386,14.323,COVID-19 pandemic | Insurgency in Cabo Delgado | Colombian conflict
-2020-05-15,2020-05-16T12:00:00Z,16,13,3,3.107,19.675,COVID-19 pandemic | Impact of the COVID-19 pandemic on politics | Georgian President Salome Zurabishvili pardons two opposition politicians in a m
-2020-05-16,2020-05-17T12:00:00Z,9,7,1,1.068,11.127,"At least 11 firefighters, who had gone inside a hash oil manufacturing building  | 2020 Atlantic hurricane season | Impact of the COVID-19 pandemic on sports"
-2020-05-17,2020-05-18T12:00:00Z,15,9,1,1.432,17.765,"2020 NASCAR Cup Series | COVID-19 pandemic | Coronavirus recession, Economic impact of the COVID-19 pandemic"
-2020-05-18,2020-05-19T12:00:00Z,8,6,0,0,9.87,COVID-19 pandemic | Libyan Civil War | War in Afghanistan; May 2020 Afghanistan attacks
-2020-05-19,2020-05-20T12:00:00Z,15,11,0,0,19.939,COVID-19 pandemic | War in Afghanistan; May 2020 Afghanistan attacks | Second Libyan Civil War
-2020-05-20,2020-05-21T12:00:00Z,5,2,0,0,5.54,"In a hearing conducted over Zoom, due to the COVID-19 pandemic, a court in Singa | 2020 Burundian general election | U.S. authorities in Massachusetts arrest a father and son, aged 59 and 27, who h"
+2020-03-22,2020-03-23T12:00:00Z,38,29,2,3.378,67.028,2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports | Socio-economic impact of the 2019–20 coronavirus pandemic
+2020-03-23,2020-03-24T12:00:00Z,36,30,3,6.468,58.818,2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports
+2020-03-24,2020-03-25T12:00:00Z,29,24,1,1.743,46.131,2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on the 2020 Summer Olympics | Socio-economic impact of the 2019–20 coronavirus pandemic
+2020-03-25,2020-03-26T12:00:00Z,28,23,1,2.149,43.05,2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on politics
+2020-03-26,2020-03-27T12:00:00Z,25,22,0,0,39.743,2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports | United States–Venezuela relations
+2020-03-27,2020-03-28T12:00:00Z,27,21,1,1.784,46.646,2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on religion
+2020-03-28,2020-03-29T12:00:00Z,20,16,1,1.161,31.758,"2019–20 coronavirus pandemic | Yemeni Civil War, Saudi Arabian-led intervention in Yemen | 2019–20 coronavirus pandemic in mainland China"
+2020-03-29,2020-03-30T12:00:00Z,10,9,4,5.239,12.804,2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on aviation | Socio-economic impact of the 2019–20 coronavirus pandemic
+2020-03-30,2020-03-31T12:00:00Z,22,19,2,2.958,35.239,"2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic, Impact of the 2019–20 | 2019–20 coronavirus pandemic in mainland China, 2020 Hubei lockdowns"
+2020-03-31,2020-04-01T12:00:00Z,21,17,2,2.488,31.104,2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports
+2020-04-01,2020-04-02T12:00:00Z,19,15,2,2.136,28.635,2019–20 coronavirus pandemic | Libyan Civil War | Impact of the 2019–20 coronavirus pandemic on sports
+2020-04-02,2020-04-03T12:00:00Z,18,13,1,1.474,29.806,2019–20 coronavirus pandemic | The United States Food and Drug Administration asks companies to stop selling al | Impact of the 2019–20 coronavirus pandemic on politics
+2020-04-03,2020-04-04T12:00:00Z,10,9,2,2.868,14.457,"2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | Following criticism by the government of the United States, the government of Si"
+2020-04-04,2020-04-05T12:00:00Z,18,15,0,0,24.498,2019–20 coronavirus pandemic | The 2020 induction class of the Naismith Memorial Basketball Hall of Fame is ann | 2020 Labour Party leadership election
+2020-04-05,2020-04-06T12:00:00Z,14,12,0,0,21.505,2019–20 coronavirus pandemic | Misinformation related to the 2019–20 coronavirus pandemic | 2020 coronavirus pandemic in the Philippines
+2020-04-06,2020-04-07T12:00:00Z,11,8,1,1.766,18.041,2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on politics | Socio-economic impact of the 2019–20 coronavirus pandemic; 2020 coronavirus pand
+2020-04-07,2020-04-08T12:00:00Z,14,12,0,0,18.468,2019–20 coronavirus pandemic | Catholic Church sexual abuse cases in Australia | Corruption in Ecuador
+2020-04-08,2020-04-09T12:00:00Z,12,10,1,1.222,14.798,"2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | The Sultan of Oman, Haitham bin Tariq, pardons 599 prisoners, including 336 fore"
+2020-04-09,2020-04-10T12:00:00Z,8,8,1,0.974,11.16,2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on politics | War in Afghanistan
+2020-04-10,2020-04-11T12:00:00Z,14,10,1,1.4,20.792,2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic; 2020 coronavirus pand | 2018-20 Kivu Ebola epidemic
+2020-04-11,2020-04-12T12:00:00Z,9,6,0,0,10.456,"2019–20 coronavirus pandemic | Anak Krakatoa, part of the Krakatoa complex in Indonesia's Sunda Strait, erupts. | Paul McCartney's handwritten copy of The Beatles' ""Hey Jude"" is sold in a virtua"
+2020-04-12,2020-04-13T12:00:00Z,13,11,1,0.974,18.587,2019–20 coronavirus pandemic | 2020 Easter tornado outbreak | Former Bangladesh Army officer Abdul Majed is executed for his involvement in th
+2020-04-13,2020-04-14T12:00:00Z,11,9,1,1.322,14.083,2019–20 coronavirus pandemic | Second Libyan Civil War | Socio-economic impact of the 2019–20 coronavirus pandemic
+2020-04-14,2020-04-15T12:00:00Z,13,10,2,1.919,14.447,2019–20 coronavirus pandemic | 2020 coronavirus pandemic in Asia | Joe Biden 2020 presidential campaign
+2020-04-15,2020-04-16T12:00:00Z,12,6,0,0,16.861,2020 South Korean legislative election | 2019–20 coronavirus pandemic | Fourteen people are injured in a multi-car pileup involving up to 60 vehicles du
+2020-04-16,2020-04-17T12:00:00Z,9,6,0,0,12.552,"2019–20 coronavirus pandemic | 2020 coronavirus pandemic in India | 2020 coronavirus pandemic in Brazil, Impact of the 2019–20 coronavirus pandemic "
+2020-04-17,2020-04-18T12:00:00Z,9,6,1,1.193,13.852,2019–20 coronavirus pandemic | Moro conflict | The China Securities Regulatory Commission has approved a transaction in which S
+2020-04-18,2020-04-19T12:00:00Z,6,3,1,1.093,8.138,"2019–20 Hong Kong protests | 2019–20 coronavirus pandemic | Several hospitals across the Czech Republic, and authorities at Prague Airport s"
+2020-04-19,2020-04-20T12:00:00Z,12,11,0,0,13.56,"2019–20 coronavirus pandemic | Nova Scotia killings | China–Vietnam relations, Territorial disputes in the South China Sea"
+2020-04-20,2020-04-21T12:00:00Z,20,16,4,4.34,22.55,2019–20 coronavirus pandemic | Socio-economic impact of the 2019–20 coronavirus pandemic | Impact of the 2019–20 coronavirus pandemic on sports
+2020-04-21,2020-04-22T12:00:00Z,12,8,1,1.193,14.49,"2019–20 coronavirus pandemic | Cannabis in Lebanon | Pio Tikoduadua, a member of Fiji's National Federation Party, is arrested after "
+2020-04-22,2020-04-23T12:00:00Z,5,2,0,0,7.87,"2019–20 coronavirus pandemic | A semi-trailer crashes into two police cars along the Eastern Freeway near Kew,  | Iran's Islamic Revolutionary Guard Corps says it sent the country's first milita"
+2020-04-23,2020-04-24T12:00:00Z,8,5,3,2.978,9.482,"2019–20 coronavirus pandemic | Two former high-ranking members of the Syrian Army go on trial in Koblenz, Rhine | 2020 NFL season"
+2020-04-24,2020-04-25T12:00:00Z,7,5,2,2.1,6.656,2020 coronavirus pandemic in the United States | Internal conflict in Myanmar | 2020 coronavirus pandemic in Indonesia
+2020-04-25,2020-04-26T12:00:00Z,4,3,0,0,4.189,"The Lost Apple Project, a non-profit conservationist society based in the Pacifi | Bangladesh–Myanmar relations | Impact of the 2019–20 coronavirus pandemic on sports, 2020 coronavirus pandemic "
+2020-04-26,2020-04-27T12:00:00Z,5,4,0,0,6.262,Yemeni Civil War (2015–present) | Capital punishment in Saudi Arabia | Aftermath of the 2019 El Paso shooting
+2020-04-27,2020-04-28T12:00:00Z,8,7,0,0,8.518,2019–20 coronavirus pandemic | Joe Biden sexual assault allegation | The Ankara prosecutor's office launches an investigation into a lawyers' organiz
+2020-04-28,2020-04-29T12:00:00Z,11,8,1,1.193,13.03,2020 Afrin bombing | 2019–20 coronavirus pandemic | American movie theater chain AMC Theatres states it will no longer host movies p
+2020-04-29,2020-04-30T12:00:00Z,7,5,0,0,8.353,"2020 Icheon fire | A Canadian CH-148 Cyclone helicopter goes missing while flying over the Ionian S | (52768) 1998 OR2, a wide near-Earth asteroid, makes a close approach of to Earth"
+2020-04-30,2020-05-01T12:00:00Z,5,5,0,0,5.877,"2019–20 coronavirus pandemic | Artemis program | Impact of the 2019–20 coronavirus pandemic on sports, 2020 coronavirus pandemic "
+2020-05-01,2020-05-02T12:00:00Z,5,3,1,1.026,5.415,South Hedland stabbing attack | Sinai insurgency | Gun control in Canada.
+2020-05-02,2020-05-03T12:00:00Z,6,3,0,0,6.055,"Inmates take seven guards hostage at a prison in Manaus, Brazil, during an attem | Mali War, Operation Barkhane | Foreign relations of Palau"
+2020-05-03,2020-05-04T12:00:00Z,7,4,1,1.093,10.065,Crisis in Venezuela | Korean conflict | Indonesian e-commerce site Tokopedia launches a security investigation after a h
+2020-05-04,2020-05-05T12:00:00Z,10,6,1,1.093,12.09,Operation Gideon | COVID-19 pandemic | A team of British and Kenyan scientists announce the discovery of Microsporidia 
+2020-05-05,2020-05-06T12:00:00Z,7,5,0,0,8.382,"COVID-19 pandemic | The Philippines' National Telecommunications Commission orders the broadcasting  | At least two miners are killed in a mine collapse in Grand Cape Mount County, Li"
+2020-05-06,2020-05-07T12:00:00Z,6,4,0,0,7.688,Shooting of Ahmaud Arbery | The European Southern Observatory announces the discovery of Earth's closest-kno | Insurgency in Jammu and Kashmir
+2020-05-07,2020-05-08T12:00:00Z,5,4,0,0,5.344,China–Indonesia relations | Visakhapatnam gas leak | Shooting of Ahmaud Arbery
+2020-05-08,2020-05-09T12:00:00Z,8,5,2,2.033,9.1,"Macuto Bay raid, United States–Venezuela relations | COVID-19 pandemic | Former Ethiopian minister of communication Bereket Simon is sentenced to six yea"
+2020-05-09,2020-05-10T12:00:00Z,3,2,0,0,3.47,"COVID-19 pandemic | Ethiopia admits shooting down a Kenyan private aircraft, killing all six on boar | Libyan Civil War (2014–present)"
+2020-05-10,2020-05-11T12:00:00Z,6,4,1,1.093,5.979,"Socio-economic impact of the COVID-19 pandemic, Coronavirus recession | Mali War | Iran says an anti-ship missile fired during a training exercise in the Gulf of O"
+2020-05-11,2020-05-12T12:00:00Z,10,7,1,1.143,11.582,COVID-19 pandemic | COVID-19 pandemic in mainland China | COVID-19 pandemic in Malaysia
+2020-05-12,2020-05-13T12:00:00Z,7,5,0,0,8.549,War in Afghanistan; May 2020 Afghanistan attacks | COVID-19 pandemic | China–Australia relations; Impact of the COVID-19 pandemic on politics
+2020-05-13,2020-05-14T12:00:00Z,9,8,0,0,11.819,COVID-19 pandemic | 2020 California's 25th congressional district special election | Impact of the COVID-19 pandemic on sports
+2020-05-14,2020-05-15T12:00:00Z,12,9,2,2.386,13.865,"COVID-19 pandemic | Colombian conflict | Equinor, a multinational oil company two-thirds owned by the government of Norwa"
+2020-05-15,2020-05-16T12:00:00Z,16,13,3,3.107,19.353,COVID-19 pandemic | Impact of the COVID-19 pandemic on politics | Georgian President Salome Zurabishvili pardons two opposition politicians in a m
+2020-05-16,2020-05-17T12:00:00Z,9,7,1,1.068,11.043,"At least 11 firefighters, who had gone inside a hash oil manufacturing building  | 2020 Atlantic hurricane season | Impact of the COVID-19 pandemic on sports"
+2020-05-17,2020-05-18T12:00:00Z,15,9,1,1.432,17.315,"2020 NASCAR Cup Series | COVID-19 pandemic | Coronavirus recession, Economic impact of the COVID-19 pandemic"
+2020-05-18,2020-05-19T12:00:00Z,8,6,0,0,9.56,COVID-19 pandemic | Libyan Civil War | War in Afghanistan; May 2020 Afghanistan attacks
+2020-05-19,2020-05-20T12:00:00Z,15,11,0,0,19.768,"COVID-19 pandemic | War in Afghanistan; May 2020 Afghanistan attacks | Trump peace plan, Israel–Palestine relations, Palestine–United States relations"
+2020-05-20,2020-05-21T12:00:00Z,5,2,0,0,5.378,"In a hearing conducted over Zoom, due to the COVID-19 pandemic, a court in Singa | 2020 Burundian general election | U.S. authorities in Massachusetts arrest a father and son, aged 59 and 27, who h"
 2020-05-21,2020-05-22T12:00:00Z,7,4,0,0,7.821,COVID-19 pandemic | Terrorism in the United States | A military court in Vietnam sentences former deputy defense minister Nguyễn Văn 
 2020-05-22,2020-05-23T12:00:00Z,7,5,1,0.932,7.788,Pakistan International Airlines Flight 8303 | A truck carrying passengers and a tractor-trailer crash head-on on a highway in  | 2020 New Zealand National Party leadership election
 2020-05-23,2020-05-24T12:00:00Z,7,5,0,0,8.446,"War in Afghanistan, Afghan peace process | A four-alarm fire destroys a warehouse at Pier 45 at Fisherman's Wharf in San Fr | The Ukrainian Ministry of Internal Affairs confirms that independent member of t"
@@ -5439,3 +5472,4 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2026-12-17,2026-12-18T12:00:00Z,19,15,3,3.444,21.364,Middle Eastern crisis | Impeachment trial of Sara Duterte | Electoral reform in the United Kingdom
 2026-12-18,2026-12-19T12:00:00Z,9,7,0,0,9.46,Middle Eastern crisis | MLS Cup 2026 | Neo-Nazism in Ukraine
 2026-12-19,2026-12-20T12:00:00Z,8,6,0,0,12.308,Middle Eastern crisis | 2026 Bangladesh political violence | Protests against Gadi Eisenkot
+2026-12-20,2026-12-21T12:00:00Z,11,7,0,0,14.861,Middle Eastern crisis | At least 17 Bangladeshi banks suspend digital banking services amid cyberattack  | 2026 Bangladesh political violence
