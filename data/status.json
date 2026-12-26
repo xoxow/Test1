@@ -1,5 +1,5 @@
 {
- "last_run_utc": "2026-12-25T02:48:33+00:00",
+ "last_run_utc": "2026-12-26T02:29:28+00:00",
  "failed": [],
  "items": {
   "macro/BAMLH0A0HYM2": {
@@ -21,14 +21,14 @@
    "ok": true,
    "source": "Treasury",
    "rows": 9251,
-   "new_or_revised": 1,
+   "new_or_revised": 0,
    "last": "2026-12-24"
   },
   "macro/DGS2": {
    "ok": true,
    "source": "Treasury",
    "rows": 9251,
-   "new_or_revised": 1,
+   "new_or_revised": 0,
    "last": "2026-12-24"
   },
   "macro/DTWEXBGS": {
@@ -62,7 +62,7 @@
    "ok": true,
    "source": "계산",
    "rows": 9251,
-   "new_or_revised": 1,
+   "new_or_revised": 0,
    "last": "2026-12-24"
   },
   "macro/UMCSENT": {
@@ -82,7 +82,7 @@
   },
   "news/crypto": {
    "ok": true,
-   "articles": 43
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/fed": {
    "ok": true,
@@ -90,15 +90,15 @@
   },
   "news/geopolitics": {
    "ok": true,
-   "articles": 120
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/inflation": {
    "ok": true,
-   "articles": 120
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/korea": {
    "ok": true,
-   "articles": 86
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/us_stocks": {
    "ok": true,
@@ -106,98 +106,98 @@
   },
   "prices/crypto/BNBUSDT": {
    "ok": true,
-   "rows": 3336,
+   "rows": 3337,
    "added": 1,
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "prices/crypto/BTCUSDT": {
    "ok": true,
-   "rows": 3417,
+   "rows": 3418,
    "added": 1,
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "prices/crypto/DOGEUSDT": {
    "ok": true,
-   "rows": 2730,
+   "rows": 2731,
    "added": 1,
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "prices/crypto/ETHUSDT": {
    "ok": true,
-   "rows": 3417,
+   "rows": 3418,
    "added": 1,
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "prices/crypto/SOLUSDT": {
    "ok": true,
-   "rows": 2327,
+   "rows": 2328,
    "added": 1,
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "prices/crypto/XRPUSDT": {
    "ok": true,
-   "rows": 3157,
+   "rows": 3158,
    "added": 1,
-   "last": "2026-12-24"
+   "last": "2026-12-25"
   },
   "prices/fx_commodity/CL=F": {
    "ok": true,
    "rows": 6615,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/fx_commodity/DX-Y.NYB": {
    "ok": true,
    "rows": 14216,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/fx_commodity/ES=F": {
    "ok": true,
    "rows": 6633,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/fx_commodity/EURUSD=X": {
    "ok": true,
    "rows": 5987,
-   "added": 1,
-   "last": "2026-12-25"
+   "added": 0,
+   "last": "2026-12-24"
   },
   "prices/fx_commodity/GC=F": {
    "ok": true,
    "rows": 6607,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/fx_commodity/JPY=X": {
    "ok": true,
    "rows": 7820,
-   "added": 1,
-   "last": "2026-12-25"
+   "added": 0,
+   "last": "2026-12-24"
   },
   "prices/fx_commodity/KRW=X": {
    "ok": true,
    "rows": 5988,
-   "added": 1,
-   "last": "2026-12-25"
+   "added": 0,
+   "last": "2026-12-24"
   },
   "prices/index/^DJI": {
    "ok": true,
    "rows": 8808,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/index/^GSPC": {
    "ok": true,
    "rows": 14368,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/index/^IXIC": {
    "ok": true,
    "rows": 14090,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/index/^KQ11": {
@@ -215,19 +215,19 @@
   "prices/index/^NDX": {
    "ok": true,
    "rows": 10389,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/index/^TNX": {
    "ok": true,
    "rows": 14266,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/index/^VIX": {
    "ok": true,
    "rows": 9317,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/kr/000660": {
@@ -281,67 +281,67 @@
   "prices/us/AAPL": {
    "ok": true,
    "rows": 11602,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/AMZN": {
    "ok": true,
    "rows": 7450,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/GLD": {
    "ok": true,
    "rows": 5560,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/GOOGL": {
    "ok": true,
    "rows": 5624,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/META": {
    "ok": true,
    "rows": 3672,
-   "added": 2,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/MSFT": {
    "ok": true,
    "rows": 10276,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/NVDA": {
    "ok": true,
    "rows": 7025,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/QQQ": {
    "ok": true,
    "rows": 6993,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/SPY": {
    "ok": true,
    "rows": 8535,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/TLT": {
    "ok": true,
    "rows": 6142,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   },
   "prices/us/TSLA": {
    "ok": true,
    "rows": 4149,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-24"
   }
  }

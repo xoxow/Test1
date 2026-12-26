@@ -215,33 +215,124 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2010-12-02,2010-12-03T12:00:00Z,29,3,1,0.943,36.275,2018 and 2022 FIFA World Cup bids | UK and Irish snow | United States diplomatic cables leak
 2010-12-03,2010-12-04T12:00:00Z,30,3,4,4.178,44.494,"Attacks against WikiLeaks, Julian Assange and The Guardian website | UK expenses scandal | United States diplomatic cables leak"
 2010-12-04,2010-12-05T12:00:00Z,20,2,1,1.636,31.726,United States diplomatic cables leak | Ivorian political crisis | An aircraft crashes at Domodedovo airport in Moscow after undergoing multiple en
-2011-03-06,2011-03-07T12:00:00Z,35,5,0,0,46.35,2011 Libyan uprising | Other protests | The Fine Gael and Labour political parties agree to form a coalition.
-2011-03-07,2011-03-08T12:00:00Z,27,4,5,5.629,34.644,2011 Libyan uprising | New Zealand earthquake | United States Senator John Ensign announces that he will not stand in the 2012 S
-2011-03-08,2011-03-09T12:00:00Z,24,1,1,1.026,31.293,"2011 Libyan uprising | 2010–2011 Ivorian crisis: Four people are shot dead in Abidjan after a march to  | A St Louis police officer and two U.S. Marshals are shot, one fatally, while ser"
-2011-03-09,2011-03-10T12:00:00Z,40,4,1,1.093,59.116,2011 Libyan uprising | 2010–2011 Middle East and North Africa protests | 2011 Wisconsin budget protests
-2011-03-10,2011-03-11T12:00:00Z,30,2,3,3.766,43.0,2011 Libyan uprising | 2011 Wisconsin protests in US | At least 25 people are killed and 250 injured following a 5.4 magnitude earthqua
-2011-03-11,2011-03-12T12:00:00Z,22,5,0,0,37.91,2011 Sendai earthquake and tsunami | 2011 Libyan uprising | 2011 Saudi Arabian protests
-2011-03-12,2011-03-13T12:00:00Z,23,2,0,0,42.023,"2011 Sendai earthquake and tsunami | 2011 Libyan uprising | Fifteen people die in a bus accident in The Bronx, New York, USA. , ,"
-2011-03-13,2011-03-14T12:00:00Z,25,4,0,0,45.533,2011 Sendai earthquake and tsunami | 2010–2011 Middle East and North Africa protests | West Bank
-2011-03-14,2011-03-15T12:00:00Z,25,2,4,4.605,44.455,2011 Sendai earthquake and tsunami | 2010–2011 Middle East and North Africa protests | Chinese Premier Wen Jiabao says the country needs to carry out political reforms
-2011-03-15,2011-03-16T12:00:00Z,31,2,1,1.193,61.402,2011 Sendai earthquake and tsunami | 2010–2011 Middle East and North Africa protests | A small bomb explodes in the offices of a moderate Islamic group in the Indonesi
-2011-03-16,2011-03-17T12:00:00Z,17,4,2,2.593,28.845,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | Japanese earthquake and tsunami
-2011-03-17,2011-03-18T12:00:00Z,37,6,2,2.386,61.247,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | United States bombing of civilians in Pakistan
-2011-03-18,2011-03-19T12:00:00Z,27,7,2,2.881,39.298,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | 2010–2011 Ivorian crisis
-2011-03-19,2011-03-20T12:00:00Z,31,4,0,0,54.074,2011 Libyan uprising | 2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents
-2011-03-20,2011-03-21T12:00:00Z,49,10,1,1.193,99.781,2010–2011 Middle East and North Africa protests | Demonstrations against the treatment of Bradley Manning | 2011 Tōhoku earthquake and tsunami and Fukushima I nuclear accidents
-2011-03-21,2011-03-22T12:00:00Z,23,1,4,4.439,29.158,2011 Libyan uprising | Thousands of people march in the southern Syrian city of Deraa calling for more  | Efforts continue to cool the reactors at the Fukushima I Nuclear Power Plant fol
-2011-03-22,2011-03-23T12:00:00Z,29,2,4,4.682,43.187,"Japanese earthquake, tsunami and nuclear problems | 2011 Libyan uprising | The Moriarty Tribunal, in investigating links between businessman Denis O'Brien "
-2011-03-23,2011-03-24T12:00:00Z,26,4,2,2.386,40.157,2011 Libyan uprising | Moriarty Tribunal | 2011 Syrian protests
-2011-03-24,2011-03-25T12:00:00Z,34,4,1,1.499,52.633,"Japanese earthquake, tsunami and nuclear incidents | Moriarty Tribunal in Ireland | 2011 Libyan uprising"
-2011-03-25,2011-03-26T12:00:00Z,29,2,1,0.943,44.209,2010–2011 Middle East and North Africa protests | 2010–2011 Ivorian crisis | Archaeologist Michael R. Waters and associates report in Science that discoverie
-2011-03-26,2011-03-27T12:00:00Z,20,1,3,3.454,33.329,"2010–2011 Middle East and North Africa protests | Hamas states that it will agree to a ceasefire and halt their rocket fire at Isr | Hundreds of thousands of people march in London, England against government budg"
+2010-12-05,2010-12-06T12:00:00Z,30,2,1,1.193,42.362,"Attacks against WikiLeaks, Julian Assange and his lawyers | Former South African President Thabo Mbeki begins mediation efforts in the Ivory | At least 6 people are killed and 36 wounded after an explosion in the city of Ka"
+2010-12-06,2010-12-07T12:00:00Z,13,1,0,0,17.658,United States diplomatic cables leak | Suspected Somali pirates hijack a Bangladeshi cargo ship off the coast of India. | The Washington Post reports that an FBI informant so frightened Muslim worshippe
+2010-12-07,2010-12-08T12:00:00Z,24,2,6,12.027,39.978,War on WikiLeaks and arrest of Julian Assange | Irish financial crisis | A copy of John James Audubon's Birds of America is sold at auction in London for
+2010-12-08,2010-12-09T12:00:00Z,32,4,0,0,50.008,United States diplomatic cables leak | SpaceX Dragon — COTS Demo Flight 1 | Haiti election protests
+2010-12-09,2010-12-10T12:00:00Z,36,6,2,2.948,67.109,United States diplomatic cables leak | Protests in London | 2010 Nobel Peace Prize
+2010-12-10,2010-12-11T12:00:00Z,32,4,0,0,51.808,United States diplomatic cables leak | 2010 UK student protests | Detention of Julian Assange
+2010-12-11,2010-12-12T12:00:00Z,29,2,2,2.292,42.586,Detention of Julian Assange | United States diplomatic cables leak | The 46-year-old son of convicted American fraudster Bernard Madoff is located ha
+2010-12-12,2010-12-13T12:00:00Z,11,0,0,0,12.973,"A large storms hits the Eastern Mediterranean region, resulting in deaths in sev | Hundreds of people participate in two separate rallies in Moscow, Russia, callin | A heavy blizzard in the midwestern US states of Minnesota, Wisconsin, Iowa, Illi"
+2010-12-13,2010-12-14T12:00:00Z,22,0,2,1.719,22.494,"A South Korean deep sea trawler sinks in the Southern Ocean two thousand kilomet | Iranian President Mahmoud Ahmadinejad dismisses Foreign Minister Manouchehr Mott | A 2,400 year old pot of soup is unearthed in China near the ancient capital Xi'a"
+2010-12-14,2010-12-15T12:00:00Z,17,1,1,0.693,20.654,Italian politics | Former Nepalese Crown Prince Paras is detained for attempted murder after allege | The Russian government is to continue plans to build a controversial motorway th
+2010-12-15,2010-12-16T12:00:00Z,24,0,1,1.599,31.177,"Chinese Premier Wen Jiabao begins a trade visit to India. | At least twenty-seven asylum seekers, mostly from Iraq and Iran, are feared dead | Facebook founder Mark Zuckerberg is TIME's 2010 Person of the Year. WikiLeaks fo"
+2010-12-16,2010-12-17T12:00:00Z,22,0,4,4.511,28.888,"WikiLeaks founder Julian Assange appears in the British High Court of Justice to | Flooding in New Brunswick, Nova Scotia and the Gaspé Peninsula eases, after floo | Oklahama becomes the first American state to carry out an execution with pentoba"
+2010-12-17,2010-12-18T12:00:00Z,9,0,1,1.886,9.439,"Suncor and Total SA sign a deal to develop in the Alberta tar sands for bitumen  | Cuba is hit by a cold wave, and some locations register 50-year record low tempe | American missile attacks kill 54 suspected militants in a region in northwest Pa"
+2010-12-18,2010-12-19T12:00:00Z,19,1,3,2.704,22.095,Ivory Coast crisis | The Israeli navy denies an unverified report that claims Israel attacked a Pales | An Israeli air-strike in the Gaza Strip kills five Palestinian militants accordi
+2010-12-19,2010-12-20T12:00:00Z,24,2,1,1.099,29.711,"Belarusian presidential election, 2010 | Côte d'Ivoire | 15 people, including 9 nursing, are killed while 12 others are injured in an bla"
+2010-12-20,2010-12-21T12:00:00Z,24,0,4,4.969,26.558,Social network chief Mark Zuckerberg is photographed meeting CEO of Chinese sear | The Republic of Korea Marine Corps holds live-fire drill exercises on Yeonpyeong | Ukrainian opposition leader Yulia Tymoshenko is charged with misusing state fund
+2010-12-21,2010-12-22T12:00:00Z,19,2,1,1.193,24.462,"2010 United States Census | Pope Benedict XVI comments on condoms and pedophilia | The Palestinian militant group ""Army of Islam"" fires rockets from Gaza into sout"
+2010-12-22,2010-12-23T12:00:00Z,28,2,2,2.042,40.718,"United States diplomatic cables leak | WikiLeaks | Jorge Rafael Videla, the former de facto President of Argentina, is sentenced to"
+2010-12-23,2010-12-24T12:00:00Z,15,0,2,1.886,20.04,"A survey indicates that almost one third of Britons believe they have a guardian | Citizenship and Immigration Canada cuts funding for settlement centres across th | Two parcel bombs explode at the Swiss and Chilean embassies in central Rome, Ita"
+2010-12-24,2010-12-25T12:00:00Z,23,0,4,5.073,28.28,"Thousands of people gather in Bethlehem to celebrate Christmas. | TAAG Angola Airlines grounds its Boeing 777 planes following engine troubles wit | Thongsing Thammavong is named as the new Prime Minister of Laos, a day after the"
+2010-12-25,2010-12-26T12:00:00Z,20,0,1,1.11,24.358,"At least 45 people are killed and at least 50 others are injured in Khar, Bajaur | A magnitude 7.3 earthquake strikes Vanuatu. A tsunami warning is issued for the  | Dutch police arrest 12 Somalis on suspicion of plotting an imminent terrorist at"
+2010-12-26,2010-12-27T12:00:00Z,31,3,1,1.349,38.49,United States diplomatic cables leak | 2010 Ivorian presidential election controversy | Jos attacks
+2010-12-27,2010-12-28T12:00:00Z,13,0,2,1.97,14.604,A Seoul-based radio station targeting North Koreans reports that a train carryin | Former Russian oil tycoon Mikhail Khodorkovsky is found guilty of embezzlement i | At least seven people are killed and fifteen injured in a 100-vehicle pile up in
+2010-12-28,2010-12-29T12:00:00Z,20,0,2,3.312,24.817,"Protests over unemployment and poor living conditions are criticised by Presiden | The death toll from recent violence between Christians and Muslims in Jos, Niger | The leaders of Benin, Cape Verde and Sierra Leone arrive in Côte d'Ivoire to urg"
+2010-12-29,2010-12-30T12:00:00Z,21,0,2,1.75,24.956,"Ikililou Dhoinine is elected president by residents of the Comoros Islands. | An Antonov An-22 cargo plane crashes during training in Russia's Tula region, ki | An open letter from 30 rabbi wives causes controversy due to its call for Israel"
+2010-12-30,2010-12-31T12:00:00Z,25,0,0,0,30.518,An early morning bomb explodes before two courthouses in Athens; there are no in | Newly released files from 1980 show a British ambassador warning that Israel wou | Former Israeli President Moshe Katsav is convicted of two counts of rape and oth
+2010-12-31,2011-01-01T12:00:00Z,5,0,2,1.667,4.496,"Arts and cultural people Annie Lennox, Herbert Kretzmer, Sheila Hancock, David S | Italy is to ban plastic bags. | Estonia, one of the Baltic republics of the former Soviet Union adopts the euro "
+2011-01-01,2011-01-02T12:00:00Z,8,0,1,1.193,9.928,"A bomb explodes outside a Coptic church in Alexandria, Egypt, killing at least 2 | Dilma Rousseff is sworn in as Brazil's first female President. | Three people are killed and around 40 injured after a passenger plane explodes i"
+2011-01-02,2011-01-03T12:00:00Z,20,1,2,2.094,26.178,"2010 Côte d'Ivoire crisis | Hundreds of Coptic Christians protest in Alexandria and Cairo and shout slogans  | A 7.1-magnitude earthquake streaks southern Chile, having its epicenter 96 km no"
+2011-01-03,2011-01-04T12:00:00Z,18,2,1,0.693,21.703,"Floods in Australia | An Iranian judiciary official says that Sakineh Mohammadi Ashtiani could be spar | A delegation of African leaders from Benin, Cape Verde, Kenya and Sierra Leone t"
+2011-01-04,2011-01-05T12:00:00Z,10,0,2,2.136,10.738,"Salmaan Taseer, the Governor of the Pakistani province of Punjab, is assassinate | Pink Floyd sign a new five-year record deal with EMI after winning a lawsuit reg | 2010–2011 Tunisian protests: Reports continue to leak out of the country regardi"
+2011-01-05,2011-01-06T12:00:00Z,12,0,1,1.057,14.049,A Tunisian protester who set himself alight in unrest that sparked further prote | A Malaysian coroner records an open verdict in the death of opposition aide Teoh | Kuwaiti Prime Minister Nasser Mohammed Al-Ahmed Al-Sabah narrowly survives a no 
+2011-01-06,2011-01-07T12:00:00Z,21,2,1,1.026,27.949,"Asian Football Confederation Executive Committee elections in Doha, Qatar | 2010–2011 Ivorian crisis | Egyptian police increases security around Coptic churches on the eve of Coptic C"
+2011-01-07,2011-01-08T12:00:00Z,16,1,1,1.599,19.061,2011 AFC Asian Cup | Eight people are killed and three injured following an armed attack on a bus tra | The Supreme Judicial Court of Massachusetts upholds a lower court ruling that ha
+2011-01-08,2011-01-09T12:00:00Z,15,2,3,3.817,20.14,United States govt. attempts to access private information | Algerian protests against food prices and unemployment | A shooting rampage takes place at a supermarket in Tucson in the U.S. state of A
+2011-01-09,2011-01-10T12:00:00Z,22,2,2,1.5,28.506,Aftermath of the 2011 Tucson shooting | Israeli demolition of the historic Shepherd Hotel | People in Southern Sudan vote in a referendum on independence.
+2011-01-10,2011-01-11T12:00:00Z,23,1,3,3.402,31.129,"Aftermath of the 2011 Tucson shooting | Turkey is considering demolishing a giant sculpture, meant to symbolize friendsh | Iranian human-rights lawyer Nasrin Sotoudeh is sentenced to 11 years in prison a"
+2011-01-11,2011-01-12T12:00:00Z,23,3,0,0,30.266,2010–2011 Queensland floods | Assassination of Masoud Alimohammadi | 2010–2011 Tunisian protests
+2011-01-12,2011-01-13T12:00:00Z,20,2,1,0.836,24.404,2010–2011 Tunisian protests | Australian floods | The Sudan People's Liberation Army/Movement estimates that turnout in the Southe
+2011-01-13,2011-01-14T12:00:00Z,30,5,3,3.329,39.826,"Israeli–Lebanese conflict | Protests in Tunisia | Floods in Queensland, Australia"
+2011-01-14,2011-01-15T12:00:00Z,47,4,3,3.85,63.675,2010–2011 Tunisian protests | January 2011 Rio de Janeiro floods and mudslides | 2011 Tucson shooting
+2011-01-15,2011-01-16T12:00:00Z,29,5,1,1.026,47.103,2010–2011 Tunisian protests | Iranian diplomatic tour and medical discovery | British police undercover spy ring operating across Europe
+2011-01-16,2011-01-17T12:00:00Z,24,3,0,0,31.415,2010–2011 Tunisian protests | Leadership challenge to Taoiseach Brian Cowen | 2011 AFC Asian Cup in Qatar
+2011-01-17,2011-01-18T12:00:00Z,14,0,3,3.402,16.962,"GlaxoSmithKline pays out $3.4 billion last quarter in legal settlings over their | Nearly 1,400 members of the ruling Communist Party of Vietnam gathers to vote fo | 2010-2011 Tunisian Protests: Anti-government demonstrations continue to take pla"
+2011-01-18,2011-01-19T12:00:00Z,31,4,6,6.785,37.412,Situation in Tunisia | United States Senate | Situation in Ireland
+2011-01-19,2011-01-20T12:00:00Z,22,3,1,1.599,27.162,Situation in Ireland | Rudolf Elmer | Jean-Claude Duvalier
+2011-01-20,2011-01-21T12:00:00Z,33,2,0,0,50.382,Situation in Ireland | Situation in Tunisia | At least 50 people are killed and more than 150 others are injured in two bomb a
+2011-01-21,2011-01-22T12:00:00Z,35,2,5,5.55,47.282,Situation in Ireland | Israeli–Palestinian conflict | Three people are shot dead and dozens are injured by riot police clashing with a
+2011-01-22,2011-01-23T12:00:00Z,14,1,0,0,17.44,Situation in Ireland | Several people are injured and others are arrested as police break up a pro-demo | One person is killed and two others are injured in alleged Israeli tank shelling
+2011-01-23,2011-01-24T12:00:00Z,40,7,1,1.193,64.341,Situation in Ireland | Political discontent in the Arab World | WikiLeaks revelations
+2011-01-24,2011-01-25T12:00:00Z,28,1,2,2.2,33.55,2010–2011 Tunisian protests | Iran hangs two members of the opposition party members convicted for filming and | Hezbollah and its allies win support a majority in parliament to nominate their 
+2011-01-25,2011-01-26T12:00:00Z,29,4,1,1.193,38.143,Sky Sports sexism scandal | 2011 Egyptian protests | 2010–2011 Tunisian protests
+2011-01-26,2011-01-27T12:00:00Z,24,2,2,2.396,33.492,Egyptian Protests | Election of Micheál Martin | At least 30 miners are trapped after an explosion in a coal mine in northeastern
+2011-01-27,2011-01-28T12:00:00Z,16,3,1,1.193,22.366,"2011 Egyptian protests | Macau tycoon Stanley Ho is to sue relatives accused of trying to steal his vast  | Volcano alert is raised for Mount Kirishima area in southern Kyushu, Japan, afte"
+2011-01-28,2011-01-29T12:00:00Z,49,3,2,2.746,95.492,2011 Egyptian protests | Murder of David Kato | At least 17 people are killed and scores are injured during a fire on a ferry an
+2011-01-29,2011-01-30T12:00:00Z,41,3,3,3.485,82.076,"2011 Egyptian protests | 2011 AFC Asian Cup in Qatar | Seanad Éireann, Ireland's upper house, passes the significant Finance Bill, effe"
+2011-01-30,2011-01-31T12:00:00Z,43,4,1,1.193,93.683,2011 Egyptian protests | Screen Actors Guild Awards | 1 person is killed and at least 40 others are injured due to an explosion and a 
+2011-01-31,2011-02-01T12:00:00Z,32,2,2,2.219,46.024,2011 Egyptian protests | WikiLeaks | Roger Vinson of the United States District Court for the Northern District of Fl
+2011-02-01,2011-02-02T12:00:00Z,29,5,1,0.86,53.12,"2011 Egyptian protests | US blizzard | Irish general election, 2011"
+2011-02-02,2011-02-03T12:00:00Z,51,4,0,0,105.563,2011 Egyptian protests | Cyclone Yasi | Awards for the WikiLeaks website and Julian Assange
+2011-02-03,2011-02-04T12:00:00Z,39,3,2,2.579,96.37,2011 Egyptian protests | Cyclone Yasi | The United Nations Food and Agriculture Organisation announces that world food p
+2011-02-04,2011-02-05T12:00:00Z,44,6,3,3.454,75.873,2011 Egyptian protests | American football | 2011 Syrian protests
+2011-02-05,2011-02-06T12:00:00Z,25,2,0,0,41.288,"2011 Egyptian protests | UK prime minister David Cameron uses an important speech at a security conferenc | The largest anti-government demonstration in years occurs in Belgrade, with thou"
+2011-02-06,2011-02-07T12:00:00Z,41,5,0,0,68.635,2011 Egyptian protests | Australia | 2010–2011 Tunisian uprising
+2011-02-07,2011-02-08T12:00:00Z,22,4,3,3.485,28.72,Laureus World Sports Awards | Julian Assange and the WikiLeaks website | United States diplomatic cables leak
+2011-02-08,2011-02-09T12:00:00Z,24,1,3,3.269,28.561,"2011 Egyptian protests | Former Philippines Cabinet Secretary Angelo Reyes dies following an apparent sui | Dokka Umarov, a Chechen warlord and one of Russia's most wanted men, claims resp"
+2011-02-09,2011-02-10T12:00:00Z,34,2,4,4.511,45.466,2011 Egyptian protests | Korean talks | At least seven people are killed and dozens of others are injured during three e
+2011-02-10,2011-02-11T12:00:00Z,14,0,0,0,16.135,"A suicide bomber attacks a Pakistan Army recruitment centre in northwestern Paki | Blind Chinese activist Chen Guangcheng says, in a secretly shot video, that he i | Eight people are dead in a warehouse fire in Perm, Russia."
+2011-02-11,2011-02-12T12:00:00Z,23,2,0,0,38.573,2011 Egyptian protests | Anniversary of Iranian Revolution | Bolivian leader Evo Morales abandons an event in the south of the country after 
+2011-02-12,2011-02-13T12:00:00Z,26,3,0,0,41.733,"2010–2011 Algerian protests | 2011 Yemeni protests | The Chinese railway minister Liu Zhijun is placed under investigation for ""serio"
+2011-02-13,2011-02-14T12:00:00Z,37,5,0,0,54.677,Other 2010–2011 Arab world protests | 53rd Grammy Awards | 2011 Yemeni protests
+2011-02-14,2011-02-15T12:00:00Z,40,3,5,5.661,54.022,Other 2010–2011 Arab world protests | 2011 Iranian protests | 2011 Bahraini protests
+2011-02-15,2011-02-16T12:00:00Z,28,3,3,3.235,30.619,2011 Bahraini protests | The Prime Minister of Italy Silvio Berlusconi is indicted on charges of paying f | 2011 Iranian protests
+2011-02-16,2011-02-17T12:00:00Z,23,1,2,2.625,27.232,"Piracy | IBM's Watson artificial intelligence program wins a Jeopardy! contest, defeating | Jens Weidmann has been chosen to succeed Axel A. Weber as President of the Deuts"
+2011-02-17,2011-02-18T12:00:00Z,39,6,2,2.729,52.632,2011 Bahraini protests | 2011 Libyan protests | Tunisia
+2011-02-18,2011-02-19T12:00:00Z,42,7,0,0,65.741,Other 2010–2011 Arab world protests | 2011 Bahraini protests | 2011 Libyan protests
+2011-02-19,2011-02-20T12:00:00Z,22,5,1,1.193,25.535,Israeli–Palestinian conflict | 2011 Libyan protests | The United States vetoes a draft of a U.N. Security Council resolution critical 
+2011-02-20,2011-02-21T12:00:00Z,36,9,0,0,50.299,2010–2011 Arab world protests | German–Iranian relations | Protests in other parts of the world
+2011-02-21,2011-02-22T12:00:00Z,31,4,2,2.542,48.05,"2010–2011 Middle East and North Africa protests | Situation in Somalia | In the North America National Basketball Association, Carmelo Anthony is traded "
+2011-02-22,2011-02-23T12:00:00Z,32,5,3,2.871,57.231,2011 Canterbury earthquake | 2011 Libyan uprising | U.S. mayoral elections
+2011-02-23,2011-02-24T12:00:00Z,30,3,5,4.715,46.915,"2011 Libyan protests | 2011 Canterbury earthquake | Senegal severs diplomatic relations with Iran, accusing it of supplying weapons "
+2011-02-24,2011-02-25T12:00:00Z,31,5,3,3.412,41.623,2011 Libyan protests | 2011 Canterbury earthquake | 2011 Yemeni protests
+2011-02-25,2011-02-26T12:00:00Z,26,5,2,2.011,33.488,2011 Libyan protests | 2011 Canterbury earthquake | Christian Dior suspends fashion designer John Galliano following his arrest in P
+2011-02-26,2011-02-27T12:00:00Z,26,5,0,0,46.97,"Irish general election, 2011 | 2011 Libyan protests | 2011 Canterbury earthquake"
+2011-02-27,2011-02-28T12:00:00Z,30,4,1,0.943,46.038,Academy Awards | Tunisia | Libya
+2011-02-28,2011-03-01T12:00:00Z,37,6,3,3.147,54.053,2010–2011 Middle East and North Africa protests | Television advertising in the United Kingdom | New Zealand earthquakes
+2011-03-01,2011-03-02T12:00:00Z,21,2,1,1.193,26.664,2011 Libyan protests | 2011 Canterbury earthquake | The Canadian Federal Court of Appeal rules against the Conservative Party of Can
+2011-03-02,2011-03-03T12:00:00Z,34,4,4,4.322,42.306,"2011 Libyan uprising | Frankfurt shootings | A dust storm hits Christchurch, New Zealand, hampering the recovery efforts from"
+2011-03-03,2011-03-04T12:00:00Z,40,2,5,5.974,57.155,2011 Libya uprising | 2011 Wisconsin budget protests | A bomb explodes at a People's Democratic Party rally in Suleja Nigeria killing a
+2011-03-04,2011-03-05T12:00:00Z,27,1,1,1.026,37.968,2011 Libyan uprising | Jared Lee Loughner has been indicted on 49 counts in relation to the 2011 Tucson | The United Nations is investigating suspected transfer of weapons from Zimbabwe 
+2011-03-05,2011-03-06T12:00:00Z,14,1,0,0,17.469,2011 Libya uprising | A tornado hits the town of Rayne in the US state of Louisiana resulting in one d | 2011 National People's Congress: Chinese Premier Wen Jiabao delivers the annual 
+2011-03-06,2011-03-07T12:00:00Z,35,5,0,0,48.541,2011 Libyan uprising | Other protests | The Fine Gael and Labour political parties agree to form a coalition.
+2011-03-07,2011-03-08T12:00:00Z,27,4,5,5.012,31.924,2011 Libyan uprising | New Zealand earthquake | A possible discovery of extraterrestrial life forms in samples of CI1 meteorites
+2011-03-08,2011-03-09T12:00:00Z,24,1,1,0.86,29.629,"2011 Libyan uprising | A St Louis police officer and two U.S. Marshals are shot, one fatally, while ser | Italian police seek to arrest 41 alleged members of the 'ndrangheta crime syndic"
+2011-03-09,2011-03-10T12:00:00Z,40,4,1,1.093,56.235,2011 Libyan uprising | 2010–2011 Middle East and North Africa protests | 2011 Wisconsin budget protests
+2011-03-10,2011-03-11T12:00:00Z,30,2,3,3.433,41.625,2011 Libyan uprising | 2011 Wisconsin protests in US | At least 25 people are killed and 250 injured following a 5.4 magnitude earthqua
+2011-03-11,2011-03-12T12:00:00Z,22,5,0,0,36.639,2011 Sendai earthquake and tsunami | 2011 Libyan uprising | 2011 Saudi Arabian protests
+2011-03-12,2011-03-13T12:00:00Z,23,2,0,0,40.413,"2011 Sendai earthquake and tsunami | 2011 Libyan uprising | Fifteen people die in a bus accident in The Bronx, New York, USA. , ,"
+2011-03-13,2011-03-14T12:00:00Z,25,4,0,0,44.765,2011 Sendai earthquake and tsunami | 2010–2011 Middle East and North Africa protests | West Bank
+2011-03-14,2011-03-15T12:00:00Z,25,2,4,4.605,43.143,2011 Sendai earthquake and tsunami | 2010–2011 Middle East and North Africa protests | Chinese Premier Wen Jiabao says the country needs to carry out political reforms
+2011-03-15,2011-03-16T12:00:00Z,31,2,1,1.193,59.485,2011 Sendai earthquake and tsunami | 2010–2011 Middle East and North Africa protests | A small bomb explodes in the offices of a moderate Islamic group in the Indonesi
+2011-03-16,2011-03-17T12:00:00Z,17,4,2,2.343,27.52,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | Japanese earthquake and tsunami
+2011-03-17,2011-03-18T12:00:00Z,37,6,2,2.261,60.087,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | United States bombing of civilians in Pakistan
+2011-03-18,2011-03-19T12:00:00Z,27,7,2,2.881,38.548,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | 2010–2011 Ivorian crisis
+2011-03-19,2011-03-20T12:00:00Z,31,4,0,0,52.191,2011 Libyan uprising | Fukushima I nuclear accidents | 2010–2011 Middle East and North Africa protests
+2011-03-20,2011-03-21T12:00:00Z,49,10,1,1.193,98.864,2010–2011 Middle East and North Africa protests | Demonstrations against the treatment of Bradley Manning | 2011 Tōhoku earthquake and tsunami and Fukushima I nuclear accidents
+2011-03-21,2011-03-22T12:00:00Z,23,1,4,4.314,28.724,2011 Libyan uprising | Thousands of people march in the southern Syrian city of Deraa calling for more  | Efforts continue to cool the reactors at the Fukushima I Nuclear Power Plant fol
+2011-03-22,2011-03-23T12:00:00Z,29,2,4,4.682,42.848,"Japanese earthquake, tsunami and nuclear problems | 2011 Libyan uprising | The Moriarty Tribunal, in investigating links between businessman Denis O'Brien "
+2011-03-23,2011-03-24T12:00:00Z,26,4,2,2.386,39.216,2011 Libyan uprising | Moriarty Tribunal | 2011 Syrian protests
+2011-03-24,2011-03-25T12:00:00Z,34,4,1,1.399,51.516,"Japanese earthquake, tsunami and nuclear incidents | Moriarty Tribunal in Ireland | 2011 Libyan uprising"
+2011-03-25,2011-03-26T12:00:00Z,29,2,1,0.693,43.236,2010–2011 Middle East and North Africa protests | 2010–2011 Ivorian crisis | Archaeologist Michael R. Waters and associates report in Science that discoverie
+2011-03-26,2011-03-27T12:00:00Z,20,1,3,3.454,32.729,"2010–2011 Middle East and North Africa protests | Hamas states that it will agree to a ceasefire and halt their rocket fire at Isr | Hundreds of thousands of people march in London, England against government budg"
 2011-03-27,2011-03-28T12:00:00Z,14,3,0,0,19.903,2010–2011 Middle East and North Africa protests | Winfried Kretschmann is set to be the first Green German state premier after the | Seven people are missing following an apartment fire and explosion in the Canadi
-2011-03-28,2011-03-29T12:00:00Z,30,7,2,2.746,44.525,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | The appeal of former Khmer Rouge prison chief Kaing Guek Eav begins.
-2011-03-29,2011-03-30T12:00:00Z,21,6,1,1.026,29.468,2010–2011 Middle East and North Africa protests | China arrests two activists on charges of subversion after calling for 'Jasmine' | The Israeli Knesset approves an amendment to the Nationality Law in a 37-11 vote
-2011-03-30,2011-03-31T12:00:00Z,34,6,3,3.693,46.316,2010–2011 Middle East and North Africa protests | Fukushima I Nuclear Power Plant | The first virophage virus found in a natural environment is discovered in Organi
-2011-03-31,2011-04-01T12:00:00Z,27,4,2,2.036,34.264,2010–2011 Middle East and North Africa protests | 2010–2011 Ivorian crisis | Moriarty Tribunal
-2011-04-01,2011-04-02T12:00:00Z,37,8,5,4.74,50.698,2010–2011 Middle East and North Africa protests | More than 1.5 million web sites around the world have been infected by the LizaM | 10 people are swept away in an avalanche in the southwestern Swiss Alps; with th
+2011-03-28,2011-03-29T12:00:00Z,30,7,2,2.746,43.9,2010–2011 Middle East and North Africa protests | Fukushima I nuclear accidents | The appeal of former Khmer Rouge prison chief Kaing Guek Eav begins.
+2011-03-29,2011-03-30T12:00:00Z,21,6,1,1.026,28.968,2010–2011 Middle East and North Africa protests | China arrests two activists on charges of subversion after calling for 'Jasmine' | The Israeli Knesset approves an amendment to the Nationality Law in a 37-11 vote
+2011-03-30,2011-03-31T12:00:00Z,34,6,3,3.693,46.216,2010–2011 Middle East and North Africa protests | Fukushima I Nuclear Power Plant | The first virophage virus found in a natural environment is discovered in Organi
+2011-03-31,2011-04-01T12:00:00Z,27,4,2,2.036,34.139,2010–2011 Middle East and North Africa protests | 2010–2011 Ivorian crisis | Moriarty Tribunal
+2011-04-01,2011-04-02T12:00:00Z,37,8,5,4.74,50.364,2010–2011 Middle East and North Africa protests | More than 1.5 million web sites around the world have been infected by the LizaM | 10 people are swept away in an avalanche in the southwestern Swiss Alps; with th
 2011-04-02,2011-04-03T12:00:00Z,20,4,0,0,23.891,"Gaza War | 2011 Libyan uprising | A bomb explodes in Omagh, County Tyrone, Northern Ireland, killing one, hours af"
 2011-04-03,2011-04-04T12:00:00Z,16,4,0,0,20.186,"2011 Syrian protests | 2011 Bahraini protests | The wreckage of Air France Flight 447, which crashed in June 2009, killing 228 p"
 2011-04-04,2011-04-05T12:00:00Z,47,9,2,1.969,63.831,2011 Libyan uprising | Israeli–Palestinian conflict | 2011 Yemeni protests
@@ -5987,3 +6078,4 @@ date,known_at,n_items,n_stories,n_econ,econ_attention,attention,top_stories
 2026-12-21,2026-12-22T12:00:00Z,10,8,0,0,13.541,"Middle Eastern crisis | 2026 Philippine vice presidential confirmation | A gold mine collapses in Sudan, killing more than 30 people, according to govern"
 2026-12-22,2026-12-23T12:00:00Z,20,13,1,0.993,26.6,"2026 Bangladesh political violence | Middle Eastern crisis | 2026 Israeli legislative election, Protests against Gadi Eisenkot"
 2026-12-23,2026-12-24T12:00:00Z,18,13,1,1.172,26.902,Middle Eastern crisis | Saudi Arabia–Yemen relations | 2026 Ebola epidemic
+2026-12-24,2026-12-25T12:00:00Z,14,8,0,0,17.272,"Middle Eastern crisis | 2026 Kulti coal mine disaster | The district court in Amsterdam, Netherlands, bans sales of Meta smart glasses i"
