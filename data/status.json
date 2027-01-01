@@ -1,8 +1,8 @@
 {
- "last_run_utc": "2026-12-31T02:53:54+00:00",
+ "last_run_utc": "2027-01-01T02:51:33+00:00",
  "failed": [
-  "news/inflation",
-  "news/us_stocks"
+  "macro/DGS10",
+  "macro/DGS2"
  ],
  "items": {
   "macro/BAMLH0A0HYM2": {
@@ -21,18 +21,12 @@
    "skipped": "FRED 접속 불가. 무료 FRED_API_KEY 를 넣으면 수집됨"
   },
   "macro/DGS10": {
-   "ok": true,
-   "source": "Treasury",
-   "rows": 9254,
-   "new_or_revised": 1,
-   "last": "2026-12-30"
+   "ok": false,
+   "error": "<HTTPError 404: 'Not Found'>"
   },
   "macro/DGS2": {
-   "ok": true,
-   "source": "Treasury",
-   "rows": 9254,
-   "new_or_revised": 1,
-   "last": "2026-12-30"
+   "ok": false,
+   "error": "<HTTPError 404: 'Not Found'>"
   },
   "macro/DTWEXBGS": {
    "ok": true,
@@ -65,7 +59,7 @@
    "ok": true,
    "source": "계산",
    "rows": 9254,
-   "new_or_revised": 1,
+   "new_or_revised": 0,
    "last": "2026-12-30"
   },
   "macro/UMCSENT": {
@@ -96,112 +90,112 @@
    "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/inflation": {
-   "ok": false,
-   "error": "RuntimeError('{\"articles\": [ { \"url\": \"https://www.turkiyegazetesi.com.tr/ekonomi/ek-zamda-60-yas-masada-cumhurbaskani-emekliler-icin-sartlarin-zorlanmasini-istedi-1839503\", ')"
+   "ok": true,
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/korea": {
    "ok": true,
    "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "news/us_stocks": {
-   "ok": false,
-   "error": "RuntimeError('{\"articles\": [ { \"url\": \"https://www.timminspress.com/press-releases/business-wire/royal-gold-to-participate-in-the-renmark-financial-communications-virtual-non')"
+   "ok": true,
+   "skipped": "GDELT 요청 제한, 다음 실행에서 3일치를 다시 받음"
   },
   "prices/crypto/BNBUSDT": {
    "ok": true,
-   "rows": 3342,
+   "rows": 3343,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/crypto/BTCUSDT": {
    "ok": true,
-   "rows": 3423,
+   "rows": 3424,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/crypto/DOGEUSDT": {
    "ok": true,
-   "rows": 2736,
+   "rows": 2737,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/crypto/ETHUSDT": {
    "ok": true,
-   "rows": 3423,
+   "rows": 3424,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/crypto/SOLUSDT": {
    "ok": true,
-   "rows": 2333,
+   "rows": 2334,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/crypto/XRPUSDT": {
    "ok": true,
-   "rows": 3163,
+   "rows": 3164,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/fx_commodity/CL=F": {
    "ok": true,
-   "rows": 6619,
+   "rows": 6620,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/fx_commodity/DX-Y.NYB": {
    "ok": true,
-   "rows": 14220,
+   "rows": 14221,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/fx_commodity/ES=F": {
    "ok": true,
-   "rows": 6637,
+   "rows": 6638,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/fx_commodity/EURUSD=X": {
    "ok": true,
    "rows": 5991,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-31"
   },
   "prices/fx_commodity/GC=F": {
    "ok": true,
-   "rows": 6611,
+   "rows": 6612,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/fx_commodity/JPY=X": {
    "ok": true,
    "rows": 7824,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-31"
   },
   "prices/fx_commodity/KRW=X": {
    "ok": true,
    "rows": 5993,
-   "added": 1,
+   "added": 0,
    "last": "2026-12-31"
   },
   "prices/index/^DJI": {
    "ok": true,
-   "rows": 8811,
+   "rows": 8812,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/index/^GSPC": {
    "ok": true,
-   "rows": 14371,
+   "rows": 14372,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/index/^IXIC": {
    "ok": true,
-   "rows": 14093,
+   "rows": 14094,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/index/^KQ11": {
    "ok": true,
@@ -217,21 +211,21 @@
   },
   "prices/index/^NDX": {
    "ok": true,
-   "rows": 10392,
+   "rows": 10393,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/index/^TNX": {
    "ok": true,
-   "rows": 14269,
+   "rows": 14270,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/index/^VIX": {
    "ok": true,
-   "rows": 9320,
+   "rows": 9321,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/kr/000660": {
    "ok": true,
@@ -283,69 +277,69 @@
   },
   "prices/us/AAPL": {
    "ok": true,
-   "rows": 11605,
+   "rows": 11606,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/AMZN": {
    "ok": true,
-   "rows": 7453,
+   "rows": 7454,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/GLD": {
    "ok": true,
-   "rows": 5563,
+   "rows": 5564,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/GOOGL": {
    "ok": true,
-   "rows": 5627,
+   "rows": 5628,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/META": {
    "ok": true,
-   "rows": 3675,
+   "rows": 3676,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/MSFT": {
    "ok": true,
-   "rows": 10279,
+   "rows": 10280,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/NVDA": {
    "ok": true,
-   "rows": 7028,
+   "rows": 7029,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/QQQ": {
    "ok": true,
-   "rows": 6996,
+   "rows": 6997,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/SPY": {
    "ok": true,
-   "rows": 8538,
+   "rows": 8539,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/TLT": {
    "ok": true,
-   "rows": 6145,
+   "rows": 6146,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   },
   "prices/us/TSLA": {
    "ok": true,
-   "rows": 4152,
+   "rows": 4153,
    "added": 1,
-   "last": "2026-12-30"
+   "last": "2026-12-31"
   }
  }
 }
